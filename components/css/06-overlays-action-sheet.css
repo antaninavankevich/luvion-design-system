@@ -1,0 +1,33 @@
+/* Action Sheet – no variants. Spec: ai/components.json → Action Sheet.
+   361 wide (the content width, x 16 on a 393 screen): width 361px, or data-width="fill" to stretch to the container.
+   Two frost blocks, gap 12: the actions card (radius 40; header, then 56 rows split by 1 px hairlines) and Cancel on its own 56 pill.
+   Slots: title, description (header), action (one per row; data-tone="destructive" for the red one), cancel. */
+.lv-action-sheet { display: flex; flex-direction: column; gap: var(--lv-space-12); width: 361px; }
+.lv-action-sheet[data-width="fill"] { width: 100%; }
+.lv-action-sheet > [data-slot="actions"], .lv-action-sheet > [data-slot="cancel"] {
+  background: var(--lv-glass-10);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-action-sheet > [data-slot="actions"] { display: flex; flex-direction: column; border-radius: 40px; overflow: hidden; }
+.lv-action-sheet [data-slot="header"] {
+  display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-4); text-align: center;
+  padding: var(--lv-space-20) var(--lv-space-32);
+}
+.lv-action-sheet [data-slot="title"] { font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); color: var(--lv-text-secondary); }
+.lv-action-sheet [data-slot="description"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-tertiary); }
+.lv-action-sheet [data-slot="action"] {
+  display: flex; align-items: center; justify-content: center; width: 100%; height: 57px; padding: 0;
+  border-top: 1px solid var(--lv-stroke-hairline); background: transparent;
+  font: var(--lv-font-body-large); letter-spacing: var(--lv-tracking-body-large); color: var(--lv-text-primary);
+  transition: background-color .35s var(--lv-spring);
+}
+.lv-action-sheet [data-slot="action"]:first-child { border-top: 0; height: 56px; }
+.lv-action-sheet [data-slot="action"]:active { background: var(--lv-glass-06); }
+.lv-action-sheet [data-slot="action"][data-tone="destructive"] { color: var(--lv-status-error); }
+.lv-action-sheet > [data-slot="cancel"] {
+  display: flex; align-items: center; justify-content: center; width: 100%; height: 56px; border-radius: var(--lv-radius-pill);
+  font: var(--lv-font-button-large); letter-spacing: var(--lv-tracking-button-large); color: var(--lv-text-primary);
+}
+
+/* Reset for the plain <button> / <a> slots inside (classed components inside keep their own look) */
+:where(.lv-action-sheet) :where(button:not([class]), a:not([class])) { appearance: none; border: 0; margin: 0; font: inherit; color: inherit; text-decoration: none; cursor: pointer; }

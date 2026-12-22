@@ -1,0 +1,19 @@
+/* Chip – State Default / Selected / Pressed / Disabled; Icon Off / On. Pill 36, padding 0 20 inside a 1 px stroke, gap 10,
+   label Label/Md, optional leading icon 16 in text/secondary. Default glass/06 + stroke/hairline; Pressed (also :active)
+   glass/10; Selected glass/10 + 1 px accent/light stroke, label and icon accent/light; Disabled 40 % opacity.
+   Spec: ai/components.json → Chip. */
+.lv-chip {
+  display: inline-flex; align-items: center; gap: 10px; flex: none; height: 36px; padding: 0 var(--lv-space-20);
+  border: 1px solid var(--lv-stroke-hairline); border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-06); color: var(--lv-text-primary);
+  font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); white-space: nowrap;
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+  transition: background-color .25s ease, border-color .25s ease, color .25s ease;
+}
+button.lv-chip { border: 1px solid var(--lv-stroke-hairline); }
+.lv-chip > [data-slot="icon"] { width: 16px; height: 16px; color: var(--lv-text-secondary); }
+.lv-chip[data-state="pressed"], .lv-chip:not([data-state="disabled"]):not([data-state="selected"]):active { background: var(--lv-glass-10); }
+.lv-chip[data-state="selected"] { background: var(--lv-glass-10); border-color: var(--lv-accent-light); color: var(--lv-accent-light); }
+.lv-chip[data-state="selected"] > [data-slot="icon"] { color: var(--lv-accent-light); }
+.lv-chip[data-state="disabled"] { opacity: .4; cursor: default; pointer-events: none; }
+.lv-chip:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

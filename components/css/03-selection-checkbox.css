@@ -1,0 +1,19 @@
+/* Checkbox – Checked No / Yes; Disabled No / Yes. Spec: ai/components.json → Checkbox.
+   A real <input type="checkbox">: :checked / :disabled, or data-checked="yes" / data-disabled="yes" for static mock-ups.
+   24 square radius 8; checked = accent/base with a 16 Lucide check in accent/on, 1.75 px stroke at 16 as Figma draws it (drawn as a mask, the input has no children). */
+.lv-checkbox {
+  position: relative; display: inline-block; flex: none; vertical-align: middle; cursor: pointer;
+  width: 24px; height: 24px; border-radius: 8px; /* no radius-8 token; Figma radius 8 */
+  background: var(--lv-glass-06); border: 1.5px solid var(--lv-glass-40);
+  transition: background-color .2s, border-color .2s;
+}
+.lv-checkbox::after {
+  content: ""; position: absolute; left: 4px; top: 4px; width: 16px; height: 16px;
+  background: var(--lv-accent-on); opacity: 0; transform: scale(.6); transition: opacity .2s, transform .35s var(--lv-spring);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.625' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.625' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.lv-checkbox:checked, .lv-checkbox[data-checked="yes"] { background: var(--lv-accent-base); border-color: transparent; border-width: 0; }
+.lv-checkbox:checked::after, .lv-checkbox[data-checked="yes"]::after { opacity: 1; transform: none; }
+.lv-checkbox:disabled, .lv-checkbox[data-disabled="yes"] { opacity: .4; cursor: default; }
+.lv-checkbox:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

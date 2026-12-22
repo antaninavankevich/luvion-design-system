@@ -1,0 +1,11 @@
+<!-- Player Controls. Default: State=Playing (main button shows pause). For Paused set data-state="paused" and data-icon="play" on the main icon. -->
+<div class="lv-player-controls" data-state="playing">
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="previous" aria-label="Previous"><i class="lv-icon" data-icon="skip-back" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="solid" data-size="xl" data-slot="main" aria-label="Pause"><i class="lv-icon" data-icon="pause" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="next" aria-label="Next"><i class="lv-icon" data-icon="skip-forward" data-slot="icon"></i></button>
+</div>
+<div class="lv-player-controls" data-state="paused">
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="previous" aria-label="Previous"><i class="lv-icon" data-icon="skip-back" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="solid" data-size="xl" data-slot="main" aria-label="Play"><i class="lv-icon" data-icon="play" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="next" aria-label="Next"><i class="lv-icon" data-icon="skip-forward" data-slot="icon"></i></button>
+</div>

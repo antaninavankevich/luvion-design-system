@@ -1,0 +1,35 @@
+/* Text Field – State Default / Focused / Filled / Error / Disabled. 361 wide in Figma: here 361 with max-width 100%.
+   Field: glass pill 56, padding 0 20, gap 10, icon 20 on the left, text Body/Medium, no label.
+   Default = empty with a text/secondary placeholder and icon; Filled = text/primary; Focused (also :focus-within) =
+   glass/10 + 1 px accent/light stroke; Error = text and icon in status/error plus an error line under the field
+   (gap 8, padding-left 20, icon 16, Caption); Disabled = 40 % opacity. Spec: ai/components.json → Text Field. */
+.lv-text-field { display: flex; flex-direction: column; gap: var(--lv-space-8); width: 361px; max-width: 100%; color: var(--lv-text-primary); }
+.lv-text-field > [data-slot="field"] {
+  display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 var(--lv-space-20); border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-06); cursor: text;
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+  transition: background-color .25s ease, box-shadow .25s ease;
+}
+.lv-text-field [data-slot="icon"] { width: 20px; height: 20px; color: var(--lv-text-primary); }
+.lv-text-field:has(input:placeholder-shown) [data-slot="icon"] { color: var(--lv-text-secondary); }
+.lv-text-field [data-slot="input"] {
+  appearance: none; border: 0; margin: 0; padding: 0; outline: none; background: transparent;
+  flex: 1 1 0; min-width: 0; color: var(--lv-text-primary); caret-color: var(--lv-accent-light);
+  font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium);
+}
+.lv-text-field [data-slot="input"]::placeholder { color: var(--lv-text-secondary); opacity: 1; }
+
+.lv-text-field[data-state="focused"] > [data-slot="field"], .lv-text-field:not([data-state="disabled"]) > [data-slot="field"]:focus-within {
+  background: var(--lv-glass-10); box-shadow: inset 0 0 0 1px var(--lv-accent-light); }
+.lv-text-field[data-state="focused"] [data-slot="icon"], .lv-text-field > [data-slot="field"]:focus-within [data-slot="icon"] { color: var(--lv-text-primary); }
+
+.lv-text-field[data-state="error"] [data-slot="icon"], .lv-text-field[data-state="error"] [data-slot="input"] { color: var(--lv-status-error); }
+.lv-text-field > [data-slot="error"] {
+  display: flex; align-items: center; gap: var(--lv-space-6); padding-left: var(--lv-space-20); color: var(--lv-status-error);
+  font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption);
+}
+.lv-text-field > [data-slot="error"] > .lv-icon { width: 16px; height: 16px; }
+.lv-text-field:not([data-state="error"]) > [data-slot="error"] { display: none; }
+
+.lv-text-field[data-state="disabled"] { opacity: .4; pointer-events: none; }
+.lv-text-field *, .lv-text-field *::before, .lv-text-field *::after { box-sizing: border-box; }

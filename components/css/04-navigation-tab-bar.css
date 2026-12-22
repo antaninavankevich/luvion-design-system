@@ -1,0 +1,31 @@
+/* Tab Bar – Active Item 1 / Item 2 / Item 3 / Item 4. Spec: ai/components.json → Tab Bar.
+   Floating frost pill 361×64 (fixed width; 16 from the screen sides, bottom edge 34 above the screen bottom), padding 6,
+   items spread with space-between. Every item holds an icon and a label; the active one is a white pill (padding 14 18, gap 8,
+   Shadow/Thumb) that hugs icon + label in text/inverse; inactive items (padding 14 16) show the icon only, in text/tertiary.
+   Active item: data-active="1".."4" on the bar (the Figma property). It also works with aria-current="page" on an item. */
+.lv-tab-bar {
+  display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: var(--lv-space-4); flex: none;
+  width: 361px; height: 64px; padding: 6px; border-radius: var(--lv-radius-pill); /* Figma padding 6 */
+  background: var(--lv-glass-10);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-tab-bar > [data-slot="item"] {
+  appearance: none; border: 0; margin: 0; font: inherit; cursor: pointer; background: transparent;
+  display: inline-flex; flex-direction: row; align-items: center; gap: var(--lv-space-8); flex: none;
+  height: 52px; padding: 14px var(--lv-space-16); border-radius: var(--lv-radius-pill); color: var(--lv-text-tertiary);
+  transition: background-color .35s var(--lv-spring), color .2s;
+}
+.lv-tab-bar > [data-slot="item"] > [data-slot="label"] {
+  display: none; font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); white-space: nowrap;
+}
+.lv-tab-bar:not([data-active]) > [data-slot="item"]:first-child,
+.lv-tab-bar[data-active="1"] > [data-slot="item"]:nth-child(1), .lv-tab-bar[data-active="2"] > [data-slot="item"]:nth-child(2),
+.lv-tab-bar[data-active="3"] > [data-slot="item"]:nth-child(3), .lv-tab-bar[data-active="4"] > [data-slot="item"]:nth-child(4),
+.lv-tab-bar > [data-slot="item"][aria-current="page"] {
+  padding: 14px 18px; background: var(--lv-text-primary); color: var(--lv-text-inverse); box-shadow: var(--lv-shadow-shadow-thumb);
+}
+.lv-tab-bar:not([data-active]) > [data-slot="item"]:first-child > [data-slot="label"],
+.lv-tab-bar[data-active="1"] > [data-slot="item"]:nth-child(1) > [data-slot="label"], .lv-tab-bar[data-active="2"] > [data-slot="item"]:nth-child(2) > [data-slot="label"],
+.lv-tab-bar[data-active="3"] > [data-slot="item"]:nth-child(3) > [data-slot="label"], .lv-tab-bar[data-active="4"] > [data-slot="item"]:nth-child(4) > [data-slot="label"],
+.lv-tab-bar > [data-slot="item"][aria-current="page"] > [data-slot="label"] { display: inline; }
+.lv-tab-bar > [data-slot="item"]:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

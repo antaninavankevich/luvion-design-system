@@ -1,0 +1,17 @@
+/* Empty State – no variants. Spec: ai/components.json → Empty State.
+   361 wide (width 361px; data-width="fill" stretches to the container). Centred column, padding 32 0, gap 20: halo 88 (glass/06,
+   hairline, Glow/Soft) with a 36 icon in accent/light, Heading/H2 title, Body/Small text in text/secondary, Secondary Button M. */
+.lv-empty-state {
+  display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-20); width: 361px; padding: var(--lv-space-32) 0; text-align: center;
+}
+.lv-empty-state[data-width="fill"] { width: 100%; }
+.lv-empty-state > [data-slot="halo"] {
+  display: flex; align-items: center; justify-content: center; flex: none; width: 88px; height: 88px; border-radius: 48px;
+  background: var(--lv-glass-06); color: var(--lv-accent-light);
+  box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline); position: relative; isolation: isolate;
+}
+.lv-empty-state > [data-slot="halo"] .lv-icon { width: 36px; height: 36px; }
+.lv-empty-state > [data-slot="title"] { margin: 0; font: var(--lv-font-heading-h2); letter-spacing: var(--lv-tracking-heading-h2); color: var(--lv-text-primary); }
+.lv-empty-state > [data-slot="text"] { margin: 0; align-self: stretch; font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); }
+/* Glow/Soft (0 0 60 accent/soft-32) drawn as a blurred copy behind the fill, so it also shows through the translucent halo as in Figma */
+.lv-empty-state > [data-slot="halo"]::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--lv-accent-soft-32); filter: blur(30px); pointer-events: none; }

@@ -1,0 +1,11 @@
+/* Calendar Date – text Date; State Default / Streak / Today / Disabled. Spec: ai/components.json → Calendar Date.
+   Circle 44, Body/Default. Default glass/06; Streak accent/light fill with text/inverse; Today glass/04 + 1 px accent/light stroke;
+   Disabled glass/04 at 20 % (days of the next or previous month). */
+.lv-calendar-date {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; padding: 0;
+  border-radius: var(--lv-radius-pill); background: var(--lv-glass-06); color: var(--lv-text-primary);
+  font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default);
+}
+.lv-calendar-date[data-state="streak"] { background: var(--lv-accent-light); color: var(--lv-text-inverse); }
+.lv-calendar-date[data-state="today"] { background: var(--lv-glass-04); box-shadow: inset 0 0 0 1px var(--lv-accent-light); }
+.lv-calendar-date[data-state="disabled"] { background: var(--lv-glass-04); opacity: .2; cursor: default; }

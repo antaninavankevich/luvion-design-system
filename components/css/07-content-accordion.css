@@ -1,0 +1,20 @@
+/* Accordion – State Collapsed / Expanded. Spec: ai/components.json → Accordion.
+   361 wide (width 361px; data-width="fill" stretches to the container). Glass card radius 32: header 64 (padding 0 24, gap 10,
+   Title/Row title, chevron 20 in text/secondary pointing down, up when expanded, turning on a spring), content padding 0 24 24 in
+   Body/Default text/secondary, shown only when expanded. Toggle data-state on the root (the header is a <button>). */
+.lv-accordion {
+  display: flex; flex-direction: column; width: 361px; border-radius: var(--lv-radius-32); background: var(--lv-glass-06);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-accordion[data-width="fill"] { width: 100%; }
+.lv-accordion > [data-slot="header"] {
+  display: flex; align-items: center; gap: 10px; width: 100%; height: 64px; padding: 0 var(--lv-space-24); background: transparent; text-align: left;
+}
+.lv-accordion [data-slot="title"] { flex: 1 1 0; min-width: 0; font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); color: var(--lv-text-primary); }
+.lv-accordion [data-slot="chevron"] { width: 20px; height: 20px; color: var(--lv-text-secondary); transform: rotate(90deg); transition: transform .45s var(--lv-spring); }
+.lv-accordion[data-state="expanded"] [data-slot="chevron"] { transform: rotate(-90deg); }
+.lv-accordion > [data-slot="content"] { display: none; margin: 0; padding: 0 var(--lv-space-24) var(--lv-space-24); font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default); color: var(--lv-text-secondary); }
+.lv-accordion[data-state="expanded"] > [data-slot="content"] { display: block; }
+
+/* Reset for the plain <button> / <a> slots inside (classed components inside keep their own look) */
+:where(.lv-accordion) :where(button:not([class]), a:not([class])) { appearance: none; border: 0; margin: 0; font: inherit; color: inherit; text-decoration: none; cursor: pointer; }

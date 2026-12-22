@@ -26,7 +26,7 @@
       },
       "tertiary": {
         "$type": "color",
-        "$value": "#FFFFFF66"
+        "$value": "#FFFFFF85"
       },
       "inverse": {
         "$type": "color",
@@ -81,6 +81,10 @@
       "16": {
         "$type": "color",
         "$value": "#00000029"
+      },
+      "photo": {
+        "$type": "color",
+        "$value": "#070708B8"
       }
     },
     "status": {
@@ -190,19 +194,27 @@
     }
   },
   "radius": {
-    "xs": {
+    "12": {
       "$type": "dimension",
       "$value": "12px"
     },
-    "sm": {
+    "16": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "24": {
       "$type": "dimension",
       "$value": "24px"
     },
-    "md": {
+    "28": {
+      "$type": "dimension",
+      "$value": "28px"
+    },
+    "32": {
       "$type": "dimension",
       "$value": "32px"
     },
-    "lg": {
+    "44": {
       "$type": "dimension",
       "$value": "44px"
     },
@@ -212,35 +224,51 @@
     }
   },
   "space": {
-    "2xs": {
+    "2": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "4": {
       "$type": "dimension",
       "$value": "4px"
     },
-    "xs": {
+    "6": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "8": {
       "$type": "dimension",
       "$value": "8px"
     },
-    "sm": {
+    "12": {
       "$type": "dimension",
       "$value": "12px"
     },
-    "md": {
+    "16": {
       "$type": "dimension",
       "$value": "16px"
     },
-    "lg": {
+    "20": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "24": {
       "$type": "dimension",
       "$value": "24px"
     },
-    "xl": {
+    "28": {
+      "$type": "dimension",
+      "$value": "28px"
+    },
+    "32": {
       "$type": "dimension",
       "$value": "32px"
     },
-    "2xl": {
+    "48": {
       "$type": "dimension",
       "$value": "48px"
     },
-    "3xl": {
+    "64": {
       "$type": "dimension",
       "$value": "64px"
     }

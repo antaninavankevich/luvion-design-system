@@ -1,0 +1,6 @@
+/* Divider – Inset No / Yes. Spec: ai/components.json → Divider.
+   1 px stroke/hairline. 361 wide by default (max-width: 100%); data-width="fill" stretches it to its container.
+   Inset=Yes starts 20 in (inside list cards). Use <hr class="lv-divider"> or a <div>. */
+.lv-divider { display: block; flex: none; width: 361px; max-width: 100%; height: 1px; margin: 0; border: 0; background: var(--lv-stroke-hairline); }
+.lv-divider[data-width="fill"] { width: 100%; }
+.lv-divider[data-inset="yes"] { background: linear-gradient(to right, transparent var(--lv-space-20), var(--lv-stroke-hairline) var(--lv-space-20)); }

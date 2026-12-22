@@ -1,0 +1,22 @@
+/* Notification – in-app notification card. Frost card 361 wide (stretches to its container, max 100 %), radius 44,
+   padding 20, gap 20, glass/10 + Glass Frost. App icon 48: accent gradient (accent/glow → accent/base) with an accent/on
+   icon 20; title Title/Row with the time (Caption, text/tertiary) on the right; preview Body/Small text/secondary, two lines.
+   Slides from the top on a spring (add data-state="entering" to play it). Spec: ai/components.json → Notification. */
+.lv-notification {
+  display: flex; align-items: flex-start; gap: var(--lv-space-20);
+  width: 361px; max-width: 100%; padding: var(--lv-space-20); border-radius: var(--lv-radius-44);
+  background: var(--lv-glass-10); color: var(--lv-text-primary);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-notification > [data-slot="icon"] { display: flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px;
+  border-radius: var(--lv-radius-pill); background: linear-gradient(90deg, var(--lv-accent-glow), var(--lv-accent-base)); color: var(--lv-accent-on); }
+.lv-notification > [data-slot="icon"] > .lv-icon { width: 20px; height: 20px; }
+.lv-notification > [data-slot="text"] { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--lv-space-2); }
+.lv-notification [data-slot="top"] { display: flex; align-items: center; gap: var(--lv-space-12); }
+.lv-notification [data-slot="title"] { flex: 1; min-width: 0; font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lv-notification [data-slot="time"] { flex: none; font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-tertiary); }
+.lv-notification [data-slot="body"] { font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.lv-notification[data-state="entering"] { animation: lv-notification-in .6s var(--lv-spring) both; }
+@keyframes lv-notification-in { from { transform: translateY(-120%); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lv-notification[data-state="entering"] { animation: none; } }

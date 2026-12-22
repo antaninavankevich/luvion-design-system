@@ -1,0 +1,14 @@
+/* Swatch – Selected No / Yes. Slot: color (28 dot, override its colour with --lv-swatch-color). Spec: ai/components.json → Swatch.
+   40 ring; selected = 1.5 px accent/light ring (also aria-pressed="true" / aria-checked="true"). */
+.lv-swatch {
+  --lv-swatch-color: var(--lv-text-primary);
+  display: inline-flex; align-items: center; justify-content: center; flex: none; padding: 0;
+  width: 40px; height: 40px; border-radius: 50%; background: transparent;
+  box-shadow: inset 0 0 0 1.5px transparent; transition: box-shadow .25s var(--lv-spring);
+}
+.lv-swatch > [data-slot="color"] {
+  display: block; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--lv-swatch-color); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-swatch[data-selected="yes"], .lv-swatch[aria-pressed="true"], .lv-swatch[aria-checked="true"] { box-shadow: inset 0 0 0 1.5px var(--lv-accent-light); }
+.lv-swatch:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

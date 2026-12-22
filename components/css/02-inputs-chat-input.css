@@ -1,0 +1,31 @@
+/* Chat Input – State Default / Typing / Recording. Row gap 16 (room for extra buttons outside the field), 361 wide in
+   Figma: here 361 with max-width 100%. Field: glass pill 56, padding 0 4 0 20, gap 10; input Body/Medium (placeholder
+   text/secondary); action button 48 inside on the right with a 20 icon.
+   Default: voice button glass/10, mic in text/primary. Typing: send button text/primary with a text/inverse send icon.
+   Recording: voice button text/primary with a text/inverse mic, placeholder «Listening».
+   Icon names and colours are not in the spec (no icon children): mic / send-horizontal read from the Figma image.
+   Spec: ai/components.json → Chat Input. */
+.lv-chat-input { display: flex; align-items: center; gap: var(--lv-space-16); width: 361px; max-width: 100%; color: var(--lv-text-primary); }
+.lv-chat-input *, .lv-chat-input *::before, .lv-chat-input *::after { box-sizing: border-box; }
+.lv-chat-input > [data-slot="field"] {
+  display: flex; align-items: center; gap: 10px; flex: 1 1 0; min-width: 0; height: 56px;
+  padding: 0 var(--lv-space-4) 0 var(--lv-space-20); border-radius: var(--lv-radius-pill); background: var(--lv-glass-06); cursor: text;
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-chat-input [data-slot="input"] {
+  appearance: none; border: 0; margin: 0; padding: 0; outline: none; background: transparent;
+  flex: 1 1 0; min-width: 0; color: var(--lv-text-primary); caret-color: var(--lv-accent-light);
+  font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium);
+}
+.lv-chat-input [data-slot="input"]::placeholder { color: var(--lv-text-secondary); opacity: 1; }
+.lv-chat-input [data-slot="action"] {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px; padding: 0;
+  appearance: none; border: 0; margin: 0; cursor: pointer; border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-10); color: var(--lv-text-primary); transition: background-color .25s ease, transform .35s var(--lv-spring);
+}
+.lv-chat-input [data-slot="action"] > .lv-icon { width: 20px; height: 20px; }
+.lv-chat-input [data-slot="action"]:active { transform: scale(.94); }
+.lv-chat-input[data-state="typing"] [data-slot="action"], .lv-chat-input[data-state="recording"] [data-slot="action"] {
+  background: var(--lv-text-primary); color: var(--lv-text-inverse); }
+/* The Figma send icon is drawn filled */
+.lv-chat-input[data-state="typing"] [data-slot="action"] svg { fill: currentColor; }

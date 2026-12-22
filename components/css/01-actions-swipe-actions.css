@@ -1,0 +1,32 @@
+/* Swipe Actions – a 361×72 list row swiped open: the row shrinks to 222 and reveals round 56 actions (gap 12, padding 0 12).
+   Row: glass/06 pill, padding 0 20 0 16, gap 20; tile 48 glass/06 with a 20 icon; text column gap 2 with title (Title/Row)
+   and subtitle (Body/Small, text/secondary). Actions: glass/10 with a text/primary icon, destructive status/error with a
+   text/inverse icon (24). data-state="closed" gives the row the full width; the row moves on a spring.
+   As in Figma the open actions block runs 9 px past the 361 edge. Spec: ai/components.json → Swipe Actions. */
+.lv-swipe-actions { position: relative; display: flex; align-items: center; width: 361px; max-width: 100%; height: 72px; }
+.lv-swipe-actions > [data-slot="row"] {
+  display: flex; align-items: center; gap: var(--lv-space-20); flex: none;
+  width: 222px; height: 72px; padding: 0 var(--lv-space-20) 0 var(--lv-space-16); border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-06); color: var(--lv-text-primary);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+  transition: width .5s var(--lv-spring);
+}
+.lv-swipe-actions [data-slot="tile"] {
+  display: flex; align-items: center; justify-content: center; flex: none;
+  width: 48px; height: 48px; border-radius: var(--lv-radius-pill); background: var(--lv-glass-06);
+}
+.lv-swipe-actions [data-slot="tile"] > .lv-icon { width: 20px; height: 20px; }
+.lv-swipe-actions [data-slot="text"] { display: flex; flex-direction: column; gap: var(--lv-space-2); flex: 1 1 0; min-width: 0; }
+.lv-swipe-actions [data-slot="title"] { font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lv-swipe-actions [data-slot="subtitle"] { font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lv-swipe-actions > [data-slot="actions"] { display: flex; align-items: center; gap: var(--lv-space-12); flex: none; padding: 0 var(--lv-space-12); }
+.lv-swipe-actions [data-slot="action"] {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 56px; height: 56px; padding: 0; border-radius: var(--lv-radius-pill);
+  appearance: none; border: 0; margin: 0; cursor: pointer; background: var(--lv-glass-10); color: var(--lv-text-primary);
+}
+.lv-swipe-actions [data-slot="action"][data-variant="destructive"] { background: var(--lv-status-error); color: var(--lv-text-inverse); }
+.lv-swipe-actions [data-slot="action"]:active { transform: scale(.94); }
+.lv-swipe-actions[data-state="closed"] { overflow: hidden; }
+.lv-swipe-actions[data-state="closed"] > [data-slot="row"] { width: 100%; }
+.lv-swipe-actions *, .lv-swipe-actions *::before, .lv-swipe-actions *::after { box-sizing: border-box; }

@@ -1,0 +1,91 @@
+{
+ "properties": {
+  "Label": {
+   "type": "text",
+   "default": "Label"
+  },
+  "Icon": {
+   "type": "variant",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": "On"
+  }
+ },
+ "variants": [
+  {
+   "name": "Icon=On",
+   "w": "hug",
+   "h": 32,
+   "layout": {
+    "dir": "row",
+    "gap": 6,
+    "padding": [
+     8,
+     14,
+     8,
+     12
+    ],
+    "align": "CENTER/CENTER"
+   },
+   "radius": 999,
+   "fills": [
+    "glass/10"
+   ],
+   "effect": "Glass",
+   "children": [
+    {
+     "name": "Icon",
+     "w": 16,
+     "h": 16,
+     "component": "Icon/clock",
+     "iconColor": "text/secondary"
+    },
+    {
+     "name": "Label",
+     "w": "hug",
+     "h": 16,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Label",
+     "style": "Caption"
+    }
+   ]
+  },
+  {
+   "name": "Icon=Off",
+   "w": "hug",
+   "h": 32,
+   "layout": {
+    "dir": "row",
+    "gap": 6,
+    "padding": [
+     8,
+     14,
+     8,
+     14
+    ],
+    "align": "CENTER/CENTER"
+   },
+   "radius": 999,
+   "fills": [
+    "glass/10"
+   ],
+   "effect": "Glass",
+   "children": [
+    {
+     "name": "Label",
+     "w": "hug",
+     "h": 16,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Label",
+     "style": "Caption"
+    }
+   ]
+  }
+ ]
+}

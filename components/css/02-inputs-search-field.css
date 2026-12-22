@@ -1,0 +1,28 @@
+/* Search Field – State Default / Active. Glass pill 56 (361 in Figma: here 361 with max-width 100%; data-width="fill"
+   stretches it to the container), padding 0 20, gap 10: search icon 20, input Body/Medium, clear button (x 20) on the right.
+   Default: placeholder and icon in text/secondary. Active (also :focus-within): glass/10 + 1 px accent/light stroke,
+   icon text/primary, clear button visible in text/secondary. Spec: ai/components.json → Search Field. */
+.lv-search-field {
+  display: flex; align-items: center; gap: 10px; width: 361px; max-width: 100%; height: 56px; padding: 0 var(--lv-space-20);
+  border-radius: var(--lv-radius-pill); background: var(--lv-glass-06); color: var(--lv-text-primary); cursor: text;
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+  transition: background-color .25s ease, box-shadow .25s ease;
+}
+.lv-search-field[data-width="fill"] { width: 100%; max-width: none; }
+.lv-search-field [data-slot="icon"] { width: 20px; height: 20px; color: var(--lv-text-secondary); }
+.lv-search-field [data-slot="input"] {
+  appearance: none; border: 0; margin: 0; padding: 0; outline: none; background: transparent;
+  flex: 1 1 0; min-width: 0; color: var(--lv-text-primary); caret-color: var(--lv-accent-light);
+  font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium);
+}
+.lv-search-field [data-slot="input"]::placeholder { color: var(--lv-text-secondary); opacity: 1; }
+.lv-search-field [data-slot="input"]::-webkit-search-cancel-button { display: none; }
+.lv-search-field [data-slot="clear"] {
+  display: none; align-items: center; justify-content: center; flex: none; width: 20px; height: 20px; padding: 0;
+  appearance: none; border: 0; margin: 0; background: transparent; color: var(--lv-text-secondary); cursor: pointer;
+}
+.lv-search-field [data-slot="clear"] > .lv-icon { width: 20px; height: 20px; }
+.lv-search-field[data-state="active"], .lv-search-field:focus-within { background: var(--lv-glass-10); box-shadow: inset 0 0 0 1px var(--lv-accent-light); }
+.lv-search-field[data-state="active"] [data-slot="icon"], .lv-search-field:focus-within [data-slot="icon"] { color: var(--lv-text-primary); }
+.lv-search-field[data-state="active"] [data-slot="clear"], .lv-search-field:focus-within:has(input:not(:placeholder-shown)) [data-slot="clear"] { display: inline-flex; }
+.lv-search-field *, .lv-search-field *::before, .lv-search-field *::after { box-sizing: border-box; }

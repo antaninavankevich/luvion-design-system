@@ -27,10 +27,10 @@ Two Icon Buttons Glass M at y 60: back (chevron-left) at x 16, an action (more, 
 The one big number of the screen (rule T2), never inside a card:
 - optional Overline eyebrow (`text/secondary`), gap 12;
 - the value in Numeric/Hero 88 (≤ 5 glyphs) or Numeric/Large 72 (6 glyphs), `text/primary`;
-- a unit on the same baseline in Body/Default `text/secondary`;
+- a unit on the same baseline in Body/Default `text/secondary`, 8 after the value;
 - one line under it in Body/Small `text/secondary`, gap 8.
 
-Left-aligned at x 24 on overview and result screens; centred inside a Gauge L (280) on progress screens, where the Gauge sets the size (rule T5).
+Starts 16 below the header (one group with it, rule L3). Left-aligned at x 24 on overview and result screens; centred inside a Gauge L (280) on progress screens, where the Gauge sets the size (rule T5).
 
 ## Accent glow behind a gauge
 
@@ -43,7 +43,7 @@ An ellipse 220×220 centred behind the Gauge, fill `accent/base`, layer blur 70,
 | Photo | full width, 393×440 (product: 520), from y 0, Unsplash, desaturated on mono and lime |
 | Shade | the same size over the photo, linear top → bottom in `bg/base`: 50 % at 0, 0 % at 25 %, 20 % at 70 %, 100 % at 100 % |
 | Header | Detail header on top of the photo |
-| Title block | x 24, bottom at about y 430: Overline (category) or a Badge, gap 12, Heading/H1 or Display/Default title, gap 12, a row of glass/10 info pills with the Glass effect (height 32, radius 999, padding 0 12, gap 8, icon 16 `text/secondary` + Caption `text/primary`), 8 apart |
+| Title block | x 24, bottom at about y 430: Overline (category) or a Badge, gap 12, Heading/H1 or Display/Default title, gap 12, a row of glass/10 info pills with the Glass effect (height 32, radius 999, padding 8 14 8 12, gap 6, icon 16 `text/secondary` + Caption `text/primary`), 8 apart. In code: `.lv-info-pill` if present, else build it from these values and add it as a component (K3) |
 
 In CSS: `.lv-shade-hero`.
 
@@ -67,11 +67,28 @@ Under a floating Tab Bar or Toolbar so content can scroll beneath without touchi
 
 ## In-progress screen
 
-Close button (Icon Button Glass M) at x 16 y 60; optionally a Caption context line centred at y 62 (workout name, step). Main reading centred: in a Gauge L with `.lv-glow` behind it, or as a centred Numeric/Hero with an Overline eyebrow. Below it the current step in a Glass card (title, a Badge with the target on the right, a Progress Bar), then a Stat row. Player Controls at the bottom. No plasma: the screen must stay readable while moving.
+Close button (Icon Button Glass M) at x 16 y 60; optionally a Caption context line centred at y 62 (workout name, step). Main reading centred: in a Gauge L with `.lv-glow` behind it, or as a centred Numeric/Hero with an Overline eyebrow. Below it the current step in a Glass card (title, a Badge with the target on the right, a Progress Bar), then a Stat row. Player Controls at the bottom. No plasma: the screen must stay readable while moving. A full-screen photo behind it is dimmed with `scrim/photo`.
+
+## Result screen
+
+Top-level header (Caption context over H1 «Done», «Workout done»), the main reading, a Badge for a record if there is one, then a Stat row and one chart or list. It ends like the screen it returns to: the Tab Bar if the flow started from a tab, a Primary Button L «Done» if it was a modal flow (checkout, onboarding). Plasma Position=Top behind the header is allowed here.
+
+## Plasma: which position
+
+| Screen | Position |
+|---|---|
+| hero, onboarding, empty state with a Primary Button at the bottom | Bottom |
+| result or celebration with a Tab Bar | Top (Bottom would sit under the Tab Bar) |
+| a screen with a header photo-like glow only | Header (a 393 band at the top that fades out) |
+| dense data, lists, in-progress screens | none |
 
 ## Stat row
 
-Two or three Stat Tiles in a row at x 16, gap 12, equal widths, 24 below the block above.
+Two or three Stat Tiles in a row at x 16, gap 12, equal widths, 24 below the block above. In code: `<div class="lv-stat-row">`.
+
+## List in a card
+
+List Rows grouped in a Glass card (radius 32, padding 4 0, no gap between rows; rows keep their own 20 side padding).
 
 ## Vertical rhythm
 

@@ -1,0 +1,20 @@
+/* Status Bar – no variants. Spec: ai/components.json → Status Bar.
+   Full-bleed 393×54 at the top of every screen; never themed. Parts are absolutely placed in Figma too:
+   time «9:41» Title/Row at x 36 y 18; signal = four 3 wide bars (x 296–314, bottoms at y 31); battery = 26×12 outline
+   radius 4 in text/secondary at x 336 y 21 with a 20×8 radius 2 text/primary level inside. Markup in components/html/status-bar.html. */
+.lv-status-bar { position: relative; flex: none; width: 393px; height: 54px; color: var(--lv-text-primary); pointer-events: none; }
+.lv-status-bar > [data-slot="time"] {
+  position: absolute; left: 36px; top: 18px; width: 34px; text-align: center;
+  font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); color: var(--lv-text-primary);
+}
+.lv-status-bar > [data-slot="signal"] { position: absolute; left: 296px; top: 19.5px; height: 11.5px; display: flex; align-items: flex-end; gap: var(--lv-space-2); }
+.lv-status-bar > [data-slot="signal"] > i { width: 3px; border-radius: 1px; background: var(--lv-text-primary); }
+.lv-status-bar > [data-slot="signal"] > i:nth-child(1) { height: 4px; }
+.lv-status-bar > [data-slot="signal"] > i:nth-child(2) { height: 6.5px; }
+.lv-status-bar > [data-slot="signal"] > i:nth-child(3) { height: 9px; }
+.lv-status-bar > [data-slot="signal"] > i:nth-child(4) { height: 11.5px; }
+.lv-status-bar > [data-slot="battery"] {
+  position: absolute; left: 336px; top: 21px; width: 26px; height: 12px; border-radius: 4px; /* Figma radius 4 */
+  box-shadow: inset 0 0 0 1px var(--lv-text-secondary);
+}
+.lv-status-bar > [data-slot="battery"] > i { position: absolute; left: 3px; top: 2px; width: 20px; height: 8px; border-radius: 2px; background: var(--lv-text-primary); }

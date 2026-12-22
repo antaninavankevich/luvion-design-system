@@ -1,0 +1,21 @@
+/* Product Card – Favorite No / Yes; text Title, Caption, Price. Spec: ai/components.json → Product Card.
+   172 wide (two per row with gap 12 fill the 361 content width; in a grid set width: auto). Image 216 high, radius 28, glass/06 with a
+   32 image placeholder; the photo goes in <img data-slot="image"> (or a background-image on it) and covers the frame.
+   Favorite = Icon Button Glass S at 10 from the top right corner; Favorite=Yes fills the heart in accent/light.
+   Text (padding 0 4): Title Label/Md, Caption text/secondary, Price Label/Md 6 below. */
+.lv-product-card { display: flex; flex-direction: column; gap: var(--lv-space-12); width: 172px; min-width: 0; }
+.lv-product-card > [data-slot="media"] {
+  position: relative; display: flex; align-items: center; justify-content: center; height: 216px;
+  border-radius: var(--lv-radius-28); background: var(--lv-glass-06); overflow: hidden; color: var(--lv-text-tertiary);
+}
+.lv-product-card [data-slot="placeholder"] { width: 32px; height: 32px; }
+.lv-product-card [data-slot="image"] { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: center / cover no-repeat; }
+.lv-product-card [data-slot="favorite"] { position: absolute; top: 10px; right: 10px; }
+.lv-product-card[data-favorite="yes"] [data-slot="favorite"] { color: var(--lv-accent-light); }
+.lv-product-card[data-favorite="yes"] [data-slot="favorite"] svg { fill: currentColor; }
+.lv-product-card > [data-slot="text"] { display: flex; flex-direction: column; gap: var(--lv-space-2); padding: 0 var(--lv-space-4); }
+.lv-product-card [data-slot="title"], .lv-product-card [data-slot="price"] { font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); color: var(--lv-text-primary); }
+.lv-product-card [data-slot="caption"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-secondary); }
+.lv-product-card [data-slot="price"] { margin-top: var(--lv-space-6); }
+.lv-product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--lv-space-12); }
+.lv-product-grid > .lv-product-card { width: auto; }

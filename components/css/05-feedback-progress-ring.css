@@ -1,0 +1,22 @@
+/* Progress Ring – Value 35 / 75 (presets only). 72 ring: glass/10 track, accent arc with Glow/Accent, value in Label/Accent.
+   The arc length is the real value: set style="--value: <0–100>" on the root (data-value is optional, for reference).
+   Arc: 12 o'clock, clockwise, round caps, gradient accent/glow → accent/light. Spec: ai/components.json → Progress Ring.
+   The gradient is defined once per ring (<linearGradient id="lv-progress-ring-arc">); identical copies are harmless. */
+.lv-progress-ring {
+  --value: 35;
+  position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 72px; height: 72px;
+}
+.lv-progress-ring > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lv-progress-ring circle { cx: 36px; cy: 36px; r: 33.5px; fill: none; stroke-width: 5; }
+.lv-progress-ring [data-part="track"] { stroke: var(--lv-glass-10); }
+.lv-progress-ring [data-part="arc"] {
+  stroke: url(#lv-progress-ring-arc); stroke-linecap: round; stroke-dasharray: var(--value) 100;
+  transform: rotate(-90deg); transform-origin: 36px 36px;
+  filter: drop-shadow(0 8px 32px var(--lv-accent-soft-32));
+  transition: stroke-dasharray .6s var(--lv-spring);
+}
+.lv-progress-ring stop:first-child { stop-color: var(--lv-accent-glow); }
+.lv-progress-ring stop:last-child { stop-color: var(--lv-accent-light); }
+.lv-progress-ring > [data-slot="value"] { position: relative; font: var(--lv-font-label-accent); letter-spacing: var(--lv-tracking-label-accent); color: var(--lv-text-primary); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .lv-progress-ring [data-part="arc"] { transition: none; } }

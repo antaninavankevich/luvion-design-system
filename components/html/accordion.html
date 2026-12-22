@@ -1,0 +1,9 @@
+<!-- Accordion. Default: State=Collapsed. Switch data-state="expanded" (and aria-expanded) on tap; the content shows only when expanded. -->
+<div class="lv-accordion" data-state="collapsed">
+  <button type="button" data-slot="header" aria-expanded="false"><span data-slot="title">Question or section title</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></button>
+  <p data-slot="content">Answer or details. A few short lines that explain the point without making the reader scroll too much.</p>
+</div>
+<div class="lv-accordion" data-state="expanded">
+  <button type="button" data-slot="header" aria-expanded="true"><span data-slot="title">Question or section title</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></button>
+  <p data-slot="content">Answer or details. A few short lines that explain the point without making the reader scroll too much.</p>
+</div>

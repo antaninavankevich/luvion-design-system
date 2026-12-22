@@ -1,0 +1,26 @@
+/* Context Menu – Glass Frost card 250 wide, radius 32 (measured in Figma; docs text says 24), padding 12 0.
+   Items 48 tall, padding 0 24, gap 10: label (Body/Default, fills) + icon 20 on the right. A 1 px stroke/hairline divider
+   separates the destructive item (data-variant="destructive", status/error). Opens from the touch point on a spring
+   (data-state="open"). Spec: ai/components.json → Context Menu. */
+.lv-context-menu {
+  display: flex; flex-direction: column; width: 250px; padding: var(--lv-space-12) 0; border-radius: var(--lv-radius-32);
+  background: var(--lv-glass-10); color: var(--lv-text-primary);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+  transform-origin: top left;
+}
+.lv-context-menu > [data-slot="item"] {
+  display: flex; align-items: center; gap: 10px; width: 100%; height: 48px; padding: 0 var(--lv-space-24);
+  appearance: none; border: 0; margin: 0; cursor: pointer; background: transparent; color: var(--lv-text-primary); text-align: left;
+  font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default);
+  transition: background-color .2s ease;
+}
+.lv-context-menu > [data-slot="item"] > [data-slot="label"] { flex: 1 1 0; min-width: 0; }
+.lv-context-menu > [data-slot="item"] > .lv-icon { width: 20px; height: 20px; }
+.lv-context-menu > [data-slot="item"]:active, .lv-context-menu > [data-slot="item"][data-state="pressed"] { background: var(--lv-glass-06); }
+.lv-context-menu > [data-slot="item"]:focus-visible { outline: none; background: var(--lv-glass-06); }
+.lv-context-menu > [data-slot="item"][data-variant="destructive"] { color: var(--lv-status-error); }
+.lv-context-menu > [data-slot="divider"] { flex: none; height: 1px; background: var(--lv-stroke-hairline); }
+.lv-context-menu[data-state="open"] { animation: lv-context-menu-in .45s var(--lv-spring); }
+@keyframes lv-context-menu-in { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .lv-context-menu[data-state="open"] { animation: none; } }
+.lv-context-menu *, .lv-context-menu *::before, .lv-context-menu *::after { box-sizing: border-box; }

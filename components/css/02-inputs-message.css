@@ -1,0 +1,21 @@
+/* Message – Type In / Out / Typing. Bubble, padding 20, text Body/Medium text/primary; hugs the text up to 344 wide.
+   In: glass/06 + Glass Frost, radius 40 with a 4 px tail bottom-left. Out: accent message gradient (msg-from at 27 % →
+   msg-to) + Glass Frost, tail bottom-right. Typing: padding 24, gap 12, radius 32 with the tail bottom-left, three 8 px
+   dots in text/primary at 100 / 60 / 30 %. Radius 40 and tail 4 have no radius token: literals from the spec.
+   In a chat column put In on the left and Out on the right (align-self). Spec: ai/components.json → Message. */
+.lv-message {
+  display: inline-flex; flex-direction: column; gap: var(--lv-space-12); max-width: 344px; padding: var(--lv-space-20);
+  border-radius: 40px 40px 40px 4px; background: var(--lv-glass-06); color: var(--lv-text-primary);
+  font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-message[data-type="out"] {
+  border-radius: 40px 40px 4px 40px;
+  background: linear-gradient(115deg, var(--lv-accent-msg-from) 27%, var(--lv-accent-msg-to) 100%);
+}
+.lv-message[data-type="typing"] {
+  flex-direction: row; align-items: center; gap: var(--lv-space-12); padding: var(--lv-space-24); border-radius: var(--lv-radius-32) var(--lv-radius-32) var(--lv-radius-32) 4px;
+}
+.lv-message > [data-slot="dot"] { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--lv-text-primary); }
+.lv-message > [data-slot="dot"]:nth-child(2) { opacity: .6; }
+.lv-message > [data-slot="dot"]:nth-child(3) { opacity: .3; }

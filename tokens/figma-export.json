@@ -1,2059 +1,2132 @@
 {
-  "result": {
-    "collections": [
-      {
-        "name": "Luvion / Core",
-        "mode": "Dark",
-        "items": [
-          {
-            "name": "bg/base",
-            "type": "COLOR",
-            "value": "#070708",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "bg/elevated",
-            "type": "COLOR",
-            "value": "#111113",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "bg/sheet",
-            "type": "COLOR",
-            "value": "#151517",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "text/primary",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "text/secondary",
-            "type": "COLOR",
-            "value": "#FFFFFF99",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "text/tertiary",
-            "type": "COLOR",
-            "value": "#FFFFFF66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "text/inverse",
-            "type": "COLOR",
-            "value": "#070708",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "glass/04",
-            "type": "COLOR",
-            "value": "#FFFFFF0A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "glass/06",
-            "type": "COLOR",
-            "value": "#FFFFFF0F",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "glass/10",
-            "type": "COLOR",
-            "value": "#FFFFFF1A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "glass/20",
-            "type": "COLOR",
-            "value": "#FFFFFF33",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "glass/40",
-            "type": "COLOR",
-            "value": "#FFFFFF66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "glass/80",
-            "type": "COLOR",
-            "value": "#FFFFFFCC",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "stroke/hairline",
-            "type": "COLOR",
-            "value": "#FFFFFF1A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "stroke/strong",
-            "type": "COLOR",
-            "value": "#FFFFFF33",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "scrim/40",
-            "type": "COLOR",
-            "value": "#0A0A0A66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "scrim/60",
-            "type": "COLOR",
-            "value": "#0A0A0A99",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/error",
-            "type": "COLOR",
-            "value": "#FF9D9D",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/success",
-            "type": "COLOR",
-            "value": "#8FE3A8",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/warning",
-            "type": "COLOR",
-            "value": "#FFC96B",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "radius/xs",
-            "type": "FLOAT",
-            "value": 12,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "radius/sm",
-            "type": "FLOAT",
-            "value": 24,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "radius/md",
-            "type": "FLOAT",
-            "value": 32,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "radius/lg",
-            "type": "FLOAT",
-            "value": 44,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "radius/pill",
-            "type": "FLOAT",
-            "value": 999,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/2xs",
-            "type": "FLOAT",
-            "value": 4,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/xs",
-            "type": "FLOAT",
-            "value": 8,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/sm",
-            "type": "FLOAT",
-            "value": 12,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/md",
-            "type": "FLOAT",
-            "value": 16,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/lg",
-            "type": "FLOAT",
-            "value": 24,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/xl",
-            "type": "FLOAT",
-            "value": 32,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/2xl",
-            "type": "FLOAT",
-            "value": 48,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "space/3xl",
-            "type": "FLOAT",
-            "value": 64,
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/success-soft-16",
-            "type": "COLOR",
-            "value": "#8FE3A829",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/success-soft-32",
-            "type": "COLOR",
-            "value": "#8FE3A852",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/warning-soft-16",
-            "type": "COLOR",
-            "value": "#FFC96B29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/warning-soft-32",
-            "type": "COLOR",
-            "value": "#FFC96B52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/error-soft-16",
-            "type": "COLOR",
-            "value": "#FF9D9D29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "status/error-soft-32",
-            "type": "COLOR",
-            "value": "#FF9D9D52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "scrim/16",
-            "type": "COLOR",
-            "value": "#00000029",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Luvion / Accent Palette",
-        "mode": "Dark",
-        "items": [
-          {
-            "name": "violet/base",
-            "type": "COLOR",
-            "value": "#8A38F5",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/light",
-            "type": "COLOR",
-            "value": "#D4BAFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/deep",
-            "type": "COLOR",
-            "value": "#2A0E5C",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/glow",
-            "type": "COLOR",
-            "value": "#7520FC",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/on",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/pair",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/soft-16",
-            "type": "COLOR",
-            "value": "#8A38F529",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/soft-32",
-            "type": "COLOR",
-            "value": "#8A38F552",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/base",
-            "type": "COLOR",
-            "value": "#C6F53F",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/light",
-            "type": "COLOR",
-            "value": "#E5F974",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/deep",
-            "type": "COLOR",
-            "value": "#2F3D06",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/glow",
-            "type": "COLOR",
-            "value": "#9CC21F",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/on",
-            "type": "COLOR",
-            "value": "#0A0A0A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/pair",
-            "type": "COLOR",
-            "value": "#BC82F9",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/soft-16",
-            "type": "COLOR",
-            "value": "#C6F53F29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/soft-32",
-            "type": "COLOR",
-            "value": "#C6F53F52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/base",
-            "type": "COLOR",
-            "value": "#2F8BFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/light",
-            "type": "COLOR",
-            "value": "#9CCBFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/deep",
-            "type": "COLOR",
-            "value": "#061E46",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/glow",
-            "type": "COLOR",
-            "value": "#1F6FFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/on",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/pair",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/soft-16",
-            "type": "COLOR",
-            "value": "#2F8BFF29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/soft-32",
-            "type": "COLOR",
-            "value": "#2F8BFF52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/base",
-            "type": "COLOR",
-            "value": "#22D3A6",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/light",
-            "type": "COLOR",
-            "value": "#A6F5DE",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/deep",
-            "type": "COLOR",
-            "value": "#063A2E",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/glow",
-            "type": "COLOR",
-            "value": "#12B08A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/on",
-            "type": "COLOR",
-            "value": "#04140F",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/pair",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/soft-16",
-            "type": "COLOR",
-            "value": "#22D3A629",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/soft-32",
-            "type": "COLOR",
-            "value": "#22D3A652",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/base",
-            "type": "COLOR",
-            "value": "#FF5C7A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/light",
-            "type": "COLOR",
-            "value": "#FFB3C0",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/deep",
-            "type": "COLOR",
-            "value": "#560C1B",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/glow",
-            "type": "COLOR",
-            "value": "#E03A5A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/on",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/pair",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/soft-16",
-            "type": "COLOR",
-            "value": "#FF5C7A29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/soft-32",
-            "type": "COLOR",
-            "value": "#FF5C7A52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/rim",
-            "type": "COLOR",
-            "value": "#D4BAFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/rim",
-            "type": "COLOR",
-            "value": "#E5F974",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/rim",
-            "type": "COLOR",
-            "value": "#9CCBFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/rim",
-            "type": "COLOR",
-            "value": "#A6F5DE",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/rim",
-            "type": "COLOR",
-            "value": "#FFB3C0",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/halo",
-            "type": "COLOR",
-            "value": "#7520FCB2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/halo",
-            "type": "COLOR",
-            "value": "#9CC21FB2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/halo",
-            "type": "COLOR",
-            "value": "#1F6FFFB2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/halo",
-            "type": "COLOR",
-            "value": "#12B08AB2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/halo",
-            "type": "COLOR",
-            "value": "#E03A5AB2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/ember",
-            "type": "COLOR",
-            "value": "#7520FC66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/ember",
-            "type": "COLOR",
-            "value": "#9CC21F66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/ember",
-            "type": "COLOR",
-            "value": "#1F6FFF66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/ember",
-            "type": "COLOR",
-            "value": "#12B08A66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/ember",
-            "type": "COLOR",
-            "value": "#E03A5A66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/msg-from",
-            "type": "COLOR",
-            "value": "#5585D2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "blue/msg-to",
-            "type": "COLOR",
-            "value": "#778CE0",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/msg-from",
-            "type": "COLOR",
-            "value": "#8C65CC",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "violet/msg-to",
-            "type": "COLOR",
-            "value": "#A791CC",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/msg-from",
-            "type": "COLOR",
-            "value": "#27948B",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mint/msg-to",
-            "type": "COLOR",
-            "value": "#34B3AB",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/msg-from",
-            "type": "COLOR",
-            "value": "#C8404A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "coral/msg-to",
-            "type": "COLOR",
-            "value": "#E8787C",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/msg-from",
-            "type": "COLOR",
-            "value": "#28984E",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "lime/msg-to",
-            "type": "COLOR",
-            "value": "#7BCC72",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/base",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/light",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/deep",
-            "type": "COLOR",
-            "value": "#1C1C20",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/glow",
-            "type": "COLOR",
-            "value": "#C9C9D1",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/on",
-            "type": "COLOR",
-            "value": "#0A0A0A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/pair",
-            "type": "COLOR",
-            "value": "#8E8E96",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/soft-16",
-            "type": "COLOR",
-            "value": "#FFFFFF29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/soft-32",
-            "type": "COLOR",
-            "value": "#FFFFFF52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/rim",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/halo",
-            "type": "COLOR",
-            "value": "#E6E6EC8C",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/ember",
-            "type": "COLOR",
-            "value": "#FFFFFF40",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/msg-from",
-            "type": "COLOR",
-            "value": "#3A3A40",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "mono/msg-to",
-            "type": "COLOR",
-            "value": "#5C5C64",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/base",
-            "type": "COLOR",
-            "value": "#F5A65B",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/light",
-            "type": "COLOR",
-            "value": "#FBC892",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/deep",
-            "type": "COLOR",
-            "value": "#3A2210",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/glow",
-            "type": "COLOR",
-            "value": "#E8883A",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/on",
-            "type": "COLOR",
-            "value": "#1A0F05",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/pair",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/soft-16",
-            "type": "COLOR",
-            "value": "#F5A65B29",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/soft-32",
-            "type": "COLOR",
-            "value": "#F5A65B52",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/rim",
-            "type": "COLOR",
-            "value": "#FBC892",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/halo",
-            "type": "COLOR",
-            "value": "#E8883AB2",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/ember",
-            "type": "COLOR",
-            "value": "#E8883A66",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/msg-from",
-            "type": "COLOR",
-            "value": "#B86B2E",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "amber/msg-to",
-            "type": "COLOR",
-            "value": "#E89A55",
-            "alias": null,
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Luvion / Theme",
-        "mode": "Blue",
-        "items": [
-          {
-            "name": "accent/base",
-            "type": "COLOR",
-            "value": "#2F8BFF",
-            "alias": "blue/base",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/light",
-            "type": "COLOR",
-            "value": "#9CCBFF",
-            "alias": "blue/light",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/deep",
-            "type": "COLOR",
-            "value": "#061E46",
-            "alias": "blue/deep",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/glow",
-            "type": "COLOR",
-            "value": "#1F6FFF",
-            "alias": "blue/glow",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/on",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": "blue/on",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/pair",
-            "type": "COLOR",
-            "value": "#FFFFFF",
-            "alias": "blue/pair",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/soft-16",
-            "type": "COLOR",
-            "value": "#2F8BFF29",
-            "alias": "blue/soft-16",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/soft-32",
-            "type": "COLOR",
-            "value": "#2F8BFF52",
-            "alias": "blue/soft-32",
-            "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/rim",
-            "type": "COLOR",
-            "value": "#9CCBFF",
-            "alias": "blue/rim",
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/halo",
-            "type": "COLOR",
-            "value": "#1F6FFFB2",
-            "alias": "blue/halo",
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/ember",
-            "type": "COLOR",
-            "value": "#1F6FFF66",
-            "alias": "blue/ember",
-            "description": null,
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/msg-from",
-            "type": "COLOR",
-            "value": "#5585D2",
-            "alias": "blue/msg-from",
-            "description": "Outgoing message gradient (Leksa unit Message Out). Muted mid-tones so white text keeps contrast.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          },
-          {
-            "name": "accent/msg-to",
-            "type": "COLOR",
-            "value": "#778CE0",
-            "alias": "blue/msg-to",
-            "description": "Outgoing message gradient (Leksa unit Message Out). Muted mid-tones so white text keeps contrast.",
-            "scopes": [
-              "ALL_SCOPES"
-            ]
-          }
-        ]
-      }
-    ],
-    "text": [
-      {
-        "name": "Caption",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 12,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 129.99999523162842
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Footnote",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 10,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 120.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0.20000000298023224
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Overline",
-        "family": "Manrope",
-        "style": "SemiBold",
-        "size": 11,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 120.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 1.2000000476837158
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Display/Large",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 34,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 120.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": -0.5
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Display/Default",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 28,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 125
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": -0.30000001192092896
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Heading/H1",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 24,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 129.99999523162842
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": -0.20000000298023224
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Heading/H2",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 20,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 129.99999523162842
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Heading/H3",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 16,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 135.0000023841858
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Label/Accent",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 14,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 125
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Label/Md",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 14,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 125
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Label/Sm",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 12,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 114.99999761581421
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0.10000000149011612
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Body/Large",
-        "family": "Manrope",
-        "style": "Regular",
-        "size": 20,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 145.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Body/Default",
-        "family": "Manrope",
-        "style": "Regular",
-        "size": 16,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 145.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Body/Medium",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 16,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 145.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Body/Small",
-        "family": "Manrope",
-        "style": "Regular",
-        "size": 14,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 139.9999976158142
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Title/Row",
-        "family": "Manrope",
-        "style": "SemiBold",
-        "size": 17,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 129.99999523162842
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Button/Large",
-        "family": "Manrope",
-        "style": "SemiBold",
-        "size": 17,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 120.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Button/Default",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 16,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 120.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Button/Small",
-        "family": "Manrope",
-        "style": "Medium",
-        "size": 14,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 120.00000476837158
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": 0
-        },
-        "textCase": "ORIGINAL",
-        "description": null
-      },
-      {
-        "name": "Numeric/Hero",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 88,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 100
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": -3.5
-        },
-        "textCase": "ORIGINAL",
-        "description": "Unbounded 88 – the main reading of a screen, up to 5 glyphs (12:48, 22°) on a 393 screen. One per screen."
-      },
-      {
-        "name": "Numeric/Large",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 72,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 100
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": -2.5
-        },
-        "textCase": "ORIGINAL",
-        "description": "Unbounded 72 – the main reading, up to 6 glyphs full width (3 240), up to 3 glyphs inside a Gauge L (72%)."
-      },
-      {
-        "name": "Numeric/Medium",
-        "family": "Unbounded",
-        "style": "Regular",
-        "size": 48,
-        "lineHeight": {
-          "unit": "PERCENT",
-          "value": 100
-        },
-        "letterSpacing": {
-          "unit": "PIXELS",
-          "value": -1.5
-        },
-        "textCase": "ORIGINAL",
-        "description": "Unbounded 48 – values of 4–6 glyphs inside a Gauge L (7 420). Not for cards."
-      }
-    ],
-    "effects": [
-      {
-        "name": "Glass",
-        "effects": [
-          {
-            "type": "GLASS",
-            "visible": true,
-            "radius": 16,
-            "boundVariables": null,
-            "refraction": 0.800000011920929,
-            "depth": 12,
-            "lightAngle": -45,
-            "lightIntensity": 0.5,
-            "dispersion": 0.30000001192092896,
-            "splay": null,
-            "color": null
-          }
-        ],
-        "description": null
-      },
-      {
-        "name": "Glass Frost",
-        "effects": [
-          {
-            "type": "GLASS",
-            "visible": true,
-            "radius": 42,
-            "boundVariables": null,
-            "refraction": 0.800000011920929,
-            "depth": 20,
-            "lightAngle": -45,
-            "lightIntensity": 0.5,
-            "dispersion": 0.30000001192092896,
-            "splay": null,
-            "color": null
-          }
-        ],
-        "description": null
-      },
-      {
-        "name": "Glass + Glow",
-        "effects": [
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 32,
-            "boundVariables": null,
-            "color": "#2F8BFF52",
-            "offset": {
-              "x": 0,
-              "y": 8
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          },
-          {
-            "type": "GLASS",
-            "visible": true,
-            "radius": 16,
-            "boundVariables": null,
-            "refraction": 0.800000011920929,
-            "depth": 12,
-            "lightAngle": -45,
-            "lightIntensity": 0.5,
-            "dispersion": 0.30000001192092896,
-            "splay": null,
-            "color": null
-          }
-        ],
-        "description": null
-      },
-      {
-        "name": "Rim Light",
-        "effects": [
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 44,
-            "boundVariables": null,
-            "color": "#1F6FFFB2",
-            "offset": {
-              "x": 0,
-              "y": 16
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          },
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 10,
-            "boundVariables": null,
-            "color": "#1F6FFF66",
-            "offset": {
-              "x": 0,
-              "y": 3
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          },
-          {
-            "type": "INNER_SHADOW",
-            "visible": true,
-            "radius": 16,
-            "boundVariables": null,
-            "color": "#1F6FFFB2",
-            "offset": {
-              "x": 0,
-              "y": -8
-            },
-            "spread": 0,
-            "blendMode": "NORMAL"
-          },
-          {
-            "type": "INNER_SHADOW",
-            "visible": true,
-            "radius": 3,
-            "boundVariables": null,
-            "color": "#FFFFFF1F",
-            "offset": {
-              "x": 0,
-              "y": 2
-            },
-            "spread": 0,
-            "blendMode": "NORMAL"
-          },
-          {
-            "type": "GLASS",
-            "visible": true,
-            "radius": 16,
-            "boundVariables": null,
-            "refraction": 0.800000011920929,
-            "depth": 12,
-            "lightAngle": -45,
-            "lightIntensity": 0.5,
-            "dispersion": 0.30000001192092896,
-            "splay": null,
-            "color": null
-          }
-        ],
-        "description": "Dark glass with an accent rim light: outer halo, lower inner glow, top highlight, Figma Glass. Pair with fill Rim Glass and stroke Rim Stroke."
-      },
-      {
-        "name": "Shadow/Float",
-        "effects": [
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 40,
-            "boundVariables": null,
-            "color": "#00000073",
-            "offset": {
-              "x": 0,
-              "y": 16
-            },
-            "spread": -8,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          }
-        ],
-        "description": null
-      },
-      {
-        "name": "Shadow/Thumb",
-        "effects": [
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 6,
-            "boundVariables": null,
-            "color": "#00000047",
-            "offset": {
-              "x": 0,
-              "y": 2
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          },
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 16,
-            "boundVariables": null,
-            "color": "#0000001F",
-            "offset": {
-              "x": 0,
-              "y": 6
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          }
-        ],
-        "description": null
-      },
-      {
-        "name": "Glow/Accent",
-        "effects": [
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 32,
-            "boundVariables": null,
-            "color": "#2F8BFF52",
-            "offset": {
-              "x": 0,
-              "y": 8
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          }
-        ],
-        "description": null
-      },
-      {
-        "name": "Glow/Soft",
-        "effects": [
-          {
-            "type": "DROP_SHADOW",
-            "visible": true,
-            "radius": 60,
-            "boundVariables": null,
-            "color": "#2F8BFF52",
-            "offset": {
-              "x": 0,
-              "y": 0
-            },
-            "spread": 0,
-            "blendMode": "NORMAL",
-            "showShadowBehindNode": true
-          }
-        ],
-        "description": null
-      }
+ "result": {
+  "collections": [
+   {
+    "name": "Luvion / Core",
+    "mode": "Dark",
+    "items": [
+     {
+      "name": "bg/base",
+      "type": "COLOR",
+      "value": "#070708",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "bg/elevated",
+      "type": "COLOR",
+      "value": "#111113",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "bg/sheet",
+      "type": "COLOR",
+      "value": "#151517",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "text/primary",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "text/secondary",
+      "type": "COLOR",
+      "value": "#FFFFFF99",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "text/tertiary",
+      "type": "COLOR",
+      "value": "#FFFFFF85",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "text/inverse",
+      "type": "COLOR",
+      "value": "#070708",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "glass/04",
+      "type": "COLOR",
+      "value": "#FFFFFF0A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "glass/06",
+      "type": "COLOR",
+      "value": "#FFFFFF0F",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "glass/10",
+      "type": "COLOR",
+      "value": "#FFFFFF1A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "glass/20",
+      "type": "COLOR",
+      "value": "#FFFFFF33",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "glass/40",
+      "type": "COLOR",
+      "value": "#FFFFFF66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "glass/80",
+      "type": "COLOR",
+      "value": "#FFFFFFCC",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "stroke/hairline",
+      "type": "COLOR",
+      "value": "#FFFFFF1A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "stroke/strong",
+      "type": "COLOR",
+      "value": "#FFFFFF33",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "scrim/40",
+      "type": "COLOR",
+      "value": "#0A0A0A66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "scrim/60",
+      "type": "COLOR",
+      "value": "#0A0A0A99",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/error",
+      "type": "COLOR",
+      "value": "#FF9D9D",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/success",
+      "type": "COLOR",
+      "value": "#8FE3A8",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/warning",
+      "type": "COLOR",
+      "value": "#FFC96B",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/success-soft-16",
+      "type": "COLOR",
+      "value": "#8FE3A829",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/success-soft-32",
+      "type": "COLOR",
+      "value": "#8FE3A852",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/warning-soft-16",
+      "type": "COLOR",
+      "value": "#FFC96B29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/warning-soft-32",
+      "type": "COLOR",
+      "value": "#FFC96B52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/error-soft-16",
+      "type": "COLOR",
+      "value": "#FF9D9D29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "status/error-soft-32",
+      "type": "COLOR",
+      "value": "#FF9D9D52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "scrim/16",
+      "type": "COLOR",
+      "value": "#00000029",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "scrim/photo",
+      "type": "COLOR",
+      "value": "#070708B8",
+      "alias": null,
+      "description": "Dim over a full-screen photo behind live content (in-progress screens).",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "radius/12",
+      "type": "FLOAT",
+      "value": 12,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "radius/16",
+      "type": "FLOAT",
+      "value": 16,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "CORNER_RADIUS"
+      ]
+     },
+     {
+      "name": "radius/24",
+      "type": "FLOAT",
+      "value": 24,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "radius/28",
+      "type": "FLOAT",
+      "value": 28,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "CORNER_RADIUS"
+      ]
+     },
+     {
+      "name": "radius/32",
+      "type": "FLOAT",
+      "value": 32,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "radius/44",
+      "type": "FLOAT",
+      "value": 44,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "radius/pill",
+      "type": "FLOAT",
+      "value": 999,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/2",
+      "type": "FLOAT",
+      "value": 2,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "WIDTH_HEIGHT",
+       "GAP"
+      ]
+     },
+     {
+      "name": "space/4",
+      "type": "FLOAT",
+      "value": 4,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/6",
+      "type": "FLOAT",
+      "value": 6,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "WIDTH_HEIGHT",
+       "GAP"
+      ]
+     },
+     {
+      "name": "space/8",
+      "type": "FLOAT",
+      "value": 8,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/12",
+      "type": "FLOAT",
+      "value": 12,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/16",
+      "type": "FLOAT",
+      "value": 16,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/20",
+      "type": "FLOAT",
+      "value": 20,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "WIDTH_HEIGHT",
+       "GAP"
+      ]
+     },
+     {
+      "name": "space/24",
+      "type": "FLOAT",
+      "value": 24,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/28",
+      "type": "FLOAT",
+      "value": 28,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "WIDTH_HEIGHT",
+       "GAP"
+      ]
+     },
+     {
+      "name": "space/32",
+      "type": "FLOAT",
+      "value": 32,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/48",
+      "type": "FLOAT",
+      "value": 48,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "space/64",
+      "type": "FLOAT",
+      "value": 64,
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     }
     ]
-  },
-  "ms": 305
+   },
+   {
+    "name": "Luvion / Accent Palette",
+    "mode": "Dark",
+    "items": [
+     {
+      "name": "violet/base",
+      "type": "COLOR",
+      "value": "#8A38F5",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/light",
+      "type": "COLOR",
+      "value": "#D4BAFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/deep",
+      "type": "COLOR",
+      "value": "#2A0E5C",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/glow",
+      "type": "COLOR",
+      "value": "#7520FC",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/on",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/pair",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/soft-16",
+      "type": "COLOR",
+      "value": "#8A38F529",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/soft-32",
+      "type": "COLOR",
+      "value": "#8A38F552",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/base",
+      "type": "COLOR",
+      "value": "#C6F53F",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/light",
+      "type": "COLOR",
+      "value": "#E5F974",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/deep",
+      "type": "COLOR",
+      "value": "#2F3D06",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/glow",
+      "type": "COLOR",
+      "value": "#9CC21F",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/on",
+      "type": "COLOR",
+      "value": "#0A0A0A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/pair",
+      "type": "COLOR",
+      "value": "#BC82F9",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/soft-16",
+      "type": "COLOR",
+      "value": "#C6F53F29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/soft-32",
+      "type": "COLOR",
+      "value": "#C6F53F52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/base",
+      "type": "COLOR",
+      "value": "#2F8BFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/light",
+      "type": "COLOR",
+      "value": "#9CCBFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/deep",
+      "type": "COLOR",
+      "value": "#061E46",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/glow",
+      "type": "COLOR",
+      "value": "#1F6FFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/on",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/pair",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/soft-16",
+      "type": "COLOR",
+      "value": "#2F8BFF29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/soft-32",
+      "type": "COLOR",
+      "value": "#2F8BFF52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/base",
+      "type": "COLOR",
+      "value": "#22D3A6",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/light",
+      "type": "COLOR",
+      "value": "#A6F5DE",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/deep",
+      "type": "COLOR",
+      "value": "#063A2E",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/glow",
+      "type": "COLOR",
+      "value": "#12B08A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/on",
+      "type": "COLOR",
+      "value": "#04140F",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/pair",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/soft-16",
+      "type": "COLOR",
+      "value": "#22D3A629",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/soft-32",
+      "type": "COLOR",
+      "value": "#22D3A652",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/base",
+      "type": "COLOR",
+      "value": "#FF5C7A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/light",
+      "type": "COLOR",
+      "value": "#FFB3C0",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/deep",
+      "type": "COLOR",
+      "value": "#560C1B",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/glow",
+      "type": "COLOR",
+      "value": "#E03A5A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/on",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/pair",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/soft-16",
+      "type": "COLOR",
+      "value": "#FF5C7A29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/soft-32",
+      "type": "COLOR",
+      "value": "#FF5C7A52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/rim",
+      "type": "COLOR",
+      "value": "#D4BAFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/rim",
+      "type": "COLOR",
+      "value": "#E5F974",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/rim",
+      "type": "COLOR",
+      "value": "#9CCBFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/rim",
+      "type": "COLOR",
+      "value": "#A6F5DE",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/rim",
+      "type": "COLOR",
+      "value": "#FFB3C0",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/halo",
+      "type": "COLOR",
+      "value": "#7520FCB2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/halo",
+      "type": "COLOR",
+      "value": "#9CC21FB2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/halo",
+      "type": "COLOR",
+      "value": "#1F6FFFB2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/halo",
+      "type": "COLOR",
+      "value": "#12B08AB2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/halo",
+      "type": "COLOR",
+      "value": "#E03A5AB2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/ember",
+      "type": "COLOR",
+      "value": "#7520FC66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/ember",
+      "type": "COLOR",
+      "value": "#9CC21F66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/ember",
+      "type": "COLOR",
+      "value": "#1F6FFF66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/ember",
+      "type": "COLOR",
+      "value": "#12B08A66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/ember",
+      "type": "COLOR",
+      "value": "#E03A5A66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/msg-from",
+      "type": "COLOR",
+      "value": "#5585D2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "blue/msg-to",
+      "type": "COLOR",
+      "value": "#778CE0",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/msg-from",
+      "type": "COLOR",
+      "value": "#8C65CC",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "violet/msg-to",
+      "type": "COLOR",
+      "value": "#A791CC",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/msg-from",
+      "type": "COLOR",
+      "value": "#27948B",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mint/msg-to",
+      "type": "COLOR",
+      "value": "#34B3AB",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/msg-from",
+      "type": "COLOR",
+      "value": "#C8404A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "coral/msg-to",
+      "type": "COLOR",
+      "value": "#E8787C",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/msg-from",
+      "type": "COLOR",
+      "value": "#28984E",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "lime/msg-to",
+      "type": "COLOR",
+      "value": "#7BCC72",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/base",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/light",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/deep",
+      "type": "COLOR",
+      "value": "#1C1C20",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/glow",
+      "type": "COLOR",
+      "value": "#C9C9D1",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/on",
+      "type": "COLOR",
+      "value": "#0A0A0A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/pair",
+      "type": "COLOR",
+      "value": "#8E8E96",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/soft-16",
+      "type": "COLOR",
+      "value": "#FFFFFF29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/soft-32",
+      "type": "COLOR",
+      "value": "#FFFFFF52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/rim",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/halo",
+      "type": "COLOR",
+      "value": "#E6E6EC8C",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/ember",
+      "type": "COLOR",
+      "value": "#FFFFFF40",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/msg-from",
+      "type": "COLOR",
+      "value": "#3A3A40",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "mono/msg-to",
+      "type": "COLOR",
+      "value": "#5C5C64",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/base",
+      "type": "COLOR",
+      "value": "#F5A65B",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/light",
+      "type": "COLOR",
+      "value": "#FBC892",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/deep",
+      "type": "COLOR",
+      "value": "#3A2210",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/glow",
+      "type": "COLOR",
+      "value": "#E8883A",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/on",
+      "type": "COLOR",
+      "value": "#1A0F05",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/pair",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/soft-16",
+      "type": "COLOR",
+      "value": "#F5A65B29",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/soft-32",
+      "type": "COLOR",
+      "value": "#F5A65B52",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/rim",
+      "type": "COLOR",
+      "value": "#FBC892",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/halo",
+      "type": "COLOR",
+      "value": "#E8883AB2",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/ember",
+      "type": "COLOR",
+      "value": "#E8883A66",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/msg-from",
+      "type": "COLOR",
+      "value": "#B86B2E",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "amber/msg-to",
+      "type": "COLOR",
+      "value": "#E89A55",
+      "alias": null,
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Luvion / Theme",
+    "mode": "Blue",
+    "items": [
+     {
+      "name": "accent/base",
+      "type": "COLOR",
+      "value": "#2F8BFF",
+      "alias": "blue/base",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/light",
+      "type": "COLOR",
+      "value": "#9CCBFF",
+      "alias": "blue/light",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/deep",
+      "type": "COLOR",
+      "value": "#061E46",
+      "alias": "blue/deep",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/glow",
+      "type": "COLOR",
+      "value": "#1F6FFF",
+      "alias": "blue/glow",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/on",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": "blue/on",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/pair",
+      "type": "COLOR",
+      "value": "#FFFFFF",
+      "alias": "blue/pair",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/soft-16",
+      "type": "COLOR",
+      "value": "#2F8BFF29",
+      "alias": "blue/soft-16",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/soft-32",
+      "type": "COLOR",
+      "value": "#2F8BFF52",
+      "alias": "blue/soft-32",
+      "description": "Alias → Accent Palette. Re-point all accent/* to another hue to re-theme the app.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/rim",
+      "type": "COLOR",
+      "value": "#9CCBFF",
+      "alias": "blue/rim",
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/halo",
+      "type": "COLOR",
+      "value": "#1F6FFFB2",
+      "alias": "blue/halo",
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/ember",
+      "type": "COLOR",
+      "value": "#1F6FFF66",
+      "alias": "blue/ember",
+      "description": null,
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/msg-from",
+      "type": "COLOR",
+      "value": "#5585D2",
+      "alias": "blue/msg-from",
+      "description": "Outgoing message gradient (Leksa unit Message Out). Muted mid-tones so white text keeps contrast.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     },
+     {
+      "name": "accent/msg-to",
+      "type": "COLOR",
+      "value": "#778CE0",
+      "alias": "blue/msg-to",
+      "description": "Outgoing message gradient (Leksa unit Message Out). Muted mid-tones so white text keeps contrast.",
+      "scopes": [
+       "ALL_SCOPES"
+      ]
+     }
+    ]
+   }
+  ],
+  "text": [
+   {
+    "name": "Caption",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 12,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 129.99999523162842
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Footnote",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 10,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 120.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0.20000000298023224
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Overline",
+    "family": "Manrope",
+    "style": "SemiBold",
+    "size": 11,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 120.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 1.2000000476837158
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Display/Large",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 34,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 120.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": -0.5
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Display/Default",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 28,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 125
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": -0.30000001192092896
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Heading/H1",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 24,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 129.99999523162842
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": -0.20000000298023224
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Heading/H2",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 20,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 129.99999523162842
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Heading/H3",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 16,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 135.0000023841858
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Label/Accent",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 14,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 125
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Label/Md",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 14,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 125
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Label/Sm",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 12,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 114.99999761581421
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0.10000000149011612
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Body/Large",
+    "family": "Manrope",
+    "style": "Regular",
+    "size": 20,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 145.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Body/Default",
+    "family": "Manrope",
+    "style": "Regular",
+    "size": 16,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 145.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Body/Medium",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 16,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 145.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Body/Small",
+    "family": "Manrope",
+    "style": "Regular",
+    "size": 14,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 139.9999976158142
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Title/Row",
+    "family": "Manrope",
+    "style": "SemiBold",
+    "size": 17,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 129.99999523162842
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Button/Large",
+    "family": "Manrope",
+    "style": "SemiBold",
+    "size": 17,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 120.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Button/Default",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 16,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 120.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Button/Small",
+    "family": "Manrope",
+    "style": "Medium",
+    "size": 14,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 120.00000476837158
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "description": null
+   },
+   {
+    "name": "Numeric/Hero",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 88,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 100
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": -3.5
+    },
+    "textCase": "ORIGINAL",
+    "description": "Unbounded 88 – the main reading of a screen, up to 5 glyphs (12:48, 22°) on a 393 screen. One per screen."
+   },
+   {
+    "name": "Numeric/Large",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 72,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 100
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": -2.5
+    },
+    "textCase": "ORIGINAL",
+    "description": "Unbounded 72 – the main reading, up to 6 glyphs full width (3 240), up to 3 glyphs inside a Gauge L (72%)."
+   },
+   {
+    "name": "Numeric/Medium",
+    "family": "Unbounded",
+    "style": "Regular",
+    "size": 48,
+    "lineHeight": {
+     "unit": "PERCENT",
+     "value": 100
+    },
+    "letterSpacing": {
+     "unit": "PIXELS",
+     "value": -1.5
+    },
+    "textCase": "ORIGINAL",
+    "description": "Unbounded 48 – values of 4–6 glyphs inside a Gauge L (7 420). Not for cards."
+   }
+  ],
+  "effects": [
+   {
+    "name": "Glass",
+    "description": null,
+    "effects": [
+     {
+      "type": "GLASS",
+      "visible": true,
+      "radius": 16,
+      "boundVariables": null,
+      "refraction": 0.800000011920929,
+      "depth": 12,
+      "lightAngle": -45,
+      "lightIntensity": 0.5,
+      "dispersion": 0.30000001192092896,
+      "splay": null,
+      "color": null
+     }
+    ]
+   },
+   {
+    "name": "Glass Frost",
+    "description": null,
+    "effects": [
+     {
+      "type": "GLASS",
+      "visible": true,
+      "radius": 42,
+      "boundVariables": null,
+      "refraction": 0.800000011920929,
+      "depth": 20,
+      "lightAngle": -45,
+      "lightIntensity": 0.5,
+      "dispersion": 0.30000001192092896,
+      "splay": null,
+      "color": null
+     }
+    ]
+   },
+   {
+    "name": "Glass + Glow",
+    "description": null,
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 32,
+      "boundVariables": null,
+      "color": "#2F8BFF52",
+      "offset": {
+       "x": 0,
+       "y": 8
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     },
+     {
+      "type": "GLASS",
+      "visible": true,
+      "radius": 16,
+      "boundVariables": null,
+      "refraction": 0.800000011920929,
+      "depth": 12,
+      "lightAngle": -45,
+      "lightIntensity": 0.5,
+      "dispersion": 0.30000001192092896,
+      "splay": null,
+      "color": null
+     }
+    ]
+   },
+   {
+    "name": "Rim Light",
+    "description": "Dark glass with an accent rim light: outer halo, lower inner glow, top highlight, Figma Glass. Pair with fill Rim Glass and stroke Rim Stroke.",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 44,
+      "boundVariables": null,
+      "color": "#1F6FFFB2",
+      "offset": {
+       "x": 0,
+       "y": 16
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     },
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 10,
+      "boundVariables": null,
+      "color": "#1F6FFF66",
+      "offset": {
+       "x": 0,
+       "y": 3
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     },
+     {
+      "type": "INNER_SHADOW",
+      "visible": true,
+      "radius": 16,
+      "boundVariables": null,
+      "color": "#1F6FFFB2",
+      "offset": {
+       "x": 0,
+       "y": -8
+      },
+      "spread": 0,
+      "blendMode": "NORMAL"
+     },
+     {
+      "type": "INNER_SHADOW",
+      "visible": true,
+      "radius": 3,
+      "boundVariables": null,
+      "color": "#FFFFFF1F",
+      "offset": {
+       "x": 0,
+       "y": 2
+      },
+      "spread": 0,
+      "blendMode": "NORMAL"
+     },
+     {
+      "type": "GLASS",
+      "visible": true,
+      "radius": 16,
+      "boundVariables": null,
+      "refraction": 0.800000011920929,
+      "depth": 12,
+      "lightAngle": -45,
+      "lightIntensity": 0.5,
+      "dispersion": 0.30000001192092896,
+      "splay": null,
+      "color": null
+     }
+    ]
+   },
+   {
+    "name": "Shadow/Float",
+    "description": null,
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 40,
+      "boundVariables": null,
+      "color": "#00000073",
+      "offset": {
+       "x": 0,
+       "y": 16
+      },
+      "spread": -8,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     }
+    ]
+   },
+   {
+    "name": "Shadow/Thumb",
+    "description": null,
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 6,
+      "boundVariables": null,
+      "color": "#00000047",
+      "offset": {
+       "x": 0,
+       "y": 2
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     },
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 16,
+      "boundVariables": null,
+      "color": "#0000001F",
+      "offset": {
+       "x": 0,
+       "y": 6
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     }
+    ]
+   },
+   {
+    "name": "Glow/Accent",
+    "description": null,
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 32,
+      "boundVariables": null,
+      "color": "#2F8BFF52",
+      "offset": {
+       "x": 0,
+       "y": 8
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     }
+    ]
+   },
+   {
+    "name": "Glow/Soft",
+    "description": null,
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "visible": true,
+      "radius": 60,
+      "boundVariables": null,
+      "color": "#2F8BFF52",
+      "offset": {
+       "x": 0,
+       "y": 0
+      },
+      "spread": 0,
+      "blendMode": "NORMAL",
+      "showShadowBehindNode": true
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -1,0 +1,14 @@
+/* Nav Bar – Type Large / Compact. Spec: ai/components.json → Nav Bar.
+   Full-bleed 393 wide (width: 100% of the screen), placed under the Status Bar. Padding 12 20 (Large: 12 20 16 20).
+   Bar row 48: Icon Button Glass M at both ends (reused, not restyled). Large: title block below (gap 20, inner padding 0 12, gap 12):
+   Title Display/Large, Subtitle Body/Default text/secondary. Compact: Title Heading/H3 centred between the buttons. */
+.lv-nav-bar { display: flex; flex-direction: column; gap: var(--lv-space-20); flex: none; width: 393px; max-width: 100%; padding: var(--lv-space-12) var(--lv-space-20) var(--lv-space-16); }
+.lv-nav-bar > [data-slot="bar"] { display: flex; flex-direction: row; align-items: center; justify-content: space-between; height: 48px; }
+.lv-nav-bar > [data-slot="heading"] { display: flex; flex-direction: column; gap: var(--lv-space-12); padding: 0 var(--lv-space-12); }
+.lv-nav-bar [data-slot="title"] { margin: 0; font: var(--lv-font-display-large); letter-spacing: var(--lv-tracking-display-large); color: var(--lv-text-primary); }
+.lv-nav-bar [data-slot="subtitle"] { margin: 0; font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default); color: var(--lv-text-secondary); }
+.lv-nav-bar[data-type="compact"] { padding: var(--lv-space-12) var(--lv-space-20); }
+.lv-nav-bar[data-type="compact"] [data-slot="title"] {
+  flex: 1 1 0; min-width: 0; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font: var(--lv-font-heading-h3); letter-spacing: var(--lv-tracking-heading-h3);
+}

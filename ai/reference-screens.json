@@ -5374,7 +5374,7 @@
     "w": 393,
     "h": 852,
     "fills": [
-     "#070708 72%"
+     "scrim/photo"
     ]
    },
    {
@@ -5583,7 +5583,7 @@
         "y": 4,
         "w": 74,
         "h": 32,
-        "component": "Badge / Type=Status, Tone=Accent",
+        "component": "Badge / Type=Status, Tone=Neutral",
         "layout": {
          "dir": "row",
          "gap": 12,
@@ -5597,13 +5597,19 @@
         },
         "radius": 999,
         "fills": [
-         "glass/10"
+         "glass/10",
+         "gradient-linear"
         ],
         "strokes": [
-         "accent/light"
+         "glass/20",
+         "gradient-linear"
         ],
         "strokeWeight": 1,
-        "effect": "Glass"
+        "effect": "Glass",
+        "gradient": [
+         "#FFFFFF 14% @0",
+         "#FFFFFF 0% @60"
+        ]
        }
       ]
      },
@@ -5626,7 +5632,7 @@
     "name": "stats",
     "type": "FRAME",
     "x": 16,
-    "y": 446,
+    "y": 458,
     "w": 361,
     "h": 110,
     "layout": {

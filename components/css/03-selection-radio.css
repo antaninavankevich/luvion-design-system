@@ -1,0 +1,17 @@
+/* Radio – Selected No / Yes; Disabled No / Yes. Spec: ai/components.json → Radio.
+   A real <input type="radio">: :checked / :disabled, or data-selected="yes" / data-disabled="yes" for static mock-ups.
+   24 circle, glass/06 fill; off = 1.5 glass/40 ring, on = 2 accent/base ring with a 10 accent/base dot. */
+.lv-radio {
+  position: relative; display: inline-block; flex: none; vertical-align: middle; cursor: pointer;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--lv-glass-06); border: 1.5px solid var(--lv-glass-40);
+  transition: border-color .2s;
+}
+.lv-radio::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%;
+  background: var(--lv-accent-base); transform: scale(0); transition: transform .35s var(--lv-spring);
+}
+.lv-radio:checked, .lv-radio[data-selected="yes"] { border: 2px solid var(--lv-accent-base); }
+.lv-radio:checked::after, .lv-radio[data-selected="yes"]::after { transform: none; }
+.lv-radio:disabled, .lv-radio[data-disabled="yes"] { opacity: .4; cursor: default; }
+.lv-radio:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

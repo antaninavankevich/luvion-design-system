@@ -1,0 +1,30 @@
+/* Bottom Sheet – frost sheet from the bottom edge, full width 393 (width 100 % of the screen), radius 44 on top,
+   glass/10 + Glass Frost. Column, gap 24, padding 16 24 32 24, centred: grabber 36×5 glass/20, title Heading/H2,
+   options (column, gap 16, fill), main action (Button Primary L, data-width="fill"). Option: pill, padding 20 32,
+   glass/06; title Body/Medium, description Body/Small text/secondary; the selected one glass/10 with a 1.5 accent/light
+   stroke and an accent/light check. Behind it: .lv-bottom-sheet-scrim (scrim/60 + blur 20) over the screen.
+   Spec: ai/components.json → Bottom Sheet. */
+.lv-bottom-sheet {
+  display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-24);
+  width: 393px; max-width: 100%; padding: var(--lv-space-16) var(--lv-space-24) var(--lv-space-32);
+  border-radius: var(--lv-radius-44) var(--lv-radius-44) 0 0;
+  background: var(--lv-glass-10); color: var(--lv-text-primary);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 1px 0 0 var(--lv-stroke-hairline);
+}
+.lv-bottom-sheet > [data-slot="grabber"] { width: 36px; height: 5px; border-radius: var(--lv-radius-pill); background: var(--lv-glass-20); }
+.lv-bottom-sheet > [data-slot="title"] { margin: 0; font: var(--lv-font-heading-h2); letter-spacing: var(--lv-tracking-heading-h2); text-align: center; }
+.lv-bottom-sheet > [data-slot="options"] { display: flex; flex-direction: column; gap: var(--lv-space-16); width: 100%; }
+.lv-bottom-sheet [data-slot="option"] {
+  box-sizing: border-box; display: flex; align-items: center; gap: var(--lv-space-20); width: 100%; min-height: 84px;
+  padding: var(--lv-space-20) var(--lv-space-32); border-radius: var(--lv-radius-pill);
+  appearance: none; border: 0; margin: 0; cursor: pointer; text-align: left; font: inherit; color: inherit;
+  background: var(--lv-glass-06);
+}
+.lv-bottom-sheet [data-slot="option"] > span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--lv-space-2); }
+.lv-bottom-sheet [data-slot="option-title"] { font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium); }
+.lv-bottom-sheet [data-slot="option-text"] { font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); }
+.lv-bottom-sheet [data-slot="option"] > .lv-icon { display: none; color: var(--lv-accent-light); }
+.lv-bottom-sheet [data-slot="option"][aria-checked="true"] { background: var(--lv-glass-10); box-shadow: inset 0 0 0 1.5px var(--lv-accent-light); }
+.lv-bottom-sheet [data-slot="option"][aria-checked="true"] > .lv-icon { display: inline-flex; }
+.lv-bottom-sheet > .lv-button { width: 100%; }
+.lv-bottom-sheet-scrim { position: absolute; inset: 0; background: var(--lv-scrim-60); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }

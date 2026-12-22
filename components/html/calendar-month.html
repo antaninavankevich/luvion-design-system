@@ -1,0 +1,54 @@
+<!-- Calendar Month. No variants. 393×520 on a Plasma background, radius 48: header with a back Icon Button, a grid of Calendar Dates (Streak, Today, Disabled for other months) and the month switcher. -->
+<div class="lv-calendar-month">
+  <div class="lv-plasma" data-position="bottom"><i></i><i></i><i></i><i></i></div>
+  <div data-slot="content">
+    <div data-slot="header">
+      <button class="lv-icon-button" data-style="glass" data-size="l" aria-label="Back"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+      <h2 data-slot="title">Calendar</h2>
+      <span></span>
+    </div>
+    <div data-slot="grid">
+      <span data-slot="weekday">Mon</span><span data-slot="weekday">Tue</span><span data-slot="weekday">Wed</span><span data-slot="weekday">Thu</span><span data-slot="weekday">Fri</span><span data-slot="weekday">Sat</span><span data-slot="weekday">Sun</span>
+      <button class="lv-calendar-date" data-state="disabled" disabled>31</button>
+      <button class="lv-calendar-date" data-state="streak">1</button>
+      <button class="lv-calendar-date" data-state="default">2</button>
+      <button class="lv-calendar-date" data-state="default">3</button>
+      <button class="lv-calendar-date" data-state="default">4</button>
+      <button class="lv-calendar-date" data-state="default">5</button>
+      <button class="lv-calendar-date" data-state="streak">6</button>
+      <button class="lv-calendar-date" data-state="streak">7</button>
+      <button class="lv-calendar-date" data-state="streak">8</button>
+      <button class="lv-calendar-date" data-state="streak">9</button>
+      <button class="lv-calendar-date" data-state="streak">10</button>
+      <button class="lv-calendar-date" data-state="streak">11</button>
+      <button class="lv-calendar-date" data-state="today" aria-current="date">12</button>
+      <button class="lv-calendar-date" data-state="default">13</button>
+      <button class="lv-calendar-date" data-state="default">14</button>
+      <button class="lv-calendar-date" data-state="default">15</button>
+      <button class="lv-calendar-date" data-state="default">16</button>
+      <button class="lv-calendar-date" data-state="default">17</button>
+      <button class="lv-calendar-date" data-state="default">18</button>
+      <button class="lv-calendar-date" data-state="default">19</button>
+      <button class="lv-calendar-date" data-state="default">20</button>
+      <button class="lv-calendar-date" data-state="default">21</button>
+      <button class="lv-calendar-date" data-state="default">22</button>
+      <button class="lv-calendar-date" data-state="default">23</button>
+      <button class="lv-calendar-date" data-state="default">24</button>
+      <button class="lv-calendar-date" data-state="default">25</button>
+      <button class="lv-calendar-date" data-state="default">26</button>
+      <button class="lv-calendar-date" data-state="default">27</button>
+      <button class="lv-calendar-date" data-state="default">28</button>
+      <button class="lv-calendar-date" data-state="default">29</button>
+      <button class="lv-calendar-date" data-state="default">30</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>1</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>2</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>3</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>4</button>
+    </div>
+    <div data-slot="switcher">
+      <button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Previous month"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+      <button type="button" data-slot="month"><span data-slot="month-label">November 2026</span><i class="lv-icon" data-icon="chevron-left"></i></button>
+      <button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Next month"><i class="lv-icon" data-icon="chevron-right" data-slot="icon"></i></button>
+    </div>
+  </div>
+</div>

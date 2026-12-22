@@ -1,0 +1,32 @@
+/* Badge – Type Status / Counter; Tone Accent / Neutral / Success / Warning / Error (Counter: Accent / Error). Slot: label.
+   Status: pill 32, padding 0 20, Label/Sm, Glass effect, 1 px stroke in the tone (the one allowed outline).
+   Neutral and status tones add a white sheen (14 % → 0 % at 60 %, top to bottom) on fill and stroke.
+   Counter: solid pill 18, padding 0 4, text/inverse, Shadow/Thumb. Spec: ai/components.json → Badge. */
+.lv-badge {
+  --badge-fill: var(--lv-glass-10); --badge-stroke: var(--lv-accent-light); --badge-sheen: transparent;
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: var(--lv-space-12); flex: none;
+  height: 32px; padding: 0 var(--lv-space-20); border-radius: var(--lv-radius-pill);
+  font: var(--lv-font-label-sm); letter-spacing: var(--lv-tracking-label-sm); white-space: nowrap;
+  color: var(--lv-accent-light);
+  background: linear-gradient(180deg, var(--badge-sheen) 0%, transparent 60%), var(--badge-fill);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+}
+.lv-badge::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(180deg, var(--badge-sheen) 0%, transparent 60%), var(--badge-stroke);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.lv-badge[data-tone="neutral"] { --badge-stroke: var(--lv-glass-20); --badge-sheen: rgb(255 255 255 / .14); color: var(--lv-glass-80); }
+.lv-badge[data-tone="success"] { --badge-fill: var(--lv-status-success-soft-16); --badge-stroke: var(--lv-status-success-soft-32); --badge-sheen: rgb(255 255 255 / .14); color: var(--lv-status-success); }
+.lv-badge[data-tone="warning"] { --badge-fill: var(--lv-status-warning-soft-16); --badge-stroke: var(--lv-status-warning-soft-32); --badge-sheen: rgb(255 255 255 / .14); color: var(--lv-status-warning); }
+.lv-badge[data-tone="error"] { --badge-fill: var(--lv-status-error-soft-16); --badge-stroke: var(--lv-status-error-soft-32); --badge-sheen: rgb(255 255 255 / .14); color: var(--lv-status-error); }
+
+/* Counter: solid */
+.lv-badge[data-type="counter"] {
+  min-width: 18px; height: 18px; padding: 0 var(--lv-space-4); gap: 0;
+  background: var(--lv-accent-light); color: var(--lv-text-inverse); box-shadow: var(--lv-shadow-shadow-thumb);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+.lv-badge[data-type="counter"]::before { content: none; }
+.lv-badge[data-type="counter"][data-tone="error"] { background: var(--lv-status-error); }

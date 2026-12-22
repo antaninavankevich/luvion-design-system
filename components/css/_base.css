@@ -1,0 +1,27 @@
+/* Luvion components – base layer. Needs tokens/luvion.css loaded first.
+   Conventions (components/README.md):
+   - one class per component: .lv-<component-name-in-kebab-case>;
+   - every Figma variant property is a data attribute: data-<property>="<value>", both in kebab case
+     (Figma «Style=Glass, Size=XL» → data-style="glass" data-size="xl"); the default value may be omitted;
+   - text and icon slots are children with data-slot="<slot>" (Label, Value, Title… in kebab case);
+   - icons: <i class="lv-icon" data-icon="<lucide-name>"></i>, filled in by components/luvion.js. */
+
+.lv-screen {
+  position: relative; width: 393px; height: 852px; overflow: hidden;
+  background: var(--lv-bg-base); color: var(--lv-text-primary);
+  font: var(--lv-font-body-default); -webkit-font-smoothing: antialiased;
+}
+:where(.lv-screen *, [class^="lv-"], [class*=" lv-"], [class^="lv-"] *, [class*=" lv-"] *)::before, :where(.lv-screen *, [class^="lv-"], [class*=" lv-"], [class^="lv-"] *, [class*=" lv-"] *)::after, :where(.lv-screen *, [class^="lv-"], [class*=" lv-"], [class^="lv-"] *, [class*=" lv-"] *) { box-sizing: border-box; }
+
+/* Icons: Lucide, stroke 1.75, colour from the parent (currentColor). */
+.lv-icon { display: inline-flex; flex: none; width: 24px; height: 24px; color: inherit; }
+.lv-icon > svg { width: 100%; height: 100%; display: block; }
+.lv-icon[data-size="20"] { width: 20px; height: 20px; }
+.lv-icon[data-size="16"] { width: 16px; height: 16px; }
+
+/* Glass surface helper used by many components: fill, backdrop blur and the 1 px hairline edge (rule C3). */
+.lv-glass-surface { -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline); }
+
+/* Reset for interactive roots */
+button:where([class^="lv-"]) { appearance: none; border: 0; margin: 0; cursor: pointer; color: inherit; font: inherit; }
+input:where([class^="lv-"]), textarea:where([class^="lv-"]) { appearance: none; border: 0; margin: 0; color: inherit; font: inherit; outline: none; }

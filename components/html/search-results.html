@@ -1,0 +1,18 @@
+<!-- Search Results. No variants. Search Field (Active), recent queries as Chips with a clock icon, results as rows; wrap the matching part of each title in <mark> (accent/light). -->
+<div class="lv-search-results">
+  <label class="lv-search-field" data-state="active" data-width="fill"><i class="lv-icon" data-icon="search" data-slot="icon"></i><input type="search" data-slot="input" placeholder="Search" value="Text"><button type="button" data-slot="clear" aria-label="Clear"><i class="lv-icon" data-icon="x"></i></button></label>
+  <div data-slot="recent">
+    <span data-slot="overline">Recent</span>
+    <div data-slot="chips">
+      <button class="lv-chip" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">Query</span></button>
+      <button class="lv-chip" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">Query</span></button>
+      <button class="lv-chip" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">Query</span></button>
+    </div>
+  </div>
+  <div data-slot="results">
+    <span data-slot="overline">Results</span>
+    <a data-slot="result" href="#"><span data-slot="tile"><i class="lv-icon" data-icon="book-open"></i></span><span data-slot="text"><span data-slot="title"><mark>Result</mark> title</span><span data-slot="supporting-text">Supporting text</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+    <a data-slot="result" href="#"><span data-slot="tile"><i class="lv-icon" data-icon="message-circle"></i></span><span data-slot="text"><span data-slot="title"><mark>Result</mark> title</span><span data-slot="supporting-text">Supporting text</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+    <a data-slot="result" href="#"><span data-slot="tile"><i class="lv-icon" data-icon="user"></i></span><span data-slot="text"><span data-slot="title"><mark>Result</mark> title</span><span data-slot="supporting-text">Supporting text</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+<!-- Cart Item. No variants (text Title, Caption, Price). Photo in <img data-slot="image"> inside media; without it the placeholder shows. Quantity uses two Icon Buttons Ghost S. -->
+<div class="lv-cart-item">
+  <div data-slot="media"><i class="lv-icon" data-icon="image" data-slot="placeholder"></i></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+  <div data-slot="quantity">
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Decrease"><i class="lv-icon" data-icon="minus" data-slot="icon"></i></button>
+    <span data-slot="value">1</span>
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Increase"><i class="lv-icon" data-icon="plus" data-slot="icon"></i></button>
+  </div>
+</div>
+<div class="lv-cart-item">
+  <div data-slot="media"><span data-slot="image" role="img" aria-label="Product photo" style="background-image: linear-gradient(160deg, var(--lv-glass-20), var(--lv-bg-elevated) 70%)"></span></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+  <div data-slot="quantity">
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Decrease"><i class="lv-icon" data-icon="minus" data-slot="icon"></i></button>
+    <span data-slot="value">2</span>
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Increase"><i class="lv-icon" data-icon="plus" data-slot="icon"></i></button>
+  </div>
+</div>

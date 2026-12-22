@@ -1,0 +1,19 @@
+/* Bar Chart – no variants; takes real data. Spec: ai/components.json → Bar Chart.
+   Default 329×148 (the inside of a 361 card with padding 16); data-width="fill" stretches to the container. N columns share the width.
+   Each column: bar 24 wide, radius 12, glass/10, height from the data, then 8 gap and a Caption label in text/tertiary.
+   Height: style="--h: 64" on the bar (px, 8–120), or style="--p: 40" (percent of 120). One column carries data-current:
+   its bar is accent/base and its label text/primary. No axis, no value labels. */
+.lv-bar-chart { display: flex; align-items: flex-end; width: 329px; height: 148px; }
+.lv-bar-chart[data-width="fill"] { width: 100%; }
+.lv-bar-chart > [data-slot="column"] {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: var(--lv-space-8);
+  flex: 1 1 0; min-width: 0; height: 100%;
+}
+.lv-bar-chart [data-slot="bar"] {
+  display: block; width: 24px; border-radius: var(--lv-radius-12); background: var(--lv-glass-10);
+  height: clamp(8px, calc(var(--h, 0) * 1px + var(--p, 0) * 1.2px), 124px);
+  transition: height .5s var(--lv-spring);
+}
+.lv-bar-chart [data-slot="label"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-tertiary); white-space: nowrap; }
+.lv-bar-chart > [data-current] [data-slot="bar"] { background: var(--lv-accent-base); }
+.lv-bar-chart > [data-current] [data-slot="label"] { color: var(--lv-text-primary); }

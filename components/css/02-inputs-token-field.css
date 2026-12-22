@@ -1,0 +1,27 @@
+/* Token Field – Glass field 361 (max-width 100%), radius 32 (measured; docs text says 24), glass/10 with a 1 px accent/light
+   stroke (focused), padding 16 inside the stroke, tokens wrap with gap 12 across and 8 down, then the input.
+   Token: glass/10 pill 42, padding 12 12 12 16, gap 10, label Label/Md, remove button x 16 in text/secondary.
+   Input: Body/Medium, placeholder text/secondary. Spec: ai/components.json → Token Field. */
+.lv-token-field {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--lv-space-8) var(--lv-space-12);
+  width: 361px; max-width: 100%; padding: var(--lv-space-16); border: 1px solid var(--lv-accent-light); border-radius: var(--lv-radius-32);
+  background: var(--lv-glass-10); color: var(--lv-text-primary); cursor: text;
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+}
+.lv-token-field > [data-slot="token"] {
+  display: inline-flex; align-items: center; gap: 10px; flex: none; height: 42px;
+  padding: var(--lv-space-12) var(--lv-space-12) var(--lv-space-12) var(--lv-space-16); border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-10); font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); white-space: nowrap; cursor: default;
+}
+.lv-token-field [data-slot="remove"] {
+  display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; padding: 0;
+  appearance: none; border: 0; margin: 0; background: transparent; color: var(--lv-text-secondary); cursor: pointer;
+}
+.lv-token-field [data-slot="remove"] > .lv-icon { width: 16px; height: 16px; }
+.lv-token-field [data-slot="input"] {
+  appearance: none; border: 0; margin: 0; padding: 0; outline: none; background: transparent;
+  flex: 1 1 60px; min-width: 60px; color: var(--lv-text-primary); caret-color: var(--lv-accent-light);
+  font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium);
+}
+.lv-token-field [data-slot="input"]::placeholder { color: var(--lv-text-secondary); opacity: 1; }
+.lv-token-field *, .lv-token-field *::before, .lv-token-field *::after { box-sizing: border-box; }

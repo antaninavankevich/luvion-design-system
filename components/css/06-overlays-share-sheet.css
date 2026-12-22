@@ -1,0 +1,47 @@
+/* Share Sheet – no variants. Spec: ai/components.json → Share Sheet.
+   Full-bleed 393 sheet at the bottom of the screen (width 100% of a 393 screen; top corners 48, bottom square).
+   Frost glass/10, padding 16 0 32, gap 24: grabber, header (thumb 44, title, link, close 32), people (Avatar md + name),
+   app tiles (58, radius 24) and the actions list (glass/06 card radius 32, 52 rows). Rows of people / apps spread with space-between. */
+.lv-share-sheet {
+  display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-24); width: 393px;
+  padding: var(--lv-space-16) 0 var(--lv-space-32); border-radius: 48px 48px 0 0;
+  background: var(--lv-glass-10);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-share-sheet[data-width="fill"] { width: 100%; }
+.lv-share-sheet > [data-slot="grabber"] { width: 36px; height: 5px; border-radius: 3px; background: var(--lv-glass-20); flex: none; }
+.lv-share-sheet > [data-slot="header"] { display: flex; align-items: center; gap: var(--lv-space-16); align-self: stretch; padding: 0 var(--lv-space-24); }
+.lv-share-sheet [data-slot="thumb"] { flex: none; width: 44px; height: 44px; border-radius: var(--lv-radius-16); background: var(--lv-glass-10) center / cover no-repeat; object-fit: cover; }
+.lv-share-sheet [data-slot="text"] { display: flex; flex-direction: column; gap: var(--lv-space-2); flex: 1 1 0; min-width: 0; }
+.lv-share-sheet [data-slot="title"] { font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); color: var(--lv-text-primary); }
+.lv-share-sheet [data-slot="subtitle"] { font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); }
+.lv-share-sheet [data-slot="close"] {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 32px; height: 32px; padding: 0;
+  border-radius: var(--lv-radius-pill); background: var(--lv-glass-10); color: var(--lv-text-secondary);
+}
+.lv-share-sheet [data-slot="close"] .lv-icon { width: 16px; height: 16px; }
+.lv-share-sheet > [data-slot="people"], .lv-share-sheet > [data-slot="apps"] {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: var(--lv-space-24); align-self: stretch; padding: 0 36px;
+}
+.lv-share-sheet [data-slot="person"], .lv-share-sheet [data-slot="app"] {
+  display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-12); padding: 0; background: transparent;
+}
+.lv-share-sheet [data-slot="name"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-secondary); white-space: nowrap; }
+.lv-share-sheet [data-slot="tile"] {
+  display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: var(--lv-radius-24);
+  background: var(--lv-glass-10); color: var(--lv-text-primary);
+}
+.lv-share-sheet > [data-slot="actions"] {
+  display: flex; flex-direction: column; align-self: stretch; margin: 0 var(--lv-space-24);
+  border-radius: var(--lv-radius-32); background: var(--lv-glass-06); overflow: hidden;
+}
+.lv-share-sheet [data-slot="action"] {
+  display: flex; align-items: center; gap: 10px; width: 100%; height: 52px; padding: 0 var(--lv-space-24); background: transparent;
+  font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default); color: var(--lv-text-primary); text-align: left;
+}
+.lv-share-sheet [data-slot="action"] > [data-slot="label"] { flex: 1 1 0; }
+.lv-share-sheet [data-slot="action"] .lv-icon { width: 20px; height: 20px; }
+.lv-share-sheet [data-slot="action"]:active { background: var(--lv-glass-06); }
+
+/* Reset for the plain <button> / <a> slots inside (classed components inside keep their own look) */
+:where(.lv-share-sheet) :where(button:not([class]), a:not([class])) { appearance: none; border: 0; margin: 0; font: inherit; color: inherit; text-decoration: none; cursor: pointer; }

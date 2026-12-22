@@ -1,0 +1,38 @@
+/* Gauge – Type Ring / Half; Size M 140 / L 280; Length Short / Long. Slots: value, label.
+   The arc length is the real value: set style="--value: <0–100>" on the root; never round it to a variant.
+   Ring: arc from 12 o'clock clockwise. Half: from the left end to the right. Round caps, glass/10 track, accent/light arc,
+   stroke 7 (M) / 12 (L). Value text: Short ≤ 3 glyphs (L Numeric/Large, M Heading/H1), Long 4–6 glyphs (L Numeric/Medium,
+   M Heading/H2); safe side inset L Ring 44, L Half 28, M 18. Spec: ai/components.json → Gauge. */
+.lv-gauge {
+  --value: 72; --gauge-c: 70px; --gauge-r: 66.5px; --gauge-stroke: 7;
+  position: relative; display: inline-flex; flex: none; width: 140px; height: 140px;
+}
+.lv-gauge > svg { position: absolute; left: 0; top: 0; width: 100%; height: calc(var(--gauge-c) * 2); overflow: visible; pointer-events: none; }
+.lv-gauge circle { cx: var(--gauge-c); cy: var(--gauge-c); r: var(--gauge-r); fill: none; stroke-width: var(--gauge-stroke); stroke-linecap: round;
+  transform: rotate(-90deg); transform-origin: var(--gauge-c) var(--gauge-c); }
+.lv-gauge [data-part="track"] { stroke: var(--lv-glass-10); }
+.lv-gauge [data-part="arc"] { stroke: var(--lv-accent-light); stroke-dasharray: var(--value) 100; transition: stroke-dasharray .6s var(--lv-spring); }
+.lv-gauge > [data-slot="content"] {
+  position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--lv-space-2);
+  padding: 0 calc(var(--lv-space-16) + var(--lv-space-2)); min-width: 0; text-align: center;
+}
+.lv-gauge [data-slot="value"] { font: var(--lv-font-heading-h1); letter-spacing: var(--lv-tracking-heading-h1); color: var(--lv-text-primary); white-space: nowrap; }
+.lv-gauge[data-length="long"] [data-slot="value"] { font: var(--lv-font-heading-h2); letter-spacing: var(--lv-tracking-heading-h2); }
+.lv-gauge [data-slot="label"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-secondary); white-space: nowrap; }
+
+/* Half: track is the top half (left → right), box 104 (M) / 208 (L), content at the bottom */
+.lv-gauge[data-type="half"] { height: 104px; }
+.lv-gauge[data-type="half"] circle { transform: rotate(180deg); }
+.lv-gauge[data-type="half"] [data-part="track"] { stroke-dasharray: 50 100; }
+.lv-gauge[data-type="half"] [data-part="arc"] { stroke-dasharray: calc(var(--value) / 2) 100; }
+.lv-gauge[data-type="half"] > [data-slot="content"] { justify-content: flex-end; padding-bottom: var(--lv-space-12); }
+
+/* L */
+.lv-gauge[data-size="l"] { --gauge-c: 140px; --gauge-r: 134px; --gauge-stroke: 12; width: 280px; height: 280px; }
+.lv-gauge[data-size="l"] > [data-slot="content"] { gap: var(--lv-space-4); padding: 0 calc(var(--lv-space-32) + var(--lv-space-12)); }
+.lv-gauge[data-size="l"] [data-slot="value"] { font: var(--lv-font-numeric-large); letter-spacing: var(--lv-tracking-numeric-large); }
+.lv-gauge[data-size="l"][data-length="long"] [data-slot="value"] { font: var(--lv-font-numeric-medium); letter-spacing: var(--lv-tracking-numeric-medium); }
+.lv-gauge[data-size="l"] [data-slot="label"] { font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); }
+.lv-gauge[data-size="l"][data-type="half"] { height: 208px; }
+.lv-gauge[data-size="l"][data-type="half"] > [data-slot="content"] { padding: 0 var(--lv-space-28) var(--lv-space-20); }
+@media (prefers-reduced-motion: reduce) { .lv-gauge [data-part="arc"] { transition: none; } }

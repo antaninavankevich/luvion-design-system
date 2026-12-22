@@ -1,0 +1,13 @@
+/* Code Input – State Default / Error. Column gap 16: a row of six Code Cells (gap 12, 348 wide) and a hint under it.
+   Default hint: Caption, text/secondary. Error: every cell in Code Cell State=Error, hint = circle-alert 16 + message in
+   status/error (gap 4, padding-left 4). Cells are .lv-code-cell (see code-cell.html), not restyled here.
+   Spec: ai/components.json → Code Input. */
+.lv-code-input { display: inline-flex; flex-direction: column; gap: var(--lv-space-16); }
+.lv-code-input > [data-slot="cells"] { display: flex; gap: var(--lv-space-12); }
+.lv-code-input > [data-slot="hint"] {
+  display: flex; align-items: center; gap: var(--lv-space-4);
+  font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-secondary);
+}
+.lv-code-input > [data-slot="hint"] > .lv-icon { width: 16px; height: 16px; }
+.lv-code-input[data-state="error"] > [data-slot="hint"] { padding-left: var(--lv-space-4); color: var(--lv-status-error); }
+.lv-code-input *, .lv-code-input *::before, .lv-code-input *::after { box-sizing: border-box; }

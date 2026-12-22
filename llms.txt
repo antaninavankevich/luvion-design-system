@@ -1,11 +1,13 @@
 # Luvion by Tonya Vankevich
 
-> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, 65 components with measured specs, springs. Everything an agent needs is in this repository. Icons: Lucide. Photos: Unsplash.
+> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, 66 components with measured specs, springs. Everything an agent needs is in this repository. Icons: Lucide. Photos: Unsplash.
 
 ## Start here
 - [AGENTS.md](AGENTS.md): binding rules, sources of truth in order of authority, output checklist
 - [ai/rules.md](ai/rules.md): rules with IDs for validation
-- [ai/components.json](ai/components.json): every component with properties, variants and a measured spec per variant
+- [ai/components.json](ai/components.json): every component with properties, variants, a measured spec per variant and its code
+- [components/](components): the components in HTML + CSS (luvion-components.css, html/ markup per component, luvion.js icons, catalog.html)
+- [scripts/check.py](scripts/check.py): check a built page against the rules
 
 ## Tokens
 - [tokens/luvion.tokens.json](tokens/luvion.tokens.json): DTCG tokens (colour, palette, typography, space, radius, effects)

@@ -1,0 +1,7 @@
+/* Page Dots – Active 1 / 2 / 3 / 4. Dots 6, gap 12; the active dot text/primary, the others glass/20.
+   Mark the active dot with data-active on the root (1–4) or aria-current="true" on the dot. Under a Carousel or onboarding.
+   Spec: ai/components.json → Page Dots. */
+.lv-page-dots { display: inline-flex; align-items: center; gap: var(--lv-space-12); }
+.lv-page-dots > i { display: block; width: 6px; height: 6px; border-radius: var(--lv-radius-pill); background: var(--lv-glass-20); transition: background-color .35s var(--lv-spring); }
+.lv-page-dots:not([data-active]):not(:has([aria-current="true"])) > i:first-child, .lv-page-dots[data-active="1"] > i:nth-child(1), .lv-page-dots[data-active="2"] > i:nth-child(2),
+.lv-page-dots[data-active="3"] > i:nth-child(3), .lv-page-dots[data-active="4"] > i:nth-child(4), .lv-page-dots > i[aria-current="true"] { background: var(--lv-text-primary); }

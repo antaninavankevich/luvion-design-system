@@ -1,0 +1,22 @@
+/* Carousel – swipeable slides with Page Dots under them. Column, gap 20, centred; 358 wide in the spec, it stretches to
+   its container (width 100 %, max 100 %) and the slides keep 330 so the next one peeks in. Track: row, gap 16, scroll-snap.
+   Slide: 330×200, radius 40, bg/sheet, padding 0 24 24 24, content at the bottom left (title Heading/H3, text Body/Small
+   text/secondary). data-slot="media" fills the slide (an <img>, or the image icon as a placeholder).
+   Page Dots: reuses .lv-page-dots. Spec: ai/components.json → Carousel. */
+.lv-carousel { display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-20); width: 358px; max-width: 100%; }
+.lv-carousel > [data-slot="track"] {
+  display: flex; gap: var(--lv-space-16); width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.lv-carousel > [data-slot="track"]::-webkit-scrollbar { display: none; }
+.lv-carousel [data-slot="slide"] {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: var(--lv-space-4);
+  box-sizing: border-box; flex: none; width: 330px; height: 200px; padding: 0 var(--lv-space-24) var(--lv-space-24); border-radius: 40px; overflow: hidden;
+  scroll-snap-align: start; color: var(--lv-text-primary);
+  background: linear-gradient(135deg, var(--lv-glass-06) 0%, var(--lv-scrim-60) 100%), var(--lv-bg-sheet);
+}
+.lv-carousel [data-slot="media"] { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--lv-glass-20); }
+.lv-carousel [data-slot="media"] > img { width: 100%; height: 100%; object-fit: cover; }
+.lv-carousel [data-slot="media"] > .lv-icon { width: 32px; height: 32px; }
+.lv-carousel [data-slot="title"] { position: relative; font: var(--lv-font-heading-h3); letter-spacing: var(--lv-tracking-heading-h3); }
+.lv-carousel [data-slot="text"] { position: relative; font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); }

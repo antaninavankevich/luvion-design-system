@@ -1,0 +1,16 @@
+/* Avatar – Size xs 32 / sm 40 / md 48 / lg 64 (data-size="xs-32" | "sm-40" | "md-48" | "lg-64"; the short "xs" … "lg" work too).
+   Spec: ai/components.json → Avatar. A circle with a soft white gradient (16 % → 6 %) and a user placeholder icon in text/secondary
+   (14 / 18 / 22 / 29); a photo goes in <img data-slot="image"> (or a background-image on it) and fills the circle. */
+.lv-avatar {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 32px; height: 32px; border-radius: var(--lv-radius-pill); overflow: hidden; color: var(--lv-text-secondary);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--lv-text-primary) 16%, transparent), color-mix(in srgb, var(--lv-text-primary) 6%, transparent));
+}
+.lv-avatar > [data-slot="placeholder"] { width: 14px; height: 14px; }
+.lv-avatar > [data-slot="image"] { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: center / cover no-repeat; }
+.lv-avatar:is([data-size="sm-40"], [data-size="sm"]) { width: 40px; height: 40px; }
+.lv-avatar:is([data-size="sm-40"], [data-size="sm"]) > [data-slot="placeholder"] { width: 18px; height: 18px; }
+.lv-avatar:is([data-size="md-48"], [data-size="md"]) { width: 48px; height: 48px; }
+.lv-avatar:is([data-size="md-48"], [data-size="md"]) > [data-slot="placeholder"] { width: 22px; height: 22px; }
+.lv-avatar:is([data-size="lg-64"], [data-size="lg"]) { width: 64px; height: 64px; }
+.lv-avatar:is([data-size="lg-64"], [data-size="lg"]) > [data-slot="placeholder"] { width: 29px; height: 29px; }

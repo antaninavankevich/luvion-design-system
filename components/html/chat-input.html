@@ -1,0 +1,4 @@
+<!-- Chat Input. Default: State=Default (empty, voice button). Typing swaps the action to send; Recording fills the voice button. -->
+<div class="lv-chat-input" data-state="default"><label data-slot="field"><input data-slot="input" placeholder="Message"><button type="button" data-slot="action" aria-label="Record voice"><i class="lv-icon" data-icon="mic"></i></button></label></div>
+<div class="lv-chat-input" data-state="typing"><label data-slot="field"><input data-slot="input" placeholder="Message" value="Message"><button type="button" data-slot="action" aria-label="Send"><i class="lv-icon" data-icon="send-horizontal"></i></button></label></div>
+<div class="lv-chat-input" data-state="recording"><label data-slot="field"><input data-slot="input" placeholder="Listening"><button type="button" data-slot="action" aria-label="Stop recording"><i class="lv-icon" data-icon="mic"></i></button></label></div>

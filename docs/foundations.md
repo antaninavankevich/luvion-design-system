@@ -14,7 +14,7 @@
 | Group | Tokens | Use |
 |---|---|---|
 | Background | `bg/base` #070708, `bg/elevated` #111113, `bg/sheet` #151517 | screen, raised areas, sheets |
-| Text | `text/primary` white, `text/secondary` 60 %, `text/tertiary` 40 %, `text/inverse` #070708 | content, meta, captions, text on white |
+| Text | `text/primary` white, `text/secondary` 60 %, `text/tertiary` 52 %, `text/inverse` #070708 | content, meta, captions, text on white |
 | Glass | `glass/04 06 10 20 40 80` | 06 cards and buttons, 10 pressed and selected, 20 tracks and dots |
 | Stroke | `stroke/hairline`, `stroke/strong` | `stroke/hairline` (white 10 %) is the 1 px edge of glass surfaces and the divider line; `stroke/strong` for dividers that must read. Never a coloured card outline: the only coloured strokes are the selected state and badges. |
 | Scrim | `scrim/16 40 60` | photo shades, dimming behind sheets |
@@ -103,7 +103,7 @@ In code the glass is approximated with `backdrop-filter: blur(16px)` and `blur(4
 
 ## Imagery
 
-Photos from [Unsplash](https://unsplash.com). Dark, low-key, one clear subject. On mono and lime screens photos are desaturated so the accent stays the only colour. Text on photos sits on a `bg/base` gradient shade, never on a raw photo.
+Photos from [Unsplash](https://unsplash.com). Dark, low-key, one clear subject. On mono and lime screens photos are fully desaturated so the accent stays the only colour. On the other hues use photos that are already low in colour or desaturate them by about 60 % (`filter: saturate(.4)`), so no photo colour competes with the accent. Text on photos sits on a `bg/base` gradient shade, never on a raw photo.
 
 ## Motion
 

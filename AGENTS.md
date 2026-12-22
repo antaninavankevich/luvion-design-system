@@ -6,9 +6,9 @@ You are designing or building a mobile app with **Luvion by Tonya Vankevich**, a
 
 Everything you need is in this repository. When two files disagree, the higher one wins.
 
-1. `ai/rules.md` – the hard rules with IDs as a checklist (colour, type, numbers, glass, selected state, copy).
+1. `ai/rules.md` – the hard rules with IDs as a checklist (colour, type, numbers, glass, selected state, copy). Specs, code and reference screens are kept in line with the rules; if you still find a conflict, follow the rule and say where.
 2. `ai/components.json` – every component: category, real component properties, and for every variant a measured spec (size, auto layout, padding, gap, radius, token bindings, effect, text styles, nested components). Generated, do not edit.
-3. `tokens/luvion.tokens.json` – all tokens (DTCG). In code use `tokens/luvion.css`: colours, type, radius, space, glass, accent-driven shadows and glows, plasma and the pattern shades.
+3. `components/` – the same components in code (HTML + CSS), ready to use; `tokens/luvion.tokens.json` – all tokens (DTCG). In code use `tokens/luvion.css`: colours, type, radius, space, glass, accent-driven shadows and glows, plasma and the pattern shades.
 4. `docs/patterns.md` – measured layouts built from components: headers, main reading, photo hero, photo card, bottom fade, rhythm.
 5. `docs/screen-recipe.md` – the step-by-step workflow for a new app screen set.
 6. `docs/foundations.md`, `docs/components.md` – the human documentation with reasons, copy and data conventions, fonts.
@@ -29,7 +29,8 @@ Everything you need is in this repository. When two files disagree, the higher o
 ## In Figma and in code
 
 - **Figma:** place instances of the components; change text and icons through their properties and nested instances. Patterns are frames that contain only instances, styled text and the shades and fades listed in `docs/patterns.md`.
-- **Code:** there is no component library in code yet. Rebuild each component from its variant spec in `ai/components.json`, with values from `tokens/luvion.css` (glass surfaces with `.lv-glass` or `.lv-glass-frost`, which carry the fill, blur and hairline edge), and mark the root element with `data-component="<Name>"` and `data-variant="<Variant>"` (for example `data-component="Chip" data-variant="State=Selected, Icon=Off"`). The spec is the contract: same size, padding, gap, radius, tokens and children.
+- **Code:** use the component library in `components/`. Load, in this order: Google Fonts (Unbounded 400, Manrope 400/500/600), `tokens/luvion.css`, `components/luvion-components.css`, and `components/luvion.js` (icons). Copy the markup of a component from `components/html/<component>.html` (every variant is there; `ai/components.json` → `code.example` has the default) and set its variant with data attributes (`data-size="l"`, `data-state="pressed"`). Change only text, icons (`data-icon`), data attributes and values (`style="--value: 64"`); never restyle a component or rebuild one that exists. Wrap each screen in `<div class="lv-screen" data-name="Today">`; tag pattern parts with `data-pattern="<name>"`. `components/catalog.html` shows every component in code next to its Figma image.
+- **Check:** `python scripts/check.py <your page>` runs the rules in headless Chrome and must end with 0 fail. `python scripts/shoot.py <your page>` takes the screenshot to look at.
 
 ## Output checklist before you show a design
 
@@ -40,7 +41,7 @@ Everything you need is in this repository. When two files disagree, the higher o
 - [ ] Status Bar and Home Indicator are the components, not drawn shapes
 - [ ] At most one big number per screen (one on overview, progress, result; none on a photo-hero detail), glyph count matches the size
 - [ ] Photos under a `bg/base` gradient shade
-- [ ] Export checked: no overlaps, no text touching edges or rings
+- [ ] `python scripts/check.py` ends with 0 fail, and you looked at the screenshot: no overlaps, no text touching edges or rings
 
 ## If you work in the Luvion Figma file
 

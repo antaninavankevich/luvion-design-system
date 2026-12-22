@@ -1,0 +1,26 @@
+/* List Row – Type Navigation / Toggle / Value. Spec: ai/components.json → List Row.
+   361×64 (width 361px; data-width="fill" or a .lv-list-group stretches it). Row: padding 0 20, gap 20: icon tile 40 (Glass, radius 16)
+   with a 20 icon in accent/light (rule K4), text (Title/Row title, Caption subtitle in text/tertiary), then the trailing part:
+   Navigation = chevron 20 text/tertiary; Toggle = the Toggle component (.lv-toggle, styled by its own file);
+   Value = Body/Small value in text/secondary + chevron. Group rows in a Glass card radius 32: .lv-list-group. */
+.lv-list-row {
+  display: flex; align-items: center; gap: var(--lv-space-20); width: 361px; height: 64px; padding: 0 var(--lv-space-20);
+  background: transparent; color: var(--lv-text-primary); text-align: left; text-decoration: none; cursor: pointer;
+}
+.lv-list-row[data-width="fill"], .lv-list-group > .lv-list-row { width: 100%; }
+.lv-list-row > [data-slot="icon-tile"] {
+  display: flex; align-items: center; justify-content: center; flex: none; width: 40px; height: 40px; border-radius: var(--lv-radius-16);
+  background: var(--lv-glass-06); color: var(--lv-accent-light);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-list-row > [data-slot="icon-tile"] .lv-icon { width: 20px; height: 20px; }
+.lv-list-row > [data-slot="text"] { display: flex; flex-direction: column; gap: var(--lv-space-2); flex: 1 1 0; min-width: 0; }
+.lv-list-row [data-slot="title"] { font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); color: var(--lv-text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lv-list-row [data-slot="subtitle"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-tertiary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lv-list-row > [data-slot="value"] { flex: none; font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); white-space: nowrap; }
+.lv-list-row > [data-slot="chevron"] { width: 20px; height: 20px; color: var(--lv-text-tertiary); }
+/* A group of rows in a Glass card radius 32 */
+.lv-list-group {
+  display: flex; flex-direction: column; width: 361px; border-radius: var(--lv-radius-32); background: var(--lv-glass-06);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}

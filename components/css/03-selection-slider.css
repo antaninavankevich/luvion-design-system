@@ -1,0 +1,30 @@
+/* Slider – Value 30 / 70. Spec: ai/components.json → Slider.
+   Markup: <div class="lv-slider" style="--lv-value: 30"><input type="range" value="30" oninput="this.parentNode.style.setProperty('--lv-value', this.value)"></div>.
+   --lv-value (0–100) draws the fill; data-value="30|70" is the Figma variant and sets the same. 320 wide by default;
+   data-width="fill" stretches it to its container. Track 4 glass/10 radius 3, fill accent/base, knob 24 text/primary with Shadow/Thumb,
+   centred on the end of the fill (the input overhangs the track by 12 on both sides so the knob can reach the ends). */
+.lv-slider {
+  --lv-value: 30;
+  position: relative; display: block; flex: none; width: 320px; height: 24px;
+}
+.lv-slider[data-value="30"] { --lv-value: 30; }
+.lv-slider[data-value="70"] { --lv-value: 70; }
+.lv-slider[data-width="fill"] { width: 100%; }
+.lv-slider::before, .lv-slider::after {
+  content: ""; position: absolute; left: 0; top: 10px; height: 4px; border-radius: 3px; pointer-events: none;
+}
+.lv-slider::before { width: 100%; background: var(--lv-glass-10); }
+.lv-slider::after { width: calc(var(--lv-value) * 1%); background: var(--lv-accent-base); }
+.lv-slider > input[type="range"] {
+  -webkit-appearance: none; appearance: none; position: absolute; z-index: 1; left: -12px; top: 0;
+  width: calc(100% + 24px); height: 24px; margin: 0; padding: 0; background: transparent; cursor: pointer; outline: none;
+}
+.lv-slider > input[type="range"]::-webkit-slider-runnable-track { height: 24px; background: transparent; border: 0; }
+.lv-slider > input[type="range"]::-moz-range-track { height: 24px; background: transparent; border: 0; }
+.lv-slider > input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 24px; height: 24px; border: 0; border-radius: 50%;
+  background: var(--lv-text-primary); box-shadow: var(--lv-shadow-shadow-thumb); transition: transform .35s var(--lv-spring);
+}
+.lv-slider > input[type="range"]::-moz-range-thumb { width: 24px; height: 24px; border: 0; border-radius: 50%; background: var(--lv-text-primary); box-shadow: var(--lv-shadow-shadow-thumb); }
+.lv-slider > input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
+.lv-slider > input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

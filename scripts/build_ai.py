@@ -72,15 +72,59 @@ for c in figma:
         "variants": variants,
     })
 
+SPEC_KEYS = {"name", "w", "h", "layout", "radius", "fills", "strokes", "effect", "style", "text", "component", "x", "y",
+             "children", "opacity", "gradient", "arc", "strokeWeight", "strokeCap", "iconColor", "iconStroke"}
+TOKENS = json.loads((ROOT / "tokens" / "luvion.tokens.json").read_text(encoding="utf-8"))
+
+
+def token_names(node, path=()):
+    for k, v in node.items():
+        if k.startswith("$"):
+            continue
+        if isinstance(v, dict) and "$value" in v:
+            yield "/".join(path + (k,))
+        elif isinstance(v, dict):
+            yield from token_names(v, path + (k,))
+
+
+COLOR_TOKENS = {n.split("/", 1)[1] for n in token_names(TOKENS) if n.startswith("color/")} | {f"accent/{r}" for r in
+    ["base", "light", "deep", "glow", "on", "pair", "soft-16", "soft-32", "rim", "halo", "ember", "msg-from", "msg-to"]}
+TEXT_STYLES = {n.split("/", 1)[1].lower() for n in token_names(TOKENS) if n.startswith("typography/")}
+RADII = {int(v["$value"].rstrip("px")) for v in TOKENS.get("radius", {}).values()}
+
+
+def validate(spec, where, errors):
+    for k in spec:
+        if k not in SPEC_KEYS:
+            errors.append(f"{where}: unknown key '{k}' (see spec_legend)")
+    for d in ("w", "h"):
+        if d in spec and not (isinstance(spec[d], (int, float)) or spec[d] in ("fill", "hug")):
+            errors.append(f"{where}: {d} must be a number, 'fill' or 'hug'")
+    for d in ("fills", "strokes"):
+        for t in spec.get(d, []) or []:
+            if not (t in COLOR_TOKENS or t.startswith("#") or t.startswith("gradient")):
+                errors.append(f"{where}: {d} '{t}' is not a colour token")
+    if "style" in spec and spec["style"].lower() not in TEXT_STYLES:
+        errors.append(f"{where}: text style '{spec['style']}' does not exist")
+    if isinstance(spec.get("radius"), (int, float)) and spec["radius"] not in RADII:
+        errors.append(f"{where}: radius {spec['radius']} is not in the radius scale {sorted(RADII)}")
+    for c in spec.get("children", []):
+        validate(c, f"{where} > {c.get('name', '?')}", errors)
+
+
+spec_errors = []
+
 # K3: components described in docs/components.md that are not in Figma yet
 code_only = []
 known = {c["name"] for c in components}
 for name in order:
-    if name in known:
+    if name.startswith("_") or name in known:
         continue
     known.add(name)
     spec_file = ROOT / "specs" / f"{name}.json"
     spec = json.loads(spec_file.read_text(encoding="utf-8")) if spec_file.exists() else {}
+    for v in spec.get("variants", []):
+        validate(v, f"specs/{name}.json > {v.get('name', '?')}", spec_errors)
     components.append({
         "name": name,
         "category": category_of.get(name) or "Code",
@@ -91,6 +135,13 @@ for name in order:
         "variants": spec.get("variants", []),
     })
     code_only.append(name + ("" if spec_file.exists() else " (no specs/ file: build it from its rules)"))
+
+slug = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
+for c in components:
+    html = ROOT / "components" / "html" / f"{slug(c['name'])}.html"
+    if html.exists():
+        first = next((l for l in html.read_text(encoding="utf-8").splitlines() if l.strip().startswith("<") and not l.strip().startswith("<!--")), "")
+        c["code"] = {"class": "lv-" + slug(c["name"]), "markup": f"components/html/{slug(c['name'])}.html", "example": first.strip()}
 
 components.sort(key=lambda c: (c["category"] != "Backgrounds", order.index(c["name"]) if c["name"] in order else 999))
 
@@ -114,7 +165,9 @@ manifest = {
         "effect": "effect style from tokens/luvion.tokens.json → effect.*, or 'blur N' for a layer blur",
         "style": "text style from tokens → typography.*",
         "component": "the nested component instance, as 'Set / Variant'",
-        "x, y": "position of a child inside its parent",
+        "x, y": "position of a child inside its parent (Figma measurement; in code use the layout, not x/y)",
+        "w, h hug": "'hug' = the size follows the content",
+        "code": "the component in the code library: CSS class, file with markup of every variant, and the default markup",
         "arc": "for a partial ellipse: start and end angle in degrees (0 = 3 o'clock, clockwise) and inner radius",
         "iconColor, iconStroke": "colour token and stroke width of a Lucide icon instance",
         "gradient": "gradient stops as 'token alpha% @position%'",
@@ -131,7 +184,9 @@ llms = f"""# Luvion by Tonya Vankevich
 ## Start here
 - [AGENTS.md](AGENTS.md): binding rules, sources of truth in order of authority, output checklist
 - [ai/rules.md](ai/rules.md): rules with IDs for validation
-- [ai/components.json](ai/components.json): every component with properties, variants and a measured spec per variant
+- [ai/components.json](ai/components.json): every component with properties, variants, a measured spec per variant and its code
+- [components/](components): the components in HTML + CSS (luvion-components.css, html/ markup per component, luvion.js icons, catalog.html)
+- [scripts/check.py](scripts/check.py): check a built page against the rules
 
 ## Tokens
 - [tokens/luvion.tokens.json](tokens/luvion.tokens.json): DTCG tokens (colour, palette, typography, space, radius, effects)
@@ -148,7 +203,9 @@ llms = f"""# Luvion by Tonya Vankevich
 - [ai/reference-screens.json](ai/reference-screens.json): the same 12 screens as measured layer trees
 """
 (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
-print(f"components.json: {len(components)} components; llms.txt written")
+print(f"components.json: {len(components)} components ({sum('code' in c for c in components)} with code); llms.txt written")
+if spec_errors:
+    print("spec errors:\n  " + "\n  ".join(spec_errors))
 if code_only:
     print("code-only components (in docs/components.md, not in Figma yet):", "; ".join(code_only))
 if missing_rules:

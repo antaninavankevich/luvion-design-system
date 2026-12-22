@@ -1,0 +1,8 @@
+<!-- Context Menu. One variant: items are buttons with a label and a 20 icon; put the destructive item last, after a divider. -->
+<div class="lv-context-menu" role="menu">
+  <button data-slot="item" role="menuitem"><span data-slot="label">Edit</span><i class="lv-icon" data-icon="pencil" data-slot="icon"></i></button>
+  <button data-slot="item" role="menuitem"><span data-slot="label">Share</span><i class="lv-icon" data-icon="share" data-slot="icon"></i></button>
+  <button data-slot="item" role="menuitem"><span data-slot="label">Save</span><i class="lv-icon" data-icon="bookmark" data-slot="icon"></i></button>
+  <div data-slot="divider" role="separator"></div>
+  <button data-slot="item" role="menuitem" data-variant="destructive"><span data-slot="label">Delete</span><i class="lv-icon" data-icon="trash-2" data-slot="icon"></i></button>
+</div>

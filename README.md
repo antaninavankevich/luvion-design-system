@@ -23,6 +23,8 @@ The system is written for people and for AI agents. An agent given this reposito
 | [.claude/skills/luvion-design](.claude/skills/luvion-design/SKILL.md) | Claude skill: the step-by-step workflow for a new app |
 | [llms.txt](llms.txt) | index for language models |
 | [tokens/](tokens) | DTCG tokens and CSS |
+| [components/](components) | every component in HTML + CSS, ready to use; [catalog](components/catalog.html) next to the Figma images |
+| [scripts/check.py](scripts/check.py) | checks a built page against the rules in headless Chrome |
 
 The three example apps (Smart home – Amber, E-commerce – Mono, Fitness – Lime) set the quality bar for anything an agent builds.
 
@@ -48,10 +50,26 @@ Components only ever use `accent/*`. A theme points `accent/*` at one hue of the
 <html data-hue="lime">
 ```
 
+## Use it in code
+
+```html
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens/luvion.css">
+<link rel="stylesheet" href="components/luvion-components.css">
+<script src="components/luvion.js" defer></script>
+
+<html data-hue="lime"> …
+<div class="lv-screen" data-name="Today">
+  <button class="lv-button" data-variant="primary" data-size="l"><span data-slot="label">Start</span></button>
+</div>
+```
+
+Check a page: `python scripts/check.py app/index.html`. Screenshot: `python scripts/shoot.py app/index.html`.
+
 ## Add a component
 
-Add a row to `docs/components.md`, write its spec in `specs/<Component>.json` and run `python scripts/build_ai.py`. The manifest keeps it as a code component.
+Add a row to `docs/components.md`, its spec in `specs/<Component>.json` (see `specs/_example.json`), its CSS in `components/css/` and markup in `components/html/`, then run `python scripts/build_ai.py` and `python scripts/build_components.py`. The build validates the spec against the tokens.
 
 ## For the author
 
-The system is drawn in a private Figma file. After changes there: `node scripts/export_components.mjs` (needs the Figma Bridge plugin, path in `FIGMA_BRIDGE_CLIENT`), `python scripts/build_tokens.py`, `python scripts/build_ai.py`.
+The system is drawn in a private Figma file. After changes there: `node scripts/export_components.mjs` (needs the Figma Bridge plugin, path in `FIGMA_BRIDGE_CLIENT`), `node scripts/export_tokens.mjs`, `python scripts/build_tokens.py`, `python scripts/build_ai.py`, `python scripts/build_components.py`.

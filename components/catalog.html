@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en" data-hue="blue"><head><meta charset="utf-8"><title>Luvion components – catalog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tokens/luvion.css"><link rel="stylesheet" href="luvion-components.css">
+<style>
+body { margin: 0; padding: 32px; background: var(--lv-bg-elevated); color: var(--lv-text-primary); font: var(--lv-font-body-small); }
+h1 { font: var(--lv-font-heading-h1); margin: 0 0 8px; } h2 { font: var(--lv-font-heading-h3); margin: 0 0 12px; }
+section { margin: 0 0 48px; } .pair { display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+.pair > div > p { margin: 0 0 8px; color: var(--lv-text-secondary); }
+.figma img { zoom: .5; display: block; }
+.items { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; padding: 40px; background: var(--lv-bg-base); border-radius: 24px; max-width: 1400px; }
+.hues { margin: 0 0 32px; color: var(--lv-text-secondary); }
+</style></head><body>
+<h1>Luvion components</h1>
+<p class="hues">Code on the right, Figma on the left. Add ?c=&lt;component&gt; to show one, ?hue=lime to change the accent. 66 of 66 components in code.</p>
+<section id="background-plasma" data-name="background-plasma"><h2>Background/Plasma</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/background-plasma.png" alt="Figma: Background/Plasma"></div><div class="code"><p>Code</p><div class="items"><!-- Background/Plasma. Default: Position=Bottom, Phase=1. First child of a 393×852 .lv-screen, four empty <i> ellipses; switch data-phase 1 → 2 → 3 to animate. Header is 340 tall and sits behind the top of a screen. -->
+<div class="lv-background-plasma" data-position="bottom" data-phase="1"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="bottom" data-phase="2"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="bottom" data-phase="3"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="top" data-phase="1"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="top" data-phase="2"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="top" data-phase="3"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="header" data-phase="1"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="header" data-phase="2"><i></i><i></i><i></i><i></i></div>
+<div class="lv-background-plasma" data-position="header" data-phase="3"><i></i><i></i><i></i><i></i></div>
+</div></div></div></section><section id="button" data-name="button"><h2>Button</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/button.png" alt="Figma: Button"></div><div class="code"><p>Code</p><div class="items"><!-- Button. Default: Variant=Primary, Size=L, State=Default. Add data-width="fill" to stretch (Primary Button L at the bottom of a detail screen is 361 wide). -->
+<button class="lv-button" data-variant="primary" data-size="l"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="primary" data-size="l" data-state="pressed"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="primary" data-size="l" data-state="disabled"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="primary" data-size="m"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="primary" data-size="s"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="gradient" data-size="l"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="gradient" data-size="l" data-state="pressed"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="secondary" data-size="l"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="secondary" data-size="l" data-state="pressed"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="secondary" data-size="l" data-state="disabled"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="text" data-size="l"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="text" data-size="l" data-state="pressed"><span data-slot="label">Button</span></button>
+<button class="lv-button" data-variant="secondary" data-size="m"><i class="lv-icon" data-icon="plus" data-slot="leading-icon"></i><span data-slot="label">Button</span></button>
+</div></div></div></section><section id="icon-button" data-name="icon-button"><h2>Icon Button</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/icon-button.png" alt="Figma: Icon Button"></div><div class="code"><p>Code</p><div class="items"><!-- Icon Button. Default: Style=Glass, Size=XL. Swap the icon with data-icon. -->
+<button class="lv-icon-button" data-style="glass" data-size="xl"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="glass" data-size="xl" data-state="pressed"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="glass" data-size="l"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="glass" data-size="m"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="glass" data-size="s"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="solid" data-size="xl"><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="solid" data-size="xl" data-state="pressed"><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="solid" data-size="l"><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="solid" data-size="m"><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="solid" data-size="s"><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="ghost" data-size="l"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+<button class="lv-icon-button" data-style="ghost" data-size="m" data-state="pressed"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+</div></div></div></section><section id="fab" data-name="fab"><h2>FAB</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/fab.png" alt="Figma: FAB"></div><div class="code"><p>Code</p><div class="items"><!-- FAB. Default: Type=Round. Extended adds a label; swap the icon with data-icon. -->
+<button class="lv-fab" data-type="round" aria-label="Create"><i class="lv-icon" data-icon="plus" data-slot="icon"></i></button>
+<button class="lv-fab" data-type="extended"><i class="lv-icon" data-icon="plus" data-slot="icon"></i><span data-slot="label">Create</span></button>
+<button class="lv-fab" data-type="round" data-state="pressed" aria-label="Create"><i class="lv-icon" data-icon="plus" data-slot="icon"></i></button>
+</div></div></div></section><section id="player-controls" data-name="player-controls"><h2>Player Controls</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/player-controls.png" alt="Figma: Player Controls"></div><div class="code"><p>Code</p><div class="items"><!-- Player Controls. Default: State=Playing (main button shows pause). For Paused set data-state="paused" and data-icon="play" on the main icon. -->
+<div class="lv-player-controls" data-state="playing">
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="previous" aria-label="Previous"><i class="lv-icon" data-icon="skip-back" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="solid" data-size="xl" data-slot="main" aria-label="Pause"><i class="lv-icon" data-icon="pause" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="next" aria-label="Next"><i class="lv-icon" data-icon="skip-forward" data-slot="icon"></i></button>
+</div>
+<div class="lv-player-controls" data-state="paused">
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="previous" aria-label="Previous"><i class="lv-icon" data-icon="skip-back" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="solid" data-size="xl" data-slot="main" aria-label="Play"><i class="lv-icon" data-icon="play" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="next" aria-label="Next"><i class="lv-icon" data-icon="skip-forward" data-slot="icon"></i></button>
+</div>
+</div></div></div></section><section id="toolbar" data-name="toolbar"><h2>Toolbar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/toolbar.png" alt="Figma: Toolbar"></div><div class="code"><p>Code</p><div class="items"><!-- Toolbar. One variant. Tools: .lv-icon-button ghost M; main action: .lv-icon-button solid M on the right. Stretches to 361. -->
+<div class="lv-toolbar" role="toolbar">
+  <button class="lv-icon-button" data-style="ghost" data-size="m" aria-label="Image"><i class="lv-icon" data-icon="image" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="ghost" data-size="m" aria-label="Camera"><i class="lv-icon" data-icon="camera" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="ghost" data-size="m" aria-label="Voice"><i class="lv-icon" data-icon="mic" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="ghost" data-size="m" aria-label="Draw"><i class="lv-icon" data-icon="pencil" data-slot="icon"></i></button>
+  <button class="lv-icon-button" data-style="solid" data-size="m" data-slot="main" aria-label="Send"><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></button>
+</div>
+</div></div></div></section><section id="context-menu" data-name="context-menu"><h2>Context Menu</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/context-menu.png" alt="Figma: Context Menu"></div><div class="code"><p>Code</p><div class="items"><!-- Context Menu. One variant: items are buttons with a label and a 20 icon; put the destructive item last, after a divider. -->
+<div class="lv-context-menu" role="menu">
+  <button data-slot="item" role="menuitem"><span data-slot="label">Edit</span><i class="lv-icon" data-icon="pencil" data-slot="icon"></i></button>
+  <button data-slot="item" role="menuitem"><span data-slot="label">Share</span><i class="lv-icon" data-icon="share" data-slot="icon"></i></button>
+  <button data-slot="item" role="menuitem"><span data-slot="label">Save</span><i class="lv-icon" data-icon="bookmark" data-slot="icon"></i></button>
+  <div data-slot="divider" role="separator"></div>
+  <button data-slot="item" role="menuitem" data-variant="destructive"><span data-slot="label">Delete</span><i class="lv-icon" data-icon="trash-2" data-slot="icon"></i></button>
+</div>
+</div></div></div></section><section id="swipe-actions" data-name="swipe-actions"><h2>Swipe Actions</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/swipe-actions.png" alt="Figma: Swipe Actions"></div><div class="code"><p>Code</p><div class="items"><!-- Swipe Actions. One variant (open); data-state="closed" shows the plain row. Last action is destructive. -->
+<div class="lv-swipe-actions" data-state="open">
+  <div data-slot="row">
+    <span data-slot="tile"><i class="lv-icon" data-icon="message-circle" data-slot="icon"></i></span>
+    <span data-slot="text"><span data-slot="title">Row title</span><span data-slot="subtitle">Supporting text</span></span>
+  </div>
+  <div data-slot="actions">
+    <button data-slot="action" aria-label="Save"><i class="lv-icon" data-icon="bookmark"></i></button>
+    <button data-slot="action" data-variant="destructive" aria-label="Delete"><i class="lv-icon" data-icon="trash-2"></i></button>
+  </div>
+</div>
+</div></div></div></section><section id="text-field" data-name="text-field"><h2>Text Field</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/text-field.png" alt="Figma: Text Field"></div><div class="code"><p>Code</p><div class="items"><!-- Text Field. Default: State=Default (empty, placeholder). Focused follows real focus too; Error shows the error line. -->
+<label class="lv-text-field" data-state="default"><span data-slot="field"><i class="lv-icon" data-icon="user" data-slot="icon"></i><input data-slot="input" placeholder="Placeholder"></span></label>
+<label class="lv-text-field" data-state="focused"><span data-slot="field"><i class="lv-icon" data-icon="user" data-slot="icon"></i><input data-slot="input" placeholder="Placeholder" value="Text"></span></label>
+<label class="lv-text-field" data-state="filled"><span data-slot="field"><i class="lv-icon" data-icon="user" data-slot="icon"></i><input data-slot="input" placeholder="Placeholder" value="Text"></span></label>
+<label class="lv-text-field" data-state="error"><span data-slot="field"><i class="lv-icon" data-icon="user" data-slot="icon"></i><input data-slot="input" placeholder="Placeholder" value="Text" aria-invalid="true"></span><span data-slot="error"><i class="lv-icon" data-icon="circle-alert"></i><span data-slot="message">Error message</span></span></label>
+<label class="lv-text-field" data-state="disabled"><span data-slot="field"><i class="lv-icon" data-icon="user" data-slot="icon"></i><input data-slot="input" placeholder="Placeholder" value="Text" disabled></span></label>
+</div></div></div></section><section id="search-field" data-name="search-field"><h2>Search Field</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/search-field.png" alt="Figma: Search Field"></div><div class="code"><p>Code</p><div class="items"><!-- Search Field. Default: State=Default (placeholder Search). Active = focused with text and the clear button. -->
+<label class="lv-search-field" data-state="default"><i class="lv-icon" data-icon="search" data-slot="icon"></i><input type="search" data-slot="input" placeholder="Search"><button type="button" data-slot="clear" aria-label="Clear"><i class="lv-icon" data-icon="x"></i></button></label>
+<label class="lv-search-field" data-state="active"><i class="lv-icon" data-icon="search" data-slot="icon"></i><input type="search" data-slot="input" placeholder="Search" value="Text"><button type="button" data-slot="clear" aria-label="Clear"><i class="lv-icon" data-icon="x"></i></button></label>
+</div></div></div></section><section id="code-input" data-name="code-input"><h2>Code Input</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/code-input.png" alt="Figma: Code Input"></div><div class="code"><p>Code</p><div class="items"><!-- Code Input. Default: State=Default (three filled, the fourth focused, two empty, hint under the row). Error: every cell data-state="error" and an error hint. -->
+<div class="lv-code-input" data-state="default"><div data-slot="cells"><span class="lv-code-cell" data-state="filled"><span data-slot="digit">4</span></span><span class="lv-code-cell" data-state="filled"><span data-slot="digit">8</span></span><span class="lv-code-cell" data-state="filled"><span data-slot="digit">1</span></span><span class="lv-code-cell" data-state="focused"><span data-slot="digit"></span></span><span class="lv-code-cell" data-state="empty"><span data-slot="digit"></span></span><span class="lv-code-cell" data-state="empty"><span data-slot="digit"></span></span></div><span data-slot="hint">Hint text</span></div>
+<div class="lv-code-input" data-state="error"><div data-slot="cells"><span class="lv-code-cell" data-state="error"><span data-slot="digit">4</span></span><span class="lv-code-cell" data-state="error"><span data-slot="digit">8</span></span><span class="lv-code-cell" data-state="error"><span data-slot="digit">1</span></span><span class="lv-code-cell" data-state="error"><span data-slot="digit">5</span></span><span class="lv-code-cell" data-state="error"><span data-slot="digit">0</span></span><span class="lv-code-cell" data-state="error"><span data-slot="digit">2</span></span></div><span data-slot="hint"><i class="lv-icon" data-icon="circle-alert"></i><span data-slot="message">Error message</span></span></div>
+</div></div></div></section><section id="code-cell" data-name="code-cell"><h2>Code Cell</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/code-cell.png" alt="Figma: Code Cell"></div><div class="code"><p>Code</p><div class="items"><!-- Code Cell. Default: State=Empty. Put the digit in data-slot="digit"; Focused with an empty digit shows the caret. -->
+<span class="lv-code-cell" data-state="empty"><span data-slot="digit"></span></span>
+<span class="lv-code-cell" data-state="focused"><span data-slot="digit"></span></span>
+<span class="lv-code-cell" data-state="filled"><span data-slot="digit">6</span></span>
+<span class="lv-code-cell" data-state="error"><span data-slot="digit">6</span></span>
+</div></div></div></section><section id="token-field" data-name="token-field"><h2>Token Field</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/token-field.png" alt="Figma: Token Field"></div><div class="code"><p>Code</p><div class="items"><!-- Token Field. One variant (focused): tokens with a remove button, then the input. -->
+<label class="lv-token-field"><span data-slot="token"><span data-slot="label">Chip</span><button type="button" data-slot="remove" aria-label="Remove"><i class="lv-icon" data-icon="x"></i></button></span><span data-slot="token"><span data-slot="label">Chip</span><button type="button" data-slot="remove" aria-label="Remove"><i class="lv-icon" data-icon="x"></i></button></span><span data-slot="token"><span data-slot="label">Long chip</span><button type="button" data-slot="remove" aria-label="Remove"><i class="lv-icon" data-icon="x"></i></button></span><span data-slot="token"><span data-slot="label">Chip</span><button type="button" data-slot="remove" aria-label="Remove"><i class="lv-icon" data-icon="x"></i></button></span><input data-slot="input" placeholder="Add"></label>
+</div></div></div></section><section id="chat-input" data-name="chat-input"><h2>Chat Input</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/chat-input.png" alt="Figma: Chat Input"></div><div class="code"><p>Code</p><div class="items"><!-- Chat Input. Default: State=Default (empty, voice button). Typing swaps the action to send; Recording fills the voice button. -->
+<div class="lv-chat-input" data-state="default"><label data-slot="field"><input data-slot="input" placeholder="Message"><button type="button" data-slot="action" aria-label="Record voice"><i class="lv-icon" data-icon="mic"></i></button></label></div>
+<div class="lv-chat-input" data-state="typing"><label data-slot="field"><input data-slot="input" placeholder="Message" value="Message"><button type="button" data-slot="action" aria-label="Send"><i class="lv-icon" data-icon="send-horizontal"></i></button></label></div>
+<div class="lv-chat-input" data-state="recording"><label data-slot="field"><input data-slot="input" placeholder="Listening"><button type="button" data-slot="action" aria-label="Stop recording"><i class="lv-icon" data-icon="mic"></i></button></label></div>
+</div></div></div></section><section id="message" data-name="message"><h2>Message</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/message.png" alt="Figma: Message"></div><div class="code"><p>Code</p><div class="items"><!-- Message. Default: Type=In. Out uses the accent message gradient; Typing shows three dots. -->
+<div class="lv-message" data-type="in"><span data-slot="text">Incoming message</span></div>
+<div class="lv-message" data-type="out"><span data-slot="text">Outgoing message</span></div>
+<div class="lv-message" data-type="typing" aria-label="Typing"><i data-slot="dot"></i><i data-slot="dot"></i><i data-slot="dot"></i></div>
+</div></div></div></section><section id="chip" data-name="chip"><h2>Chip</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/chip.png" alt="Figma: Chip"></div><div class="code"><p>Code</p><div class="items"><!-- Chip. Default: State=Default, Icon=Off. Icon=On adds a 16 leading icon; Selected is the chosen filter (aria-pressed="true"). -->
+<button class="lv-chip" data-state="default" data-icon="off"><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="default" data-icon="on"><i class="lv-icon" data-icon="sparkles" data-slot="icon"></i><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="selected" data-icon="off" aria-pressed="true"><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="selected" data-icon="on" aria-pressed="true"><i class="lv-icon" data-icon="sparkles" data-slot="icon"></i><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="pressed" data-icon="off"><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="pressed" data-icon="on"><i class="lv-icon" data-icon="sparkles" data-slot="icon"></i><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="disabled" data-icon="off"><span data-slot="label">Chip</span></button>
+<button class="lv-chip" data-state="disabled" data-icon="on"><i class="lv-icon" data-icon="sparkles" data-slot="icon"></i><span data-slot="label">Chip</span></button>
+</div></div></div></section><section id="segmented-control" data-name="segmented-control"><h2>Segmented Control</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/segmented-control.png" alt="Figma: Segmented Control"></div><div class="code"><p>Code</p><div class="items"><!-- Segmented Control. Default: Items=2, Active=1, Disabled=No. Set data-active to the selected segment (1-based); segments share the width. -->
+<div class="lv-segmented-control" data-items="2" data-active="1" role="tablist"><button data-slot="segment" role="tab" aria-selected="true">Option 1</button><button data-slot="segment" role="tab" aria-selected="false">Option 2</button></div>
+<div class="lv-segmented-control" data-items="2" data-active="2" role="tablist"><button data-slot="segment" role="tab" aria-selected="false">Option 1</button><button data-slot="segment" role="tab" aria-selected="true">Option 2</button></div>
+<div class="lv-segmented-control" data-items="3" data-active="1" role="tablist"><button data-slot="segment" role="tab" aria-selected="true">Option 1</button><button data-slot="segment" role="tab" aria-selected="false">Option 2</button><button data-slot="segment" role="tab" aria-selected="false">Option 3</button></div>
+<div class="lv-segmented-control" data-items="3" data-active="2" role="tablist"><button data-slot="segment" role="tab" aria-selected="false">Option 1</button><button data-slot="segment" role="tab" aria-selected="true">Option 2</button><button data-slot="segment" role="tab" aria-selected="false">Option 3</button></div>
+<div class="lv-segmented-control" data-items="3" data-active="3" role="tablist"><button data-slot="segment" role="tab" aria-selected="false">Option 1</button><button data-slot="segment" role="tab" aria-selected="false">Option 2</button><button data-slot="segment" role="tab" aria-selected="true">Option 3</button></div>
+<div class="lv-segmented-control" data-items="2" data-active="1" data-disabled="yes" role="tablist"><button data-slot="segment" role="tab" aria-selected="true">Option 1</button><button data-slot="segment" role="tab" aria-selected="false">Option 2</button></div>
+<div class="lv-segmented-control" data-items="3" data-active="1" data-disabled="yes" role="tablist"><button data-slot="segment" role="tab" aria-selected="true">Option 1</button><button data-slot="segment" role="tab" aria-selected="false">Option 2</button><button data-slot="segment" role="tab" aria-selected="false">Option 3</button></div>
+</div></div></div></section><section id="toggle" data-name="toggle"><h2>Toggle</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/toggle.png" alt="Figma: Toggle"></div><div class="code"><p>Code</p><div class="items"><!-- Toggle. Default: On=No, Disabled=No. A real checkbox switch: toggle :checked; add disabled for Disabled=Yes. data-on / data-disabled draw the states statically. -->
+<input type="checkbox" class="lv-toggle" role="switch" aria-label="Toggle">
+<input type="checkbox" class="lv-toggle" role="switch" aria-label="Toggle" disabled data-disabled="yes">
+<input type="checkbox" class="lv-toggle" role="switch" aria-label="Toggle" checked data-on="yes">
+<input type="checkbox" class="lv-toggle" role="switch" aria-label="Toggle" checked disabled data-on="yes" data-disabled="yes">
+</div></div></div></section><section id="checkbox" data-name="checkbox"><h2>Checkbox</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/checkbox.png" alt="Figma: Checkbox"></div><div class="code"><p>Code</p><div class="items"><!-- Checkbox. Default: Checked=No, Disabled=No. A real checkbox: :checked / disabled; data-checked / data-disabled draw the states statically. -->
+<input type="checkbox" class="lv-checkbox" aria-label="Checkbox">
+<input type="checkbox" class="lv-checkbox" aria-label="Checkbox" checked data-checked="yes">
+<input type="checkbox" class="lv-checkbox" aria-label="Checkbox" disabled data-disabled="yes">
+<input type="checkbox" class="lv-checkbox" aria-label="Checkbox" checked disabled data-checked="yes" data-disabled="yes">
+</div></div></div></section><section id="radio" data-name="radio"><h2>Radio</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/radio.png" alt="Figma: Radio"></div><div class="code"><p>Code</p><div class="items"><!-- Radio. Default: Selected=No, Disabled=No. A real radio (group them by name); data-selected / data-disabled draw the states statically. -->
+<input type="radio" class="lv-radio" name="lv-radio-demo-a" aria-label="Radio">
+<input type="radio" class="lv-radio" name="lv-radio-demo-b" aria-label="Radio" checked data-selected="yes">
+<input type="radio" class="lv-radio" name="lv-radio-demo-c" aria-label="Radio" disabled data-disabled="yes">
+<input type="radio" class="lv-radio" name="lv-radio-demo-d" aria-label="Radio" checked disabled data-selected="yes" data-disabled="yes">
+</div></div></div></section><section id="slider" data-name="slider"><h2>Slider</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/slider.png" alt="Figma: Slider"></div><div class="code"><p>Code</p><div class="items"><!-- Slider. Default: Value=30. Real range input; keep --lv-value in step with the input (the oninput below does it). data-width="fill" stretches it. -->
+<div class="lv-slider" data-value="30" style="--lv-value: 30"><input type="range" min="0" max="100" value="30" aria-label="Value" oninput="this.parentNode.style.setProperty('--lv-value', this.value)"></div>
+<div class="lv-slider" data-value="70" style="--lv-value: 70"><input type="range" min="0" max="100" value="70" aria-label="Value" oninput="this.parentNode.style.setProperty('--lv-value', this.value)"></div>
+</div></div></div></section><section id="stepper" data-name="stepper"><h2>Stepper</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/stepper.png" alt="Figma: Stepper"></div><div class="code"><p>Code</p><div class="items"><!-- Stepper. Default: State=Default. data-state="min" / "max" fades the matching button (also disable it). -->
+<div class="lv-stepper" data-state="default"><button type="button" data-slot="decrease" aria-label="Decrease"><i class="lv-icon" data-icon="minus"></i></button><span data-slot="value">3</span><button type="button" data-slot="increase" aria-label="Increase"><i class="lv-icon" data-icon="plus"></i></button></div>
+<div class="lv-stepper" data-state="min"><button type="button" data-slot="decrease" aria-label="Decrease" disabled><i class="lv-icon" data-icon="minus"></i></button><span data-slot="value">1</span><button type="button" data-slot="increase" aria-label="Increase"><i class="lv-icon" data-icon="plus"></i></button></div>
+<div class="lv-stepper" data-state="max"><button type="button" data-slot="decrease" aria-label="Decrease"><i class="lv-icon" data-icon="minus"></i></button><span data-slot="value">10</span><button type="button" data-slot="increase" aria-label="Increase" disabled><i class="lv-icon" data-icon="plus"></i></button></div>
+</div></div></div></section><section id="swatch" data-name="swatch"><h2>Swatch</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/swatch.png" alt="Figma: Swatch"></div><div class="code"><p>Code</p><div class="items"><!-- Swatch. Default: Selected=No. Set the dot colour with style="--lv-swatch-color: …" per product; selected = data-selected="yes" (or aria-pressed="true"). -->
+<button class="lv-swatch" data-selected="no" aria-pressed="false" aria-label="Colour"><span data-slot="color"></span></button>
+<button class="lv-swatch" data-selected="yes" aria-pressed="true" aria-label="Colour"><span data-slot="color"></span></button>
+</div></div></div></section><section id="dropdown" data-name="dropdown"><h2>Dropdown</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/dropdown.png" alt="Figma: Dropdown"></div><div class="code"><p>Code</p><div class="items"><!-- Dropdown. Default: State=Closed. Set data-state="open" on the root to show the menu (and aria-expanded="true" on the trigger). -->
+<div class="lv-dropdown" data-state="closed"><button type="button" data-slot="trigger" aria-haspopup="listbox" aria-expanded="false"><span data-slot="text"><span data-slot="label">Label</span><span data-slot="value">Selected value</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></button><div data-slot="menu" role="listbox"><button type="button" data-slot="item" role="option"><span>Option</span></button><button type="button" data-slot="item" role="option" aria-selected="true"><span>Selected value</span><i class="lv-icon" data-icon="check"></i></button><button type="button" data-slot="item" role="option"><span>Option</span></button></div></div>
+<div class="lv-dropdown" data-state="open"><button type="button" data-slot="trigger" aria-haspopup="listbox" aria-expanded="true"><span data-slot="text"><span data-slot="label">Label</span><span data-slot="value">Selected value</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></button><div data-slot="menu" role="listbox"><button type="button" data-slot="item" role="option"><span>Option</span></button><button type="button" data-slot="item" role="option" aria-selected="true"><span>Selected value</span><i class="lv-icon" data-icon="check"></i></button><button type="button" data-slot="item" role="option"><span>Option</span></button></div></div>
+</div></div></div></section><section id="picker" data-name="picker"><h2>Picker</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/picker.png" alt="Figma: Picker"></div><div class="code"><p>Code</p><div class="items"><!-- Picker. Default: Type=Date. Each column is a scroll-snap list of 40 rows; the 4th visible row (aria-selected="true") sits on the selection band. -->
+<div class="lv-picker" data-type="date"><div data-slot="selection"></div><div data-slot="columns"><div data-slot="column" role="listbox" aria-label="Day"><span>9</span><span>10</span><span>11</span><span aria-selected="true">12</span><span>13</span><span>14</span><span>15</span></div><div data-slot="column" role="listbox" aria-label="Month"><span>Sep</span><span>Oct</span><span>Nov</span><span aria-selected="true">Dec</span><span>Jan</span><span>Feb</span><span>Mar</span></div><div data-slot="column" role="listbox" aria-label="Year"><span>2023</span><span>2024</span><span>2025</span><span aria-selected="true">2026</span><span>2027</span><span>2028</span><span>2029</span></div></div></div>
+<div class="lv-picker" data-type="time"><div data-slot="selection"></div><div data-slot="columns"><div data-slot="column" role="listbox" aria-label="Hour"><span>16</span><span>17</span><span>18</span><span aria-selected="true">19</span><span>20</span><span>21</span><span>22</span></div><div data-slot="column" role="listbox" aria-label="Minute"><span>27</span><span>28</span><span>29</span><span aria-selected="true">30</span><span>31</span><span>32</span><span>33</span></div><div data-slot="column" role="listbox" aria-label="Period"><span></span><span></span><span></span><span aria-selected="true">PM</span><span>AM</span><span></span><span></span></div></div></div>
+<div class="lv-picker" data-type="list"><div data-slot="selection"></div><div data-slot="columns"><div data-slot="column" role="listbox" aria-label="Option"><span>Option</span><span>Option</span><span>Option</span><span aria-selected="true">Selected option</span><span>Option</span><span>Option</span><span>Option</span></div></div></div>
+</div></div></div></section><section id="rating" data-name="rating"><h2>Rating</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/rating.png" alt="Figma: Rating"></div><div class="code"><p>Code</p><div class="items"><!-- Rating. Default: Value=0. data-value="0".."5" fills the first N stars in accent/light. -->
+<div class="lv-rating" data-value="0" role="img" aria-label="0 of 5"><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i></div>
+<div class="lv-rating" data-value="3" role="img" aria-label="3 of 5"><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i></div>
+<div class="lv-rating" data-value="5" role="img" aria-label="5 of 5"><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i><i class="lv-icon" data-icon="star"></i></div>
+</div></div></div></section><section id="status-bar" data-name="status-bar"><h2>Status Bar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/status-bar.png" alt="Figma: Status Bar"></div><div class="code"><p>Code</p><div class="items"><!-- Status Bar. No variants: put it first in every 393×852 screen, as is (time is always 9:41). -->
+<div class="lv-status-bar" aria-hidden="true"><span data-slot="time">9:41</span><span data-slot="signal"><i></i><i></i><i></i><i></i></span><span data-slot="battery"><i></i></span></div>
+</div></div></div></section><section id="home-indicator" data-name="home-indicator"><h2>Home Indicator</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/home-indicator.png" alt="Figma: Home Indicator"></div><div class="code"><p>Code</p><div class="items"><!-- Home Indicator. No variants: last element of every 393×852 screen, at the bottom (y 818). -->
+<div class="lv-home-indicator" aria-hidden="true"></div>
+</div></div></div></section><section id="nav-bar" data-name="nav-bar"><h2>Nav Bar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/nav-bar.png" alt="Figma: Nav Bar"></div><div class="code"><p>Code</p><div class="items"><!-- Nav Bar. Default: Type=Large (top-level screens); Type=Compact inside. Buttons are Icon Button Glass M; swap their icons. -->
+<header class="lv-nav-bar" data-type="large"><div data-slot="bar"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Back"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="More"><i class="lv-icon" data-icon="ellipsis" data-slot="icon"></i></button></div><div data-slot="heading"><h1 data-slot="title">Title</h1><p data-slot="subtitle">Subtitle</p></div></header>
+<header class="lv-nav-bar" data-type="compact"><div data-slot="bar"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Back"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button><h1 data-slot="title">Title</h1><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="More"><i class="lv-icon" data-icon="ellipsis" data-slot="icon"></i></button></div></header>
+</div></div></div></section><section id="tab-bar" data-name="tab-bar"><h2>Tab Bar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/tab-bar.png" alt="Figma: Tab Bar"></div><div class="code"><p>Code</p><div class="items"><!-- Tab Bar. Default: Active=Item 1. Set data-active="1".."4" on the bar to move the white pill (every item keeps its label; only the active one shows it). Floats 16 from the sides, 34 above the bottom. -->
+<nav class="lv-tab-bar" data-active="1" aria-label="Tabs"><button type="button" data-slot="item"><i class="lv-icon" data-icon="house" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="book-open" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="message-circle" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="user" data-slot="icon"></i><span data-slot="label">Label</span></button></nav>
+<nav class="lv-tab-bar" data-active="2" aria-label="Tabs"><button type="button" data-slot="item"><i class="lv-icon" data-icon="house" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="book-open" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="message-circle" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="user" data-slot="icon"></i><span data-slot="label">Label</span></button></nav>
+<nav class="lv-tab-bar" data-active="3" aria-label="Tabs"><button type="button" data-slot="item"><i class="lv-icon" data-icon="house" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="book-open" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="message-circle" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="user" data-slot="icon"></i><span data-slot="label">Label</span></button></nav>
+<nav class="lv-tab-bar" data-active="4" aria-label="Tabs"><button type="button" data-slot="item"><i class="lv-icon" data-icon="house" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="book-open" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="message-circle" data-slot="icon"></i><span data-slot="label">Label</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="user" data-slot="icon"></i><span data-slot="label">Label</span></button></nav>
+</div></div></div></section><section id="tabs" data-name="tabs"><h2>Tabs</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/tabs.png" alt="Figma: Tabs"></div><div class="code"><p>Code</p><div class="items"><!-- Tabs. Default: Active=1. Set data-active="1".."3" on the root (or aria-selected="true" on a tab). -->
+<div class="lv-tabs" data-active="1" role="tablist"><button type="button" data-slot="tab"><span data-slot="label">Tab 1</span></button><button type="button" data-slot="tab"><span data-slot="label">Tab 2</span></button><button type="button" data-slot="tab"><span data-slot="label">Tab 3</span></button></div>
+<div class="lv-tabs" data-active="2" role="tablist"><button type="button" data-slot="tab"><span data-slot="label">Tab 1</span></button><button type="button" data-slot="tab"><span data-slot="label">Tab 2</span></button><button type="button" data-slot="tab"><span data-slot="label">Tab 3</span></button></div>
+<div class="lv-tabs" data-active="3" role="tablist"><button type="button" data-slot="tab"><span data-slot="label">Tab 1</span></button><button type="button" data-slot="tab"><span data-slot="label">Tab 2</span></button><button type="button" data-slot="tab"><span data-slot="label">Tab 3</span></button></div>
+</div></div></div></section><section id="section-header" data-name="section-header"><h2>Section Header</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/section-header.png" alt="Figma: Section Header"></div><div class="code"><p>Code</p><div class="items"><!-- Section Header. Default: Style=Overline, Action=on (data-action="on" may be omitted). data-style="title" for the H3 title; data-action="off" hides the text action. -->
+<div class="lv-section-header" data-style="overline" data-action="on"><h2 data-slot="title">Section</h2><a href="#" data-slot="action">See all</a></div>
+<div class="lv-section-header" data-style="title" data-action="on"><h2 data-slot="title">Section title</h2><a href="#" data-slot="action">See all</a></div>
+<div class="lv-section-header" data-style="overline" data-action="off"><h2 data-slot="title">Section</h2><a href="#" data-slot="action">See all</a></div>
+<div class="lv-section-header" data-style="title" data-action="off"><h2 data-slot="title">Section title</h2><a href="#" data-slot="action">See all</a></div>
+</div></div></div></section><section id="divider" data-name="divider"><h2>Divider</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/divider.png" alt="Figma: Divider"></div><div class="code"><p>Code</p><div class="items"><!-- Divider. Default: Inset=No. data-inset="yes" starts the line 20 in (list rows); data-width="fill" stretches it to its container. -->
+<hr class="lv-divider" data-inset="no">
+<hr class="lv-divider" data-inset="yes">
+</div></div></div></section><section id="carousel" data-name="carousel"><h2>Carousel</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/carousel.png" alt="Figma: Carousel"></div><div class="code"><p>Code</p><div class="items"><!-- Carousel. One variant: slides 330 wide in a scroll-snap track, the next one peeks in, Page Dots under it (set data-active to the visible slide). Put an <img> in data-slot="media" for a photo. -->
+<div class="lv-carousel"><div data-slot="track"><div data-slot="slide"><span data-slot="media"><i class="lv-icon" data-icon="image"></i></span><span data-slot="title">Slide title</span><span data-slot="text">Supporting text</span></div><div data-slot="slide"><span data-slot="media"><i class="lv-icon" data-icon="image"></i></span><span data-slot="title">Slide title</span><span data-slot="text">Supporting text</span></div><div data-slot="slide"><span data-slot="media"><i class="lv-icon" data-icon="image"></i></span><span data-slot="title">Slide title</span><span data-slot="text">Supporting text</span></div><div data-slot="slide"><span data-slot="media"><i class="lv-icon" data-icon="image"></i></span><span data-slot="title">Slide title</span><span data-slot="text">Supporting text</span></div></div><div class="lv-page-dots" data-active="1"><i></i><i></i><i></i><i></i></div></div>
+</div></div></div></section><section id="progress-ring" data-name="progress-ring"><h2>Progress Ring</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/progress-ring.png" alt="Figma: Progress Ring"></div><div class="code"><p>Code</p><div class="items"><!-- Progress Ring. Default: Value=35. The arc follows style="--value: N" (0–100): pass the real value, the variants are only presets. Keep the SVG as is. -->
+<div class="lv-progress-ring" data-value="35" style="--value: 35" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><defs><linearGradient id="lv-progress-ring-arc" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient></defs><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg><span data-slot="value">35%</span></div>
+<div class="lv-progress-ring" data-value="75" style="--value: 75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><defs><linearGradient id="lv-progress-ring-arc" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient></defs><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg><span data-slot="value">75%</span></div>
+<div class="lv-progress-ring" style="--value: 62" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><defs><linearGradient id="lv-progress-ring-arc" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient></defs><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg><span data-slot="value">62%</span></div>
+</div></div></div></section><section id="gauge" data-name="gauge"><h2>Gauge</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/gauge.png" alt="Figma: Gauge"></div><div class="code"><p>Code</p><div class="items"><!-- Gauge. Default: Type=Ring, Size=M, Length=Short. Set style="--value: N" (0–100, the real value) and the value text in full; choose Length by glyph count (Short ≤ 3, Long 4–6). Keep the SVG as is. -->
+<div class="lv-gauge" data-type="ring" data-size="m" data-length="short" style="--value: 72" role="meter" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">72%</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="ring" data-size="m" data-length="long" style="--value: 72" role="meter" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">7 420</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="half" data-size="m" data-length="short" style="--value: 60" role="meter" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">60%</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="half" data-size="m" data-length="long" style="--value: 60" role="meter" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">7 420</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="ring" data-size="l" data-length="short" style="--value: 72" role="meter" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">72%</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="ring" data-size="l" data-length="long" style="--value: 72" role="meter" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">7 420</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="half" data-size="l" data-length="short" style="--value: 60" role="meter" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">60%</span><span data-slot="label">Label</span></div></div>
+<div class="lv-gauge" data-type="half" data-size="l" data-length="long" style="--value: 60" role="meter" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">7 420</span><span data-slot="label">Label</span></div></div>
+</div></div></div></section><section id="badge" data-name="badge"><h2>Badge</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/badge.png" alt="Figma: Badge"></div><div class="code"><p>Code</p><div class="items"><!-- Badge. Default: Type=Status, Tone=Accent. Counter is the small solid number on an icon or tab (Tone Accent or Error). -->
+<span class="lv-badge" data-type="status" data-tone="accent"><span data-slot="label">Badge</span></span>
+<span class="lv-badge" data-type="status" data-tone="neutral"><span data-slot="label">Badge</span></span>
+<span class="lv-badge" data-type="status" data-tone="success"><span data-slot="label">Badge</span></span>
+<span class="lv-badge" data-type="status" data-tone="warning"><span data-slot="label">Badge</span></span>
+<span class="lv-badge" data-type="status" data-tone="error"><span data-slot="label">Badge</span></span>
+<span class="lv-badge" data-type="counter" data-tone="accent"><span data-slot="label">3</span></span>
+<span class="lv-badge" data-type="counter" data-tone="error"><span data-slot="label">3</span></span>
+</div></div></div></section><section id="progress-bar" data-name="progress-bar"><h2>Progress Bar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/progress-bar.png" alt="Figma: Progress Bar"></div><div class="code"><p>Code</p><div class="items"><!-- Progress Bar. Default: Value=25. Set style="--value: N" to the real value (0–100); add data-width="fill" to stretch to the container. -->
+<div class="lv-progress-bar" data-value="25" style="--value: 25" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+<div class="lv-progress-bar" data-value="60" style="--value: 60" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+<div class="lv-progress-bar" data-value="100" style="--value: 100" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+<div class="lv-progress-bar"  style="--value: 43" role="progressbar" aria-valuenow="43" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+</div></div></div></section><section id="spinner" data-name="spinner"><h2>Spinner</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/spinner.png" alt="Figma: Spinner"></div><div class="code"><p>Code</p><div class="items"><!-- Spinner. Default: Size=S (20). Sizes M 32 (inside Pull to Refresh and Snackbar) and L 48. Keep the SVG as is. -->
+<span class="lv-spinner" data-size="s" role="status" aria-label="Loading"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg></span>
+<span class="lv-spinner" data-size="m" role="status" aria-label="Loading"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg></span>
+<span class="lv-spinner" data-size="l" role="status" aria-label="Loading"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg></span>
+</div></div></div></section><section id="skeleton" data-name="skeleton"><h2>Skeleton</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/skeleton.png" alt="Figma: Skeleton"></div><div class="code"><p>Code</p><div class="items"><!-- Skeleton. One variant: an avatar row and three text lines. Replace the bones (<i>) to match the content it stands in for; set widths inline. -->
+<div class="lv-skeleton" aria-busy="true" aria-label="Loading"><div data-slot="row"><i data-shape="circle"></i><div data-slot="lines"><i style="width: 160px"></i><i style="width: 100px"></i></div></div><i style="width: 318px"></i><i style="width: 280px"></i><i style="width: 200px"></i></div>
+</div></div></div></section><section id="pull-to-refresh" data-name="pull-to-refresh"><h2>Pull to Refresh</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/pull-to-refresh.png" alt="Figma: Pull to Refresh"></div><div class="code"><p>Code</p><div class="items"><!-- Pull to Refresh. Default: State=Pulling, centred above the list while it is pulled; the arc follows style="--value: N" (pull progress 0–100). Ready when the threshold is reached, then Refreshing until the data arrives. -->
+<div class="lv-pull-to-refresh" data-state="pulling" style="--value: 40"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></div>
+<div class="lv-pull-to-refresh" data-state="ready"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg><i class="lv-icon" data-icon="arrow-up" data-slot="icon"></i></div>
+<div class="lv-pull-to-refresh" data-state="refreshing" role="status" aria-label="Refreshing"><span class="lv-spinner" data-size="m"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg></span></div>
+</div></div></div></section><section id="page-dots" data-name="page-dots"><h2>Page Dots</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/page-dots.png" alt="Figma: Page Dots"></div><div class="code"><p>Code</p><div class="items"><!-- Page Dots. Default: Active=1. Four dots; set data-active="N" on the root (or aria-current="true" on a dot). -->
+<div class="lv-page-dots" data-active="1" role="tablist" aria-label="Page 1 of 4"><i></i><i></i><i></i><i></i></div>
+<div class="lv-page-dots" data-active="2" role="tablist" aria-label="Page 2 of 4"><i></i><i></i><i></i><i></i></div>
+<div class="lv-page-dots" data-active="3" role="tablist" aria-label="Page 3 of 4"><i></i><i></i><i></i><i></i></div>
+<div class="lv-page-dots" data-active="4" role="tablist" aria-label="Page 4 of 4"><i></i><i></i><i></i><i></i></div>
+</div></div></div></section><section id="tooltip" data-name="tooltip"><h2>Tooltip</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/tooltip.png" alt="Figma: Tooltip"></div><div class="code"><p>Code</p><div class="items"><!-- Tooltip. Default: Pointer=Top (pill above the target, pointer under it). Pointer=Bottom when the tooltip sits below its target. -->
+<div class="lv-tooltip" data-pointer="top" role="tooltip"><span data-slot="text">Tooltip text</span></div>
+<div class="lv-tooltip" data-pointer="bottom" role="tooltip"><span data-slot="text">Tooltip text</span></div>
+</div></div></div></section><section id="toast" data-name="toast"><h2>Toast</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/toast.png" alt="Figma: Toast"></div><div class="code"><p>Code</p><div class="items"><!-- Toast. Default: Type=Success. Centred above the content; it leaves by itself after 2 s. -->
+<div class="lv-toast" data-type="success" role="status"><i class="lv-icon" data-icon="check" data-slot="icon"></i><span data-slot="message">Toast message</span></div>
+<div class="lv-toast" data-type="info" role="status"><i class="lv-icon" data-icon="info" data-slot="icon"></i><span data-slot="message">Toast message</span></div>
+<div class="lv-toast" data-type="error" role="alert"><i class="lv-icon" data-icon="circle-alert" data-slot="icon"></i><span data-slot="message">Toast message</span></div>
+</div></div></div></section><section id="snackbar" data-name="snackbar"><h2>Snackbar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/snackbar.png" alt="Figma: Snackbar"></div><div class="code"><p>Code</p><div class="items"><!-- Snackbar. Default: Type=Timer (counts down before the action expires; style="--value: N" is the time left, 0–100). Loading shows a Spinner M, Plain has no leading part. Above the tab bar, 361 wide at x 16. -->
+<div class="lv-snackbar" data-type="timer" style="--value: 70" role="status"><div data-slot="content"><span data-slot="timer"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg><span>5</span></span><span data-slot="message">Snackbar message that can take two lines</span></div><button data-slot="action" type="button">Action</button></div>
+<div class="lv-snackbar" data-type="loading" role="status"><div data-slot="content"><span class="lv-spinner" data-size="m" data-slot="spinner"><svg aria-hidden="true"><circle data-part="track"/><circle data-part="arc" pathLength="100"/></svg></span><span data-slot="message">Snackbar message that can take two lines</span></div><button data-slot="action" type="button">Action</button></div>
+<div class="lv-snackbar" data-type="plain" role="status"><div data-slot="content"><span data-slot="message">Snackbar message that can take two lines</span></div><button data-slot="action" type="button">Action</button></div>
+</div></div></div></section><section id="banner" data-name="banner"><h2>Banner</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/banner.png" alt="Figma: Banner"></div><div class="code"><p>Code</p><div class="items"><!-- Banner. Default: Tone=Info. A persistent message in the content flow, 361 wide at x 16; it stays until closed. Tone colours only the icon. -->
+<div class="lv-banner" data-tone="info" role="status"><span data-slot="icon"><i class="lv-icon" data-icon="info"></i></span><div data-slot="text"><span data-slot="title">Banner title</span><span data-slot="body">Short explanation of what happened and what to do next.</span></div><button data-slot="close" type="button" aria-label="Close"><i class="lv-icon" data-icon="x"></i></button></div>
+<div class="lv-banner" data-tone="success" role="status"><span data-slot="icon"><i class="lv-icon" data-icon="check"></i></span><div data-slot="text"><span data-slot="title">Banner title</span><span data-slot="body">Short explanation of what happened and what to do next.</span></div><button data-slot="close" type="button" aria-label="Close"><i class="lv-icon" data-icon="x"></i></button></div>
+<div class="lv-banner" data-tone="warning" role="status"><span data-slot="icon"><i class="lv-icon" data-icon="circle-alert"></i></span><div data-slot="text"><span data-slot="title">Banner title</span><span data-slot="body">Short explanation of what happened and what to do next.</span></div><button data-slot="close" type="button" aria-label="Close"><i class="lv-icon" data-icon="x"></i></button></div>
+<div class="lv-banner" data-tone="error" role="alert"><span data-slot="icon"><i class="lv-icon" data-icon="circle-alert"></i></span><div data-slot="text"><span data-slot="title">Banner title</span><span data-slot="body">Short explanation of what happened and what to do next.</span></div><button data-slot="close" type="button" aria-label="Close"><i class="lv-icon" data-icon="x"></i></button></div>
+</div></div></div></section><section id="notification" data-name="notification"><h2>Notification</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/notification.png" alt="Figma: Notification"></div><div class="code"><p>Code</p><div class="items"><!-- Notification. One variant: app icon, title, time and a two-line preview. Shown at the top of the screen, 361 wide at x 16; data-state="entering" slides it in. -->
+<div class="lv-notification" role="status"><span data-slot="icon"><i class="lv-icon" data-icon="bell"></i></span><div data-slot="text"><div data-slot="top"><span data-slot="title">Title</span><span data-slot="time">now</span></div><span data-slot="body">Preview of the message, up to two lines of text before it is cut.</span></div></div>
+</div></div></div></section><section id="bottom-sheet" data-name="bottom-sheet"><h2>Bottom Sheet</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/bottom-sheet.png" alt="Figma: Bottom Sheet"></div><div class="code"><p>Code</p><div class="items"><!-- Bottom Sheet. One variant: grabber, title, a choice of options (the selected one has aria-checked="true") and a Button Primary L. Place it at the bottom of a .lv-screen over a .lv-bottom-sheet-scrim. -->
+<div class="lv-bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="lv-sheet-title"><span data-slot="grabber"></span><h2 data-slot="title" id="lv-sheet-title">Sheet title</h2><div data-slot="options" role="radiogroup"><button data-slot="option" role="radio" aria-checked="false" type="button"><span><span data-slot="option-title">Option</span><span data-slot="option-text">Description</span></span><i class="lv-icon" data-icon="check"></i></button><button data-slot="option" role="radio" aria-checked="true" type="button"><span><span data-slot="option-title">Option</span><span data-slot="option-text">Description</span></span><i class="lv-icon" data-icon="check"></i></button><button data-slot="option" role="radio" aria-checked="false" type="button"><span><span data-slot="option-title">Option</span><span data-slot="option-text">Description</span></span><i class="lv-icon" data-icon="check"></i></button></div><button class="lv-button" data-variant="primary" data-size="l" data-width="fill"><span data-slot="label">Button</span></button></div>
+</div></div></div></section><section id="action-sheet" data-name="action-sheet"><h2>Action Sheet</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/action-sheet.png" alt="Figma: Action Sheet"></div><div class="code"><p>Code</p><div class="items"><!-- Action Sheet. No variants. 361 wide at the bottom of the screen over a scrim, 16 from the edges; one <button data-slot="action"> per row (data-tone="destructive" in status/error), Cancel on its own pill. -->
+<div class="lv-action-sheet" role="dialog" aria-label="Title">
+  <div data-slot="actions">
+    <div data-slot="header"><span data-slot="title">Title</span><span data-slot="description">Short description of the choice</span></div>
+    <button type="button" data-slot="action">Action</button>
+    <button type="button" data-slot="action">Action</button>
+    <button type="button" data-slot="action">Action</button>
+    <button type="button" data-slot="action" data-tone="destructive">Delete</button>
+  </div>
+  <button type="button" data-slot="cancel">Cancel</button>
+</div>
+</div></div></div></section><section id="share-sheet" data-name="share-sheet"><h2>Share Sheet</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/share-sheet.png" alt="Figma: Share Sheet"></div><div class="code"><p>Code</p><div class="items"><!-- Share Sheet. No variants. Full-bleed 393 sheet at the bottom of the screen: header, people (Avatar md), app tiles, actions list. -->
+<div class="lv-share-sheet" role="dialog" aria-label="Share">
+  <span data-slot="grabber"></span>
+  <div data-slot="header">
+    <span data-slot="thumb"></span>
+    <div data-slot="text"><span data-slot="title">Item title</span><span data-slot="subtitle">link.com</span></div>
+    <button type="button" data-slot="close" aria-label="Close"><i class="lv-icon" data-icon="x"></i></button>
+  </div>
+  <div data-slot="people">
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+  </div>
+  <div data-slot="apps">
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="message-circle"></i></span><span data-slot="name">App</span></button>
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="send"></i></span><span data-slot="name">App</span></button>
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="globe"></i></span><span data-slot="name">App</span></button>
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="ellipsis"></i></span><span data-slot="name">More</span></button>
+  </div>
+  <div data-slot="actions">
+    <button type="button" data-slot="action"><span data-slot="label">Save</span><i class="lv-icon" data-icon="bookmark"></i></button>
+    <button type="button" data-slot="action"><span data-slot="label">Download</span><i class="lv-icon" data-icon="download"></i></button>
+    <button type="button" data-slot="action"><span data-slot="label">Copy link</span><i class="lv-icon" data-icon="image"></i></button>
+  </div>
+</div>
+</div></div></div></section><section id="dialog" data-name="dialog"><h2>Dialog</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/dialog.png" alt="Figma: Dialog"></div><div class="code"><p>Code</p><div class="items"><!-- Dialog. No variants. Centred 361 frost card over a scrim; main action (Primary) on the right, the other one Secondary. Swap the halo icon with data-icon. -->
+<div class="lv-dialog" role="dialog" aria-labelledby="lv-dialog-title">
+  <span data-slot="halo"><i class="lv-icon" data-icon="lock" data-slot="icon"></i></span>
+  <h2 data-slot="title" id="lv-dialog-title">Dialog title</h2>
+  <p data-slot="text">Supporting text</p>
+  <div data-slot="actions">
+    <button class="lv-button" data-variant="secondary" data-size="m"><span data-slot="label">Button</span></button>
+    <button class="lv-button" data-variant="primary" data-size="m"><span data-slot="label">Button</span></button>
+  </div>
+</div>
+</div></div></div></section><section id="list-row" data-name="list-row"><h2>List Row</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/list-row.png" alt="Figma: List Row"></div><div class="code"><p>Code</p><div class="items"><!-- List Row. Default: Type=Navigation. Toggle uses the Toggle component (input.lv-toggle); Value adds a value before the chevron. Group rows in .lv-list-group (Glass card radius 32). -->
+<a class="lv-list-row" data-type="navigation" href="#">
+  <span data-slot="icon-tile"><i class="lv-icon" data-icon="bell"></i></span>
+  <span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span>
+  <i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i>
+</a>
+<label class="lv-list-row" data-type="toggle">
+  <span data-slot="icon-tile"><i class="lv-icon" data-icon="volume-2"></i></span>
+  <span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span>
+  <input type="checkbox" role="switch" class="lv-toggle" checked>
+</label>
+<a class="lv-list-row" data-type="value" href="#">
+  <span data-slot="icon-tile"><i class="lv-icon" data-icon="globe"></i></span>
+  <span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span>
+  <span data-slot="value">Value</span>
+  <i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i>
+</a>
+<div class="lv-list-group">
+  <a class="lv-list-row" data-type="navigation" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="bell"></i></span><span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+  <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="globe"></i></span><span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span><span data-slot="value">Value</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+</div>
+</div></div></div></section><section id="card" data-name="card"><h2>Card</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/card.png" alt="Figma: Card"></div><div class="code"><p>Code</p><div class="items"><!-- Card. Default: Type=Plasma (the hero of a screen: .lv-plasma with four <i> first, then the content). Glass = secondary card for free content; Stat = half-width figure card. -->
+<div class="lv-card" data-type="plasma">
+  <div class="lv-plasma"><i></i><i></i><i></i><i></i></div>
+  <span class="lv-badge" data-type="status" data-tone="accent"><span data-slot="label">Badge</span></span>
+  <h2 data-slot="headline">Headline</h2>
+  <p data-slot="card-title">Card title</p>
+  <div class="lv-progress-bar" data-slot="progress" data-width="fill" style="--value: 25" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+  <button class="lv-button" data-variant="primary" data-size="m"><span data-slot="label">Button</span></button>
+</div>
+<div class="lv-card" data-type="glass">
+  <div data-slot="top">
+    <span data-slot="tile"><i class="lv-icon" data-icon="flame"></i></span>
+    <span data-slot="text"><span data-slot="label">Label</span><span data-slot="caption">Caption</span></span>
+  </div>
+  <p data-slot="supporting-text">Supporting text</p>
+</div>
+<div class="lv-card" data-type="stat">
+  <i class="lv-icon" data-icon="trophy" data-slot="icon"></i>
+  <span data-slot="value">248</span>
+  <span data-slot="label">Label</span>
+</div>
+</div></div></div></section><section id="info-pill" data-name="info-pill"><h2>Info Pill</h2><div class="pair"><div class="figma"><p>Figma</p><p>no Figma image</p></div><div class="code"><p>Code</p><div class="items"><!-- Info Pill. Default: Icon=On. Put several in <div class="lv-info-pills"> under a Photo hero title. -->
+<span class="lv-info-pill" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">25 min</span></span>
+<span class="lv-info-pill" data-icon="off"><span data-slot="label">Beginner</span></span>
+<div class="lv-info-pills"><span class="lv-info-pill"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">25 min</span></span><span class="lv-info-pill"><i class="lv-icon" data-icon="flame" data-slot="icon"></i><span data-slot="label">420 kcal</span></span></div>
+</div></div></div></section><section id="stat-tile" data-name="stat-tile"><h2>Stat Tile</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/stat-tile.png" alt="Figma: Stat Tile"></div><div class="code"><p>Code</p><div class="items"><!-- Stat Tile. Icon=Off and Icon=On. In a screen, put two or three in a .lv-stat-row (equal widths, gap 12). -->
+<div class="lv-stat-tile" data-icon="off"><span data-slot="value">Value</span><span data-slot="label">Label</span></div>
+<div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="thermometer" data-slot="icon"></i><span data-slot="value">Value</span><span data-slot="label">Label</span></div>
+</div></div></div></section><section id="product-card" data-name="product-card"><h2>Product Card</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/product-card.png" alt="Figma: Product Card"></div><div class="code"><p>Code</p><div class="items"><!-- Product Card. Default: Favorite=No. Put the photo in <img data-slot="image" src="..."> (or a div with background-image) inside media; without it the image placeholder shows. Two per row: .lv-product-grid. -->
+<div class="lv-product-card" data-favorite="no">
+  <div data-slot="media"><i class="lv-icon" data-icon="image" data-slot="placeholder"></i>
+    <button class="lv-icon-button" data-style="glass" data-size="s" data-slot="favorite" aria-label="Add to favorites" aria-pressed="false"><i class="lv-icon" data-icon="heart" data-slot="icon"></i></button></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+</div>
+<div class="lv-product-card" data-favorite="yes">
+  <div data-slot="media"><i class="lv-icon" data-icon="image" data-slot="placeholder"></i>
+    <button class="lv-icon-button" data-style="glass" data-size="s" data-slot="favorite" aria-label="Remove from favorites" aria-pressed="true"><i class="lv-icon" data-icon="heart" data-slot="icon"></i></button></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+</div>
+<div class="lv-product-card" data-favorite="no">
+  <div data-slot="media"><span data-slot="image" role="img" aria-label="Product photo" style="background-image: linear-gradient(160deg, var(--lv-glass-20), var(--lv-bg-elevated) 70%)"></span>
+    <button class="lv-icon-button" data-style="glass" data-size="s" data-slot="favorite" aria-label="Add to favorites" aria-pressed="false"><i class="lv-icon" data-icon="heart" data-slot="icon"></i></button></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+</div>
+</div></div></div></section><section id="cart-item" data-name="cart-item"><h2>Cart Item</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/cart-item.png" alt="Figma: Cart Item"></div><div class="code"><p>Code</p><div class="items"><!-- Cart Item. No variants (text Title, Caption, Price). Photo in <img data-slot="image"> inside media; without it the placeholder shows. Quantity uses two Icon Buttons Ghost S. -->
+<div class="lv-cart-item">
+  <div data-slot="media"><i class="lv-icon" data-icon="image" data-slot="placeholder"></i></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+  <div data-slot="quantity">
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Decrease"><i class="lv-icon" data-icon="minus" data-slot="icon"></i></button>
+    <span data-slot="value">1</span>
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Increase"><i class="lv-icon" data-icon="plus" data-slot="icon"></i></button>
+  </div>
+</div>
+<div class="lv-cart-item">
+  <div data-slot="media"><span data-slot="image" role="img" aria-label="Product photo" style="background-image: linear-gradient(160deg, var(--lv-glass-20), var(--lv-bg-elevated) 70%)"></span></div>
+  <div data-slot="text"><span data-slot="title">Title</span><span data-slot="caption">Caption</span><span data-slot="price">Price</span></div>
+  <div data-slot="quantity">
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Decrease"><i class="lv-icon" data-icon="minus" data-slot="icon"></i></button>
+    <span data-slot="value">2</span>
+    <button class="lv-icon-button" data-style="ghost" data-size="s" aria-label="Increase"><i class="lv-icon" data-icon="plus" data-slot="icon"></i></button>
+  </div>
+</div>
+</div></div></div></section><section id="bar-chart" data-name="bar-chart"><h2>Bar Chart</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/bar-chart.png" alt="Figma: Bar Chart"></div><div class="code"><p>Code</p><div class="items"><!-- Bar Chart. No variants; real data. One column per value (they share the width); bar height style="--h: <8–120 px>" or "--p: <0–100 %>"; mark the one bar to point at with data-current. -->
+<div class="lv-bar-chart" role="img" aria-label="This week">
+  <div data-slot="column"><i data-slot="bar" style="--h: 56"></i><span data-slot="label">M</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 84"></i><span data-slot="label">T</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 40"></i><span data-slot="label">W</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 104"></i><span data-slot="label">T</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 72"></i><span data-slot="label">F</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 28"></i><span data-slot="label">S</span></div>
+  <div data-slot="column" data-current><i data-slot="bar" style="--h: 96"></i><span data-slot="label">S</span></div>
+</div>
+<div class="lv-bar-chart" role="img" aria-label="Plan">
+  <div data-slot="column"><i data-slot="bar" style="--p: 20"></i><span data-slot="label">1</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--p: 45"></i><span data-slot="label">2</span></div>
+  <div data-slot="column" data-current><i data-slot="bar" style="--p: 100"></i><span data-slot="label">3</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--p: 60"></i><span data-slot="label">4</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--p: 30"></i><span data-slot="label">5</span></div>
+</div>
+</div></div></div></section><section id="avatar" data-name="avatar"><h2>Avatar</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/avatar.png" alt="Figma: Avatar"></div><div class="code"><p>Code</p><div class="items"><!-- Avatar. Default: Size=xs 32 (data-size="xs-32" | "sm-40" | "md-48" | "lg-64"). Photo: <img data-slot="image" src="..." alt=""> fills the circle; without it the user placeholder shows. -->
+<span class="lv-avatar" data-size="xs-32"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span>
+<span class="lv-avatar" data-size="sm-40"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span>
+<span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span>
+<span class="lv-avatar" data-size="lg-64"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span>
+<span class="lv-avatar" data-size="lg-64"><span data-slot="image" role="img" aria-label="Photo" style="background-image: linear-gradient(160deg, var(--lv-glass-40), var(--lv-bg-elevated) 75%)"></span></span>
+</div></div></div></section><section id="accordion" data-name="accordion"><h2>Accordion</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/accordion.png" alt="Figma: Accordion"></div><div class="code"><p>Code</p><div class="items"><!-- Accordion. Default: State=Collapsed. Switch data-state="expanded" (and aria-expanded) on tap; the content shows only when expanded. -->
+<div class="lv-accordion" data-state="collapsed">
+  <button type="button" data-slot="header" aria-expanded="false"><span data-slot="title">Question or section title</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></button>
+  <p data-slot="content">Answer or details. A few short lines that explain the point without making the reader scroll too much.</p>
+</div>
+<div class="lv-accordion" data-state="expanded">
+  <button type="button" data-slot="header" aria-expanded="true"><span data-slot="title">Question or section title</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></button>
+  <p data-slot="content">Answer or details. A few short lines that explain the point without making the reader scroll too much.</p>
+</div>
+</div></div></div></section><section id="search-results" data-name="search-results"><h2>Search Results</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/search-results.png" alt="Figma: Search Results"></div><div class="code"><p>Code</p><div class="items"><!-- Search Results. No variants. Search Field (Active), recent queries as Chips with a clock icon, results as rows; wrap the matching part of each title in <mark> (accent/light). -->
+<div class="lv-search-results">
+  <label class="lv-search-field" data-state="active" data-width="fill"><i class="lv-icon" data-icon="search" data-slot="icon"></i><input type="search" data-slot="input" placeholder="Search" value="Text"><button type="button" data-slot="clear" aria-label="Clear"><i class="lv-icon" data-icon="x"></i></button></label>
+  <div data-slot="recent">
+    <span data-slot="overline">Recent</span>
+    <div data-slot="chips">
+      <button class="lv-chip" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">Query</span></button>
+      <button class="lv-chip" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">Query</span></button>
+      <button class="lv-chip" data-icon="on"><i class="lv-icon" data-icon="clock" data-slot="icon"></i><span data-slot="label">Query</span></button>
+    </div>
+  </div>
+  <div data-slot="results">
+    <span data-slot="overline">Results</span>
+    <a data-slot="result" href="#"><span data-slot="tile"><i class="lv-icon" data-icon="book-open"></i></span><span data-slot="text"><span data-slot="title"><mark>Result</mark> title</span><span data-slot="supporting-text">Supporting text</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+    <a data-slot="result" href="#"><span data-slot="tile"><i class="lv-icon" data-icon="message-circle"></i></span><span data-slot="text"><span data-slot="title"><mark>Result</mark> title</span><span data-slot="supporting-text">Supporting text</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+    <a data-slot="result" href="#"><span data-slot="tile"><i class="lv-icon" data-icon="user"></i></span><span data-slot="text"><span data-slot="title"><mark>Result</mark> title</span><span data-slot="supporting-text">Supporting text</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+  </div>
+</div>
+</div></div></div></section><section id="empty-state" data-name="empty-state"><h2>Empty State</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/empty-state.png" alt="Figma: Empty State"></div><div class="code"><p>Code</p><div class="items"><!-- Empty State. No variants. For empty lists, search with no results, first run: swap the halo icon with data-icon, one Secondary Button M. -->
+<div class="lv-empty-state">
+  <span data-slot="halo"><i class="lv-icon" data-icon="bookmark" data-slot="icon"></i></span>
+  <h2 data-slot="title">Empty state title</h2>
+  <p data-slot="text">Supporting text</p>
+  <button class="lv-button" data-variant="secondary" data-size="m"><span data-slot="label">Button</span></button>
+</div>
+</div></div></div></section><section id="calendar-week" data-name="calendar-week"><h2>Calendar Week</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/calendar-week.png" alt="Figma: Calendar Week"></div><div class="code"><p>Code</p><div class="items"><!-- Calendar Week. No variants. Seven Calendar Days in a row, gap 12; scrolls sideways when the container is narrower than 520. -->
+<div class="lv-calendar-week">
+  <div class="lv-calendar-day" data-state="past"><span data-slot="day">Mon</span><span data-slot="date">7</span></div>
+  <div class="lv-calendar-day"><span data-slot="day">Tue</span><span data-slot="date">8</span></div>
+  <div class="lv-calendar-day" data-mark="done"><span data-slot="day">Wed</span><span data-slot="date">9</span></div>
+  <div class="lv-calendar-day" data-mark="missed"><span data-slot="day">Thu</span><span data-slot="date">10</span></div>
+  <div class="lv-calendar-day" data-mark="done"><span data-slot="day">Fri</span><span data-slot="date">11</span></div>
+  <div class="lv-calendar-day" data-state="today" data-mark="upcoming" aria-current="date"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+  <div class="lv-calendar-day"><span data-slot="day">Sun</span><span data-slot="date">13</span></div>
+</div>
+</div></div></div></section><section id="calendar-day" data-name="calendar-day"><h2>Calendar Day</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/calendar-day.png" alt="Figma: Calendar Day"></div><div class="code"><p>Code</p><div class="items"><!-- Calendar Day. Default: State=Default, Mark=None (Day "Sat", Date "12"). State today = accent/light stroke, past = 20 %; data-mark adds the dot under the date. -->
+<div class="lv-calendar-day" data-state="default" data-mark="none"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="default" data-mark="done"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="default" data-mark="missed"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="default" data-mark="upcoming"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="today" data-mark="none"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="today" data-mark="done"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="past" data-mark="none"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+<div class="lv-calendar-day" data-state="past" data-mark="missed"><span data-slot="day">Sat</span><span data-slot="date">12</span></div>
+</div></div></div></section><section id="calendar-month" data-name="calendar-month"><h2>Calendar Month</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/calendar-month.png" alt="Figma: Calendar Month"></div><div class="code"><p>Code</p><div class="items"><!-- Calendar Month. No variants. 393×520 on a Plasma background, radius 48: header with a back Icon Button, a grid of Calendar Dates (Streak, Today, Disabled for other months) and the month switcher. -->
+<div class="lv-calendar-month">
+  <div class="lv-plasma" data-position="bottom"><i></i><i></i><i></i><i></i></div>
+  <div data-slot="content">
+    <div data-slot="header">
+      <button class="lv-icon-button" data-style="glass" data-size="l" aria-label="Back"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+      <h2 data-slot="title">Calendar</h2>
+      <span></span>
+    </div>
+    <div data-slot="grid">
+      <span data-slot="weekday">Mon</span><span data-slot="weekday">Tue</span><span data-slot="weekday">Wed</span><span data-slot="weekday">Thu</span><span data-slot="weekday">Fri</span><span data-slot="weekday">Sat</span><span data-slot="weekday">Sun</span>
+      <button class="lv-calendar-date" data-state="disabled" disabled>31</button>
+      <button class="lv-calendar-date" data-state="streak">1</button>
+      <button class="lv-calendar-date" data-state="default">2</button>
+      <button class="lv-calendar-date" data-state="default">3</button>
+      <button class="lv-calendar-date" data-state="default">4</button>
+      <button class="lv-calendar-date" data-state="default">5</button>
+      <button class="lv-calendar-date" data-state="streak">6</button>
+      <button class="lv-calendar-date" data-state="streak">7</button>
+      <button class="lv-calendar-date" data-state="streak">8</button>
+      <button class="lv-calendar-date" data-state="streak">9</button>
+      <button class="lv-calendar-date" data-state="streak">10</button>
+      <button class="lv-calendar-date" data-state="streak">11</button>
+      <button class="lv-calendar-date" data-state="today" aria-current="date">12</button>
+      <button class="lv-calendar-date" data-state="default">13</button>
+      <button class="lv-calendar-date" data-state="default">14</button>
+      <button class="lv-calendar-date" data-state="default">15</button>
+      <button class="lv-calendar-date" data-state="default">16</button>
+      <button class="lv-calendar-date" data-state="default">17</button>
+      <button class="lv-calendar-date" data-state="default">18</button>
+      <button class="lv-calendar-date" data-state="default">19</button>
+      <button class="lv-calendar-date" data-state="default">20</button>
+      <button class="lv-calendar-date" data-state="default">21</button>
+      <button class="lv-calendar-date" data-state="default">22</button>
+      <button class="lv-calendar-date" data-state="default">23</button>
+      <button class="lv-calendar-date" data-state="default">24</button>
+      <button class="lv-calendar-date" data-state="default">25</button>
+      <button class="lv-calendar-date" data-state="default">26</button>
+      <button class="lv-calendar-date" data-state="default">27</button>
+      <button class="lv-calendar-date" data-state="default">28</button>
+      <button class="lv-calendar-date" data-state="default">29</button>
+      <button class="lv-calendar-date" data-state="default">30</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>1</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>2</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>3</button>
+      <button class="lv-calendar-date" data-state="disabled" disabled>4</button>
+    </div>
+    <div data-slot="switcher">
+      <button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Previous month"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button>
+      <button type="button" data-slot="month"><span data-slot="month-label">November 2026</span><i class="lv-icon" data-icon="chevron-left"></i></button>
+      <button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Next month"><i class="lv-icon" data-icon="chevron-right" data-slot="icon"></i></button>
+    </div>
+  </div>
+</div>
+</div></div></div></section><section id="calendar-date" data-name="calendar-date"><h2>Calendar Date</h2><div class="pair"><div class="figma"><p>Figma</p><img src="../assets/components/calendar-date.png" alt="Figma: Calendar Date"></div><div class="code"><p>Code</p><div class="items"><!-- Calendar Date. Default: State=Default (Date "12"). Streak = a day in the streak, Today = accent stroke, Disabled = another month. -->
+<button class="lv-calendar-date" data-state="default">12</button>
+<button class="lv-calendar-date" data-state="streak">12</button>
+<button class="lv-calendar-date" data-state="today" aria-current="date">12</button>
+<button class="lv-calendar-date" data-state="disabled" disabled>12</button>
+</div></div></div></section>
+<script>
+const q = new URLSearchParams(location.search);
+if (q.get('hue')) document.documentElement.dataset.hue = q.get('hue');
+if (q.get('c')) document.querySelectorAll('section').forEach(s => { if (s.dataset.name !== q.get('c')) s.remove(); });
+</script>
+<script src="luvion.js"></script>
+</body></html>

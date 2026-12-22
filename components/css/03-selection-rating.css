@@ -1,0 +1,11 @@
+/* Rating – Value 0 / 3 / 5 (any 0–5 works). Spec: ai/components.json → Rating.
+   Five 24 Lucide stars, gap 12: empty in glass/40, filled stars in accent/light with a solid fill.
+   data-value="N" on the root fills the first N; or mark single stars with data-filled. */
+.lv-rating { display: inline-flex; flex-direction: row; align-items: center; gap: var(--lv-space-12); flex: none; }
+.lv-rating > .lv-icon { width: 24px; height: 24px; color: var(--lv-glass-40); transition: color .2s, transform .35s var(--lv-spring); }
+.lv-rating[data-value="1"] > .lv-icon:nth-child(-n+1), .lv-rating[data-value="2"] > .lv-icon:nth-child(-n+2),
+.lv-rating[data-value="3"] > .lv-icon:nth-child(-n+3), .lv-rating[data-value="4"] > .lv-icon:nth-child(-n+4),
+.lv-rating[data-value="5"] > .lv-icon, .lv-rating > .lv-icon[data-filled] { color: var(--lv-accent-light); }
+.lv-rating[data-value="1"] > .lv-icon:nth-child(-n+1) svg, .lv-rating[data-value="2"] > .lv-icon:nth-child(-n+2) svg,
+.lv-rating[data-value="3"] > .lv-icon:nth-child(-n+3) svg, .lv-rating[data-value="4"] > .lv-icon:nth-child(-n+4) svg,
+.lv-rating[data-value="5"] > .lv-icon svg, .lv-rating > .lv-icon[data-filled] svg { fill: currentColor; }

@@ -1,0 +1,18 @@
+/* FAB – Type Round 56 / Extended (hug, padding 0 32, gap 10). Slots: icon (24, accent/on), label (Extended, Button/Large).
+   Accent gradient glow → base with the Glass light on the right (as Figma renders it, same as Button Gradient), Glow/Accent shadow.
+   The one main action of a screen, above the tab bar. Spec: ai/components.json → FAB. */
+.lv-fab {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; flex: none;
+  width: 56px; height: 56px; padding: 0; border-radius: var(--lv-radius-pill);
+  font: var(--lv-font-button-large); letter-spacing: var(--lv-tracking-button-large); white-space: nowrap;
+  background: linear-gradient(90deg, var(--lv-accent-glow) 20%, color-mix(in srgb, var(--lv-accent-base) 55%, var(--lv-accent-light)));
+  color: var(--lv-accent-on); box-shadow: var(--lv-shadow-glow-accent);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+  transition: transform .35s var(--lv-spring);
+}
+.lv-fab[data-type="extended"] { width: auto; padding: 0 var(--lv-space-32); }
+.lv-fab[data-state="pressed"], .lv-fab:active {
+  background: linear-gradient(var(--lv-scrim-16), var(--lv-scrim-16)), linear-gradient(90deg, var(--lv-accent-glow) 20%, color-mix(in srgb, var(--lv-accent-base) 55%, var(--lv-accent-light)));
+  transform: scale(.96);
+}
+.lv-fab:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 3px; }

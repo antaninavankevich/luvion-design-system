@@ -1,0 +1,30 @@
+/* Picker – Type Date / Time / List. Spec: ai/components.json → Picker.
+   Wheel card 326×280, radius 40, glass. Columns (300 wide, 13 in) hold rows of 40: 7 visible, the 4th is the selected one,
+   sitting on the Selection band (302×44 pill, glass/10, 1 px accent/light; absolute in Figma too). Selected row Body/Large
+   accent/light, neighbours Body/Default text/secondary, the outer rows fade. Column widths: Date 80 / 100 / 120,
+   Time 100 / 100 / 100, List 300. Mark the selected row with aria-selected="true"; scroll-snap snaps the rows. */
+.lv-picker {
+  position: relative; flex: none; width: 326px; height: 280px; border-radius: 40px; /* Figma radius 40, no token */
+  background: var(--lv-glass-06); overflow: hidden;
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-picker > [data-slot="selection"] {
+  position: absolute; left: var(--lv-space-12); top: 118px; width: 302px; height: 44px; border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-10); box-shadow: inset 0 0 0 1px var(--lv-accent-light); pointer-events: none;
+}
+.lv-picker > [data-slot="columns"] { position: relative; display: flex; flex-direction: row; margin-left: 13px; width: 300px; height: 280px; }
+.lv-picker [data-slot="column"] {
+  display: flex; flex-direction: column; align-items: center; width: 100px; height: 280px; flex: none;
+  overflow-y: auto; scroll-snap-type: y mandatory; scrollbar-width: none;
+}
+.lv-picker [data-slot="column"]::-webkit-scrollbar { display: none; }
+.lv-picker[data-type="date"] [data-slot="column"]:nth-child(1) { width: 80px; }
+.lv-picker[data-type="date"] [data-slot="column"]:nth-child(3) { width: 120px; }
+.lv-picker[data-type="list"] [data-slot="column"] { width: 300px; }
+.lv-picker [data-slot="column"] > * {
+  display: flex; align-items: center; justify-content: center; flex: none; height: 40px; min-height: 40px; width: 100%;
+  scroll-snap-align: center; white-space: nowrap;
+  font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default); color: var(--lv-text-secondary);
+}
+.lv-picker [data-slot="column"] > :first-child, .lv-picker [data-slot="column"] > :last-child { color: var(--lv-glass-20); }
+.lv-picker [data-slot="column"] > [aria-selected="true"] { font: var(--lv-font-body-large); letter-spacing: var(--lv-tracking-body-large); color: var(--lv-accent-light); }

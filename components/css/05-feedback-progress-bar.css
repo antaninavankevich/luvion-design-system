@@ -1,0 +1,15 @@
+/* Progress Bar – Value 25 / 60 / 100 (presets only). Glass/10 track 8 tall, radius 4; the fill is the real value:
+   set style="--value: <0–100>" on the root. Fill gradient accent/glow → accent/base (60 %) → accent/light, across the fill.
+   Width: 320 in the spec; it stretches to its container (width: 100%) when placed in a column. Spec: ai/components.json → Progress Bar. */
+.lv-progress-bar {
+  --value: 25;
+  display: block; width: 320px; max-width: 100%; height: 8px; border-radius: var(--lv-space-4); overflow: hidden;
+  background: var(--lv-glass-10);
+}
+.lv-progress-bar > [data-part="fill"] {
+  display: block; height: 100%; width: calc(var(--value) * 1%); border-radius: var(--lv-space-4);
+  background: linear-gradient(90deg, var(--lv-accent-glow) 0%, var(--lv-accent-base) 60%, var(--lv-accent-light) 100%);
+  transition: width .6s var(--lv-spring);
+}
+.lv-progress-bar[data-width="fill"] { width: 100%; }
+@media (prefers-reduced-motion: reduce) { .lv-progress-bar > [data-part="fill"] { transition: none; } }

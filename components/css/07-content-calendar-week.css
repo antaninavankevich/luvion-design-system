@@ -1,0 +1,9 @@
+/* Calendar Week – no variants. Spec: ai/components.json → Calendar Week.
+   A strip of 7 Calendar Days, gap 12; hugs 520 and scrolls sideways when the container is narrower
+   (in a screen: width 100% or 393, the first day at x 16 via padding-inline). */
+.lv-calendar-week {
+  display: flex; gap: var(--lv-space-12); width: max-content; max-width: 100%; overflow-x: auto; scrollbar-width: none;
+  scroll-snap-type: x proximity;
+}
+.lv-calendar-week::-webkit-scrollbar { display: none; }
+.lv-calendar-week > .lv-calendar-day { scroll-snap-align: start; }

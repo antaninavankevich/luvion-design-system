@@ -1,0 +1,17 @@
+<!-- Bar Chart. No variants; real data. One column per value (they share the width); bar height style="--h: <8–120 px>" or "--p: <0–100 %>"; mark the one bar to point at with data-current. -->
+<div class="lv-bar-chart" role="img" aria-label="This week">
+  <div data-slot="column"><i data-slot="bar" style="--h: 56"></i><span data-slot="label">M</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 84"></i><span data-slot="label">T</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 40"></i><span data-slot="label">W</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 104"></i><span data-slot="label">T</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 72"></i><span data-slot="label">F</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--h: 28"></i><span data-slot="label">S</span></div>
+  <div data-slot="column" data-current><i data-slot="bar" style="--h: 96"></i><span data-slot="label">S</span></div>
+</div>
+<div class="lv-bar-chart" role="img" aria-label="Plan">
+  <div data-slot="column"><i data-slot="bar" style="--p: 20"></i><span data-slot="label">1</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--p: 45"></i><span data-slot="label">2</span></div>
+  <div data-slot="column" data-current><i data-slot="bar" style="--p: 100"></i><span data-slot="label">3</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--p: 60"></i><span data-slot="label">4</span></div>
+  <div data-slot="column"><i data-slot="bar" style="--p: 30"></i><span data-slot="label">5</span></div>
+</div>

@@ -14,6 +14,8 @@ This is the workflow behind the three example apps (Smart home – Amber, E-comm
 | Creative, education | violet |
 | Anything else | blue |
 
+Tie-breaks: the product's main promise decides. Effort and performance (training, racing, climbing) → lime; calm, care and recovery (yoga, meditation, sleep, physio) → mint; money → mint; learning → violet. When two fit equally, take the one whose example app is closest (lime: Fitness), and never mix two hues in one app.
+
 ## 2. Plan four screens that tell one story
 
 A case is four screens in one row: the entry (overview), a detail, the action in progress, the result. Examples: Home → Room → Device → Scenes; Shop → Product → Bag → Order placed; Today → Workout → Active → Progress.
@@ -32,7 +34,7 @@ Frame 393×852, `bg/base`, corner 56 in presentations, clip content.
 |---|---|
 | Status bar | top, full width |
 | Header | top-level: x 24, y 68, Caption (date or context, text/secondary) over Heading/H1 title, a Glass M icon button on the right. Detail and in-progress: back and action icon buttons at y 60, title in the content (docs/patterns.md) |
-| Main reading | right under the header: one big number (Numeric/Hero or Large) or a Gauge L with a soft accent glow behind it |
+| Main reading | 16 under the header: one big number (Numeric/Hero or Large) or a Gauge L with a soft accent glow behind it |
 | Supporting row | Stat Tiles in a row, gap 12, equal widths |
 | Content | Section title Heading/H3, then cards or list rows in glass cards radius 32 |
 | Bottom | Tab Bar floating 34 above the bottom with a fade behind it, or one Primary Button L full width (361) on detail screens |

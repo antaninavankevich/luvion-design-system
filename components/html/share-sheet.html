@@ -1,0 +1,26 @@
+<!-- Share Sheet. No variants. Full-bleed 393 sheet at the bottom of the screen: header, people (Avatar md), app tiles, actions list. -->
+<div class="lv-share-sheet" role="dialog" aria-label="Share">
+  <span data-slot="grabber"></span>
+  <div data-slot="header">
+    <span data-slot="thumb"></span>
+    <div data-slot="text"><span data-slot="title">Item title</span><span data-slot="subtitle">link.com</span></div>
+    <button type="button" data-slot="close" aria-label="Close"><i class="lv-icon" data-icon="x"></i></button>
+  </div>
+  <div data-slot="people">
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+    <button type="button" data-slot="person"><span class="lv-avatar" data-size="md-48"><i class="lv-icon" data-icon="user" data-slot="placeholder"></i></span><span data-slot="name">Name</span></button>
+  </div>
+  <div data-slot="apps">
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="message-circle"></i></span><span data-slot="name">App</span></button>
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="send"></i></span><span data-slot="name">App</span></button>
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="globe"></i></span><span data-slot="name">App</span></button>
+    <button type="button" data-slot="app"><span data-slot="tile"><i class="lv-icon" data-icon="ellipsis"></i></span><span data-slot="name">More</span></button>
+  </div>
+  <div data-slot="actions">
+    <button type="button" data-slot="action"><span data-slot="label">Save</span><i class="lv-icon" data-icon="bookmark"></i></button>
+    <button type="button" data-slot="action"><span data-slot="label">Download</span><i class="lv-icon" data-icon="download"></i></button>
+    <button type="button" data-slot="action"><span data-slot="label">Copy link</span><i class="lv-icon" data-icon="image"></i></button>
+  </div>
+</div>

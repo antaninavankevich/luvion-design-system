@@ -1,0 +1,27 @@
+/* Segmented Control – Items 2 / 3; Active 1 / 2 / 3; Disabled No / Yes. Track 361×56 (max-width 100%; data-width="fill"
+   stretches it), glass/06 + Glass + stroke/hairline, radius 28, padding 6, gap 4. Segments share the width (flex 1), 44 tall,
+   radius 22, label Body/Medium text/secondary. Active segment (data-active on the root, default 1): glass/10, 1 px
+   accent/light stroke, accent/light label, Shadow/Thumb. Disabled: 40 % opacity. Radius 22 has no token: literal.
+   Spec: ai/components.json → Segmented Control. */
+.lv-segmented-control {
+  display: flex; align-items: center; gap: var(--lv-space-4); width: 361px; max-width: 100%; height: 56px; padding: var(--lv-space-6);
+  border-radius: var(--lv-radius-28); background: var(--lv-glass-06);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-segmented-control *, .lv-segmented-control *::before, .lv-segmented-control *::after { box-sizing: border-box; }
+.lv-segmented-control[data-width="fill"] { width: 100%; max-width: none; }
+.lv-segmented-control > [data-slot="segment"] {
+  display: flex; align-items: center; justify-content: center; flex: 1 1 0; min-width: 0; height: 44px; padding: 0;
+  appearance: none; border: 0; margin: 0; cursor: pointer; border-radius: 22px; background: transparent; color: var(--lv-text-secondary);
+  font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium); white-space: nowrap;
+  transition: background-color .35s var(--lv-spring), box-shadow .35s var(--lv-spring), color .25s ease;
+}
+.lv-segmented-control:not([data-active]) > [data-slot="segment"]:nth-child(1),
+.lv-segmented-control[data-active="1"] > [data-slot="segment"]:nth-child(1),
+.lv-segmented-control[data-active="2"] > [data-slot="segment"]:nth-child(2),
+.lv-segmented-control[data-active="3"] > [data-slot="segment"]:nth-child(3) {
+  background: var(--lv-glass-10); color: var(--lv-accent-light);
+  box-shadow: inset 0 0 0 1px var(--lv-accent-light), var(--lv-shadow-shadow-thumb);
+}
+.lv-segmented-control > [data-slot="segment"]:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }
+.lv-segmented-control[data-disabled="yes"] { opacity: .4; pointer-events: none; }

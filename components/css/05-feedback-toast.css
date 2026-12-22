@@ -1,0 +1,13 @@
+/* Toast – Type Success / Info / Error. Glass/10 pill, Glass Frost, padding 20 32 20 20, gap 10, icon 20 + Body/Medium.
+   Width hugs the message; centred above the content, leaves by itself after 2 s. Icon colour: Success status/success
+   (check), Info accent/light (info), Error status/error (circle-alert). Spec: ai/components.json → Toast. */
+.lv-toast {
+  display: inline-flex; align-items: center; gap: 10px; flex: none;
+  padding: var(--lv-space-20) var(--lv-space-32) var(--lv-space-20) var(--lv-space-20); border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-10); color: var(--lv-text-primary);
+  -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-toast > .lv-icon { width: 20px; height: 20px; color: var(--lv-status-success); }
+.lv-toast[data-type="info"] > .lv-icon { color: var(--lv-accent-light); }
+.lv-toast[data-type="error"] > .lv-icon { color: var(--lv-status-error); }
+.lv-toast > [data-slot="message"] { font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium); white-space: nowrap; }

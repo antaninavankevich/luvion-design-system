@@ -1,0 +1,19 @@
+/* Skeleton – placeholder while content loads. Glass/04 card 361 wide (stretches to its container, max 100 %), radius 40,
+   padding 24, gap 16, centred. Bones (<i>) are 12 tall, radius 6, in a white 4 → 10 → 4 % shimmer that moves linearly
+   every 1.4 s; data-shape="circle" for an avatar (44). Shape it like the content it replaces; set bone widths inline.
+   Reduced motion: the shimmer stands still. Spec: ai/components.json → Skeleton. */
+.lv-skeleton {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--lv-space-16);
+  width: 361px; max-width: 100%; padding: var(--lv-space-24); border-radius: 40px;
+  background: var(--lv-glass-04);
+}
+.lv-skeleton [data-slot="row"] { display: flex; align-items: flex-start; gap: var(--lv-space-16); }
+.lv-skeleton [data-slot="lines"] { display: flex; flex-direction: column; gap: var(--lv-space-12); }
+.lv-skeleton i {
+  display: block; flex: none; height: 12px; max-width: 100%; border-radius: var(--lv-space-6);
+  background: linear-gradient(90deg, rgb(255 255 255 / .04) 0%, rgb(255 255 255 / .10) 50%, rgb(255 255 255 / .04) 100%) 0 0 / 200% 100%;
+  animation: lv-skeleton-shimmer 1.4s linear infinite;
+}
+.lv-skeleton i[data-shape="circle"] { width: 44px; height: 44px; border-radius: var(--lv-radius-pill); }
+@keyframes lv-skeleton-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .lv-skeleton i { animation: none; background-size: 100% 100%; } }

@@ -1,0 +1,13 @@
+/* Code Cell – State Empty / Focused / Filled / Error; text property Digit. Glass cell 48×56 radius 20, digit Heading/H2 centred.
+   Focused = glass/10 + 1 px accent/light stroke and an accent/light caret; Error = 1 px status/error stroke and
+   status/error digit. Radius 20 has no radius token (between 16 and 24): literal from the spec. Spec: ai/components.json → Code Cell. */
+.lv-code-cell {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; flex: none;
+  width: 48px; height: 56px; border-radius: 20px;
+  background: var(--lv-glass-06); color: var(--lv-text-primary);
+  font: var(--lv-font-heading-h2); letter-spacing: var(--lv-tracking-heading-h2);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-code-cell[data-state="focused"] { background: var(--lv-glass-10); box-shadow: inset 0 0 0 1px var(--lv-accent-light); color: var(--lv-accent-light); }
+.lv-code-cell[data-state="focused"] > [data-slot="digit"]:empty::after { content: "|"; }
+.lv-code-cell[data-state="error"] { box-shadow: inset 0 0 0 1px var(--lv-status-error); color: var(--lv-status-error); }

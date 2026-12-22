@@ -1,0 +1,11 @@
+<!-- Swipe Actions. One variant (open); data-state="closed" shows the plain row. Last action is destructive. -->
+<div class="lv-swipe-actions" data-state="open">
+  <div data-slot="row">
+    <span data-slot="tile"><i class="lv-icon" data-icon="message-circle" data-slot="icon"></i></span>
+    <span data-slot="text"><span data-slot="title">Row title</span><span data-slot="subtitle">Supporting text</span></span>
+  </div>
+  <div data-slot="actions">
+    <button data-slot="action" aria-label="Save"><i class="lv-icon" data-icon="bookmark"></i></button>
+    <button data-slot="action" data-variant="destructive" aria-label="Delete"><i class="lv-icon" data-icon="trash-2"></i></button>
+  </div>
+</div>

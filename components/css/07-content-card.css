@@ -1,0 +1,46 @@
+/* Card – Type Plasma / Glass / Stat. Spec: ai/components.json → Card. Content is free; the children below are the Figma example.
+   Width: Plasma and Glass are 361 (width 361px; data-width="fill" stretches to the container); Stat is 170, a half-width card
+   (two in a row with gap 20 fill 361). Height hugs the content.
+   Plasma = hero: bg/base with the plasma ellipses (.lv-plasma, four <i>) inside, clipped by radius 32, padding 32, gap 20.
+   Glass = secondary: glass/06 + Glass, radius 32, padding 20, gap 16. Stat = glass/04 + Glass, radius 32, padding 24, gap 12. */
+.lv-card {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: var(--lv-space-20);
+  width: 361px; padding: var(--lv-space-32); border-radius: var(--lv-radius-32); overflow: hidden; isolation: isolate;
+  background: var(--lv-bg-base); color: var(--lv-text-primary); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-card[data-width="fill"] { width: 100%; }
+.lv-card > :not(.lv-plasma) { position: relative; }
+.lv-card[data-type="glass"] {
+  gap: var(--lv-space-16); padding: var(--lv-space-20); background: var(--lv-glass-06);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+}
+.lv-card[data-type="stat"] {
+  gap: var(--lv-space-12); width: 170px; padding: var(--lv-space-24); background: var(--lv-glass-04);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+}
+
+/* Plasma: the card's own ellipse layout (Figma layer blur / 2), drawn on top of .lv-plasma's base, under the content */
+.lv-card > .lv-plasma { z-index: -1; border-radius: inherit; }
+.lv-card > .lv-plasma > i:nth-child(1) { left: -40px; top: 60px; width: 440px; height: 260px; opacity: .9; filter: blur(40px); }
+.lv-card > .lv-plasma > i:nth-child(2) { left: 120px; top: -60px; width: 300px; height: 220px; opacity: .6; filter: blur(35px); }
+.lv-card > .lv-plasma > i:nth-child(3) { left: 220px; top: -20px; width: 160px; height: 120px; opacity: .3; filter: blur(25px); }
+.lv-card > .lv-plasma > i:nth-child(4) { left: 260px; top: 40px; width: 90px; height: 70px; opacity: .1; filter: blur(20px); }
+.lv-card > [data-slot="headline"] { margin: 0; font: var(--lv-font-display-default); letter-spacing: var(--lv-tracking-display-default); }
+.lv-card > [data-slot="progress"] { align-self: stretch; }
+
+/* Glass: top row (tile = 44 circle in glass/10 with a 20 icon in accent/light, label + caption), supporting text */
+.lv-card > [data-slot="top"] { display: flex; align-items: center; gap: var(--lv-space-16); }
+.lv-card > [data-slot="top"] > [data-slot="tile"] {
+  display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-10); color: var(--lv-accent-light);
+}
+.lv-card > [data-slot="top"] > [data-slot="tile"] .lv-icon { width: 20px; height: 20px; }
+.lv-card > [data-slot="top"] > [data-slot="text"] { display: flex; flex-direction: column; gap: var(--lv-space-2); }
+.lv-card > [data-slot="top"] [data-slot="label"] { font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); color: var(--lv-text-primary); }
+.lv-card > [data-slot="top"] [data-slot="caption"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-secondary); }
+.lv-card > [data-slot="supporting-text"], .lv-card > [data-slot="card-title"] { margin: 0; font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); }
+
+/* Stat: 24 icon in accent/light, Display/Default value, Caption label in text/tertiary */
+.lv-card[data-type="stat"] > [data-slot="icon"] { width: 24px; height: 24px; color: var(--lv-accent-light); }
+.lv-card[data-type="stat"] > [data-slot="value"] { font: var(--lv-font-display-default); letter-spacing: var(--lv-tracking-display-default); color: var(--lv-text-primary); white-space: nowrap; }
+.lv-card[data-type="stat"] > [data-slot="label"] { font: var(--lv-font-caption); letter-spacing: var(--lv-tracking-caption); color: var(--lv-text-tertiary); }

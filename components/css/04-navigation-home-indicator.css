@@ -1,0 +1,4 @@
+/* Home Indicator – no variants. Spec: ai/components.json → Home Indicator.
+   Full-bleed 393×34 at the bottom of the screen (y 818); a 134×5 text/primary pill, radius 3, centred, 8 above the bottom edge. */
+.lv-home-indicator { display: flex; justify-content: center; align-items: flex-end; flex: none; width: 393px; height: 34px; padding-bottom: var(--lv-space-8); pointer-events: none; }
+.lv-home-indicator::after { content: ""; width: 134px; height: 5px; border-radius: 3px; background: var(--lv-text-primary); }

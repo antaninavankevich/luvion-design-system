@@ -1,0 +1,36 @@
+/* Button – Variant Primary / Secondary / Text / Gradient; Size L / M / S; State Default / Pressed / Disabled.
+   Slots: label, leading-icon (optional). Spec: ai/components.json → Button. */
+.lv-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--lv-space-12);
+  height: 56px; padding: 0 var(--lv-space-32); border-radius: var(--lv-radius-pill);
+  font: var(--lv-font-button-large); letter-spacing: var(--lv-tracking-button-large); white-space: nowrap;
+  background: var(--lv-text-primary); color: var(--lv-text-inverse);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass);
+  transition: background-color .35s var(--lv-spring), transform .35s var(--lv-spring);
+}
+.lv-button[data-size="m"] { height: 48px; padding: 0 var(--lv-space-20); font: var(--lv-font-button-default); letter-spacing: var(--lv-tracking-button-default); }
+.lv-button[data-size="s"] { height: 40px; padding: 0 var(--lv-space-20); font: var(--lv-font-button-small); letter-spacing: var(--lv-tracking-button-small); }
+.lv-button .lv-icon { width: 20px; height: 20px; }
+.lv-button[data-size="s"] .lv-icon { width: 16px; height: 16px; }
+.lv-button[data-width="fill"] { display: flex; width: 100%; }
+
+/* Primary: white */
+.lv-button[data-state="pressed"], .lv-button:not([data-state="disabled"]):active { background: var(--lv-accent-light); }
+
+/* Secondary: glass */
+.lv-button[data-variant="secondary"] { background: var(--lv-glass-06); color: var(--lv-text-primary); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline); }
+.lv-button[data-variant="secondary"][data-state="pressed"], .lv-button[data-variant="secondary"]:not([data-state="disabled"]):active { background: var(--lv-glass-10); }
+
+/* Text */
+.lv-button[data-variant="text"] { background: transparent; color: var(--lv-text-primary); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.lv-button[data-variant="text"][data-state="pressed"], .lv-button[data-variant="text"]:not([data-state="disabled"]):active { background: transparent; color: var(--lv-accent-light); }
+
+/* Gradient: accent/glow → accent/base with the Glass light on the right, as Figma renders it */
+.lv-button[data-variant="gradient"] { background: linear-gradient(90deg, var(--lv-accent-glow) 20%, color-mix(in srgb, var(--lv-accent-base) 55%, var(--lv-accent-light))); color: var(--lv-accent-on); }
+.lv-button[data-variant="gradient"][data-state="pressed"], .lv-button[data-variant="gradient"]:not([data-state="disabled"]):active {
+  background: linear-gradient(var(--lv-scrim-16), var(--lv-scrim-16)), linear-gradient(90deg, var(--lv-accent-glow) 20%, color-mix(in srgb, var(--lv-accent-base) 55%, var(--lv-accent-light))); }
+
+/* Disabled (all variants) */
+.lv-button[data-state="disabled"] { background: var(--lv-glass-10); color: var(--lv-text-tertiary); cursor: default; }
+.lv-button[data-variant="secondary"][data-state="disabled"] { background: var(--lv-glass-04); }
+.lv-button[data-variant="text"][data-state="disabled"] { background: transparent; }

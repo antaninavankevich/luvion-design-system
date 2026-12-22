@@ -1,0 +1,21 @@
+<!-- List Row. Default: Type=Navigation. Toggle uses the Toggle component (input.lv-toggle); Value adds a value before the chevron. Group rows in .lv-list-group (Glass card radius 32). -->
+<a class="lv-list-row" data-type="navigation" href="#">
+  <span data-slot="icon-tile"><i class="lv-icon" data-icon="bell"></i></span>
+  <span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span>
+  <i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i>
+</a>
+<label class="lv-list-row" data-type="toggle">
+  <span data-slot="icon-tile"><i class="lv-icon" data-icon="volume-2"></i></span>
+  <span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span>
+  <input type="checkbox" role="switch" class="lv-toggle" checked>
+</label>
+<a class="lv-list-row" data-type="value" href="#">
+  <span data-slot="icon-tile"><i class="lv-icon" data-icon="globe"></i></span>
+  <span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span>
+  <span data-slot="value">Value</span>
+  <i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i>
+</a>
+<div class="lv-list-group">
+  <a class="lv-list-row" data-type="navigation" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="bell"></i></span><span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+  <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="globe"></i></span><span data-slot="text"><span data-slot="title">Title</span><span data-slot="subtitle">Subtitle</span></span><span data-slot="value">Value</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+</div>

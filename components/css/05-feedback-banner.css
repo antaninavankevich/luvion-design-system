@@ -1,0 +1,23 @@
+/* Banner – Tone Info / Success / Warning / Error. Glass card 361 wide (stretches to its container, max 100 %), radius 44,
+   padding 20, gap 20, glass/06 + Glass. Icon 20 in a 48 glass/10 circle (the tone colours only the icon: info accent/light,
+   success status/success with check, warning status/warning and error status/error with circle-alert), title Title/Row
+   and text Body/Small text/secondary (fill), close 32 glass/06 circle with x 16 text/secondary. Stays until closed.
+   Spec: ai/components.json → Banner. */
+.lv-banner {
+  display: flex; align-items: center; gap: var(--lv-space-20);
+  width: 361px; max-width: 100%; padding: var(--lv-space-20); border-radius: var(--lv-radius-44);
+  background: var(--lv-glass-06); color: var(--lv-text-primary);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-banner > [data-slot="icon"] { display: flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px;
+  border-radius: var(--lv-radius-pill); background: var(--lv-glass-10); color: var(--lv-accent-light); }
+.lv-banner > [data-slot="icon"] > .lv-icon { width: 20px; height: 20px; }
+.lv-banner[data-tone="success"] > [data-slot="icon"] { color: var(--lv-status-success); }
+.lv-banner[data-tone="warning"] > [data-slot="icon"] { color: var(--lv-status-warning); }
+.lv-banner[data-tone="error"] > [data-slot="icon"] { color: var(--lv-status-error); }
+.lv-banner > [data-slot="text"] { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--lv-space-2); }
+.lv-banner [data-slot="title"] { font: var(--lv-font-title-row); letter-spacing: var(--lv-tracking-title-row); }
+.lv-banner [data-slot="body"] { font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); }
+.lv-banner > [data-slot="close"] { display: flex; align-items: center; justify-content: center; flex: none; width: 32px; height: 32px; padding: 0;
+  appearance: none; border: 0; margin: 0; cursor: pointer; border-radius: var(--lv-radius-pill); background: var(--lv-glass-06); color: var(--lv-text-secondary); }
+.lv-banner > [data-slot="close"] > .lv-icon { width: 16px; height: 16px; }

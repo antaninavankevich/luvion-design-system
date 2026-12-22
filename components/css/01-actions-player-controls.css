@@ -1,0 +1,6 @@
+/* Player Controls – State Playing / Paused. Previous and Next are Icon Button Glass L, the main action Icon Button Solid XL
+   (pause while playing, play while paused), gap 28, centred; 232×64. On a screen: bottom edge 34 above the screen bottom,
+   replaces the Tab Bar. The buttons are .lv-icon-button (see icon-button.html), not restyled here.
+   Spec: ai/components.json → Player Controls. */
+.lv-player-controls { display: inline-flex; align-items: center; justify-content: center; gap: var(--lv-space-28); flex: none; }
+.lv-screen > .lv-player-controls { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); }

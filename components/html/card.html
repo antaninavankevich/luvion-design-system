@@ -1,0 +1,21 @@
+<!-- Card. Default: Type=Plasma (the hero of a screen: .lv-plasma with four <i> first, then the content). Glass = secondary card for free content; Stat = half-width figure card. -->
+<div class="lv-card" data-type="plasma">
+  <div class="lv-plasma"><i></i><i></i><i></i><i></i></div>
+  <span class="lv-badge" data-type="status" data-tone="accent"><span data-slot="label">Badge</span></span>
+  <h2 data-slot="headline">Headline</h2>
+  <p data-slot="card-title">Card title</p>
+  <div class="lv-progress-bar" data-slot="progress" data-width="fill" style="--value: 25" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+  <button class="lv-button" data-variant="primary" data-size="m"><span data-slot="label">Button</span></button>
+</div>
+<div class="lv-card" data-type="glass">
+  <div data-slot="top">
+    <span data-slot="tile"><i class="lv-icon" data-icon="flame"></i></span>
+    <span data-slot="text"><span data-slot="label">Label</span><span data-slot="caption">Caption</span></span>
+  </div>
+  <p data-slot="supporting-text">Supporting text</p>
+</div>
+<div class="lv-card" data-type="stat">
+  <i class="lv-icon" data-icon="trophy" data-slot="icon"></i>
+  <span data-slot="value">248</span>
+  <span data-slot="label">Label</span>
+</div>

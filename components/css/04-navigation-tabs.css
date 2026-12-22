@@ -1,0 +1,21 @@
+/* Tabs – Active 1 / 2 / 3. Spec: ai/components.json → Tabs.
+   Row, gap 12, of 88×44 tabs (padding-top 8, gap 8): label Label/Md text/tertiary, active text/primary with a 24×3 radius 2
+   bar under it (accent/glow → accent/light gradient, Glow/Accent). Active tab: data-active="1".."3" on the root (the Figma
+   property), or aria-selected="true" on a tab. */
+.lv-tabs { display: flex; flex-direction: row; align-items: flex-start; gap: var(--lv-space-12); flex: none; }
+.lv-tabs > [data-slot="tab"] {
+  appearance: none; border: 0; margin: 0; font: inherit; cursor: pointer; background: transparent;
+  display: flex; flex-direction: column; align-items: center; gap: var(--lv-space-8); flex: none;
+  width: 88px; height: 44px; padding: var(--lv-space-8) 0 0; color: var(--lv-text-tertiary); transition: color .2s;
+}
+.lv-tabs > [data-slot="tab"] > [data-slot="label"] { font: var(--lv-font-label-md); letter-spacing: var(--lv-tracking-label-md); white-space: nowrap; }
+.lv-tabs > [data-slot="tab"]::after { content: ""; width: 24px; height: 3px; border-radius: 2px; background: transparent; transition: background .2s, box-shadow .2s; }
+.lv-tabs:not([data-active]) > [data-slot="tab"]:first-child,
+.lv-tabs[data-active="1"] > [data-slot="tab"]:nth-child(1), .lv-tabs[data-active="2"] > [data-slot="tab"]:nth-child(2),
+.lv-tabs[data-active="3"] > [data-slot="tab"]:nth-child(3), .lv-tabs > [data-slot="tab"][aria-selected="true"] { color: var(--lv-text-primary); }
+.lv-tabs:not([data-active]) > [data-slot="tab"]:first-child::after,
+.lv-tabs[data-active="1"] > [data-slot="tab"]:nth-child(1)::after, .lv-tabs[data-active="2"] > [data-slot="tab"]:nth-child(2)::after,
+.lv-tabs[data-active="3"] > [data-slot="tab"]:nth-child(3)::after, .lv-tabs > [data-slot="tab"][aria-selected="true"]::after {
+  background: linear-gradient(90deg, var(--lv-accent-glow), var(--lv-accent-light)); box-shadow: var(--lv-shadow-glow-accent);
+}
+.lv-tabs > [data-slot="tab"]:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

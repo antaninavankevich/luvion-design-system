@@ -1,6 +1,6 @@
 # Components
 
-64 drawn components in 7 categories plus the plasma background, each with a measured spec per variant in `ai/components.json`, and any component added in code by rule K3.
+The drawn components in 7 categories plus the plasma background, each with a measured spec per variant in `ai/components.json`, and any component added in code by rule K3.
 
 **This file is the place to edit component rules.** `ai/components.json` is generated from it and from the measured specs in `tokens/figma-components.json` by `scripts/build_ai.py`; edits to the JSON are overwritten.
 
@@ -28,7 +28,7 @@ Rules for all components:
 | FAB | Type Round / Extended | The one main action of a screen, above the tab bar. |
 | Player Controls | State Playing / Paused | Bottom controls of an in-progress screen (workout, timer, playback); replaces the Tab Bar there. Previous and Next are Icon Button Glass L, the main action is Solid XL (pause while playing, play while paused), gap 28, centred, bottom edge 34 above the screen bottom. |
 | Toolbar | | Floating frost pill 64, padding 12: icon buttons 48 without fill (Ghost), main action on the right as a white 48 circle. Sits 34 above the bottom like the Tab Bar. |
-| Context Menu | | Frost card radius 24, rows 48, destructive in status/error, opens from the touch point on a spring. |
+| Context Menu | | Frost card radius 32, rows 48, destructive in status/error, opens from the touch point on a spring. |
 | Swipe Actions | | Row slides on a spring and reveals round actions. |
 
 ## 02 Inputs
@@ -68,7 +68,7 @@ Rules for all components:
 | Nav Bar | Type Large / Compact | Large title on top-level screens, compact inside. |
 | Tab Bar | Active Item 1 / Item 2 / Item 3 / Item 4 | Floating glass pill 34 above the bottom. Active item = white pill that hugs its icon and label, icon in text/inverse. Inactive items are icon only, in text/tertiary. Swap icons and labels per product. |
 | Tabs | Active 1 / 2 / 3 | Top tabs with a short accent bar. |
-| Section Header | Style Overline / Title | 361 wide at x 16 with 4 px side padding, so its text starts at x 20, aligned with text inside cards. Overline style is text/tertiary (a section label); the eyebrow of a main reading is text/secondary. Optional text action on the right. |
+| Section Header | Style Overline / Title | 361 wide at x 16 with 8 px side padding, so its text starts at x 24 like every text block. Overline style is text/tertiary (a section label); the eyebrow of a main reading is text/secondary. The text action on the right is optional (Action on / off); turn it off unless it opens something, so it does not add accent moments. |
 | Divider | Inset No / Yes | 1 px hairline, stretches to its container, inset 20 in lists. |
 | Carousel | | Cards with page dots, next card peeks 16 px. |
 
@@ -104,8 +104,9 @@ Rules for all components:
 | Component | Properties | Rules |
 |---|---|---|
 | List Row | Type Navigation / Toggle / Value | 361×64, leading icon in a 40 glass tile radius 16, icon in accent/light (the one place an icon takes the accent, rule K4). Title Body/Default, subtitle Caption text/tertiary. Group rows in a Glass card radius 32. |
-| Card | Type Plasma / Glass / Stat | Plasma = hero of a screen (bg/base with the plasma ellipses inside, radius 32, padding 32), Glass = secondary (glass/06, radius 32, padding 20), Stat = a half-width figure card (glass/04, radius 32, padding 24). Free content goes in a Glass card; recurring layouts are in docs/patterns.md. |
-| Stat Tile | Value, Label; Icon Off / On | Value Heading/H3, label Caption. Radius 24, padding 16. In a row with gap 12, equal widths. |
+| Card | Type Plasma / Glass / Stat | Plasma = hero of a screen (bg/base with the plasma ellipses inside, radius 32, padding 32), Glass = secondary (glass/06, radius 32, padding 20), Stat = a half-width figure card (glass/04, radius 32, padding 24, value in Display/Default: the one place a card uses a display style, rule T3). The icon tile in a Glass card is a 44 circle. Free content goes in a Glass card; recurring layouts are in docs/patterns.md. |
+| Info Pill | Label; Icon On / Off | Glass/10 pill 32 high with the Glass effect, padding 8 14 8 12, gap 6, icon 16 text/secondary + Caption text/primary. A row of them sits under a title in the Photo hero (gap 8): duration, amount, level. Code component (source: code). |
+| Stat Tile | Value, Label; Icon Off / On | Value Heading/H3, label Caption. Radius 24, padding 16. In a row with gap 12, equal widths. Glyph budget for the value: 7 at 112 wide (three in a row), 12 at 174 (two in a row); a unit that does not fit moves into the label («112» / «kcal»). |
 | Product Card | Title, Caption, Price; Favorite No / Yes | Image 172×216 radius 28 with a glass heart. Two per row, gap 12. |
 | Cart Item | Title, Caption, Price | Glass row radius 28, image 72, quantity pill. |
 | Bar Chart | | 7 columns (a week; for other counts duplicate or hide columns, the columns share the width). Bar 24 radius 12, others glass/10, current in accent/base; label under each bar in Caption text/tertiary, current label text/primary. Set each Bar height 8–120, proportional to the data. «Current» is the one bar to point at: today on a week, the active or peak step on a plan, the best piece on a result. No axis and no value labels: the number the bars explain is the main reading or a Stat Tile. |
@@ -114,6 +115,6 @@ Rules for all components:
 | Search Results | | Search field, recent queries as chips, results as rows; the match highlighted in accent/light. |
 | Empty State | | Centred: 88 glass halo with a 36 icon and Glow/Soft, Heading/H2 title, Body/Small text, Secondary Button M. Gap 20. For empty lists, search with no results, first run. |
 | Calendar Week | | Strip of 7 Calendar Days, scrolls sideways. |
-| Calendar Day | Day, Date; State Default / Today / Past; Mark None / Done / Missed / Upcoming | Glass pill 64×104: day name on top, date in a 36 circle. Today = 1 px accent stroke; Mark adds a dot under the date: Done accent/light, Missed status/error, Upcoming glass/10. Day in Caption. |
+| Calendar Day | Day, Date; State Default / Today / Past; Mark None / Done / Missed / Upcoming | Glass pill 64×104: day name on top, date in a 36 circle. Today = 1 px accent stroke; Mark adds a dot under the date: Done accent/light, Missed status/error, Upcoming glass/10. Day in Body/Default. |
 | Calendar Month | | Month grid of Calendar Dates on a Plasma background, radius 48. |
-| Calendar Date | Date; State Default / Streak / Today / Disabled | Circle 44, Body/Default. Today = accent/light fill with accent/on text; Streak = glass/10 with accent/light text. |
+| Calendar Date | Date; State Default / Streak / Today / Disabled | Circle 44, Body/Default. Default = glass/06; Streak = accent/light fill with accent/on text (a day in a run); Today = glass/04 with a 1 px accent/light stroke; Disabled = glass/04 with text/tertiary. |

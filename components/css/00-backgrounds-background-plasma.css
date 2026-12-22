@@ -1,0 +1,68 @@
+/* Background/Plasma – Position Bottom / Top / Header; Phase 1 / 2 / 3. Spec: ai/components.json → Background/Plasma.
+   Bottom and Top are full screens 393×852 on bg/base; Header is 393×340, transparent, with a fade to bg/base from y 190.
+   Four blurred ellipses: deep 80 %, glow 50 %, light 20 %, pair 10 % (CSS blur = Figma layer blur / 2). Follows the hue.
+   Markup: <div class="lv-background-plasma" data-position="bottom" data-phase="1"><i></i><i></i><i></i><i></i></div>.
+   Inside a .lv-screen it fills the screen behind everything. Phase animates: change data-phase (1 → 2 → 3) every few
+   seconds and the ellipses glide (8 s ease). tokens/luvion.css also ships .lv-plasma, the same as Bottom/Top Phase 1. */
+.lv-background-plasma {
+  position: relative; flex: none; width: 393px; height: 852px; overflow: hidden;
+  background: var(--lv-bg-base); pointer-events: none;
+}
+.lv-screen > .lv-background-plasma { position: absolute; inset: 0; width: auto; height: auto; }
+.lv-screen > .lv-background-plasma[data-position="header"] { bottom: auto; height: 340px; }
+.lv-background-plasma > i {
+  position: absolute; border-radius: 50%;
+  transition: left 8s ease-in-out, top 8s ease-in-out, width 8s ease-in-out, height 8s ease-in-out;
+}
+.lv-background-plasma > i:nth-child(1) { background: var(--lv-accent-deep); opacity: .8; filter: blur(60px); }
+.lv-background-plasma > i:nth-child(2) { background: var(--lv-accent-glow); opacity: .5; filter: blur(55px); }
+.lv-background-plasma > i:nth-child(3) { background: var(--lv-accent-light); opacity: .2; filter: blur(45px); }
+.lv-background-plasma > i:nth-child(4) { background: var(--lv-accent-pair); opacity: .1; filter: blur(40px); }
+
+/* Position=Bottom (default) */
+.lv-background-plasma > i:nth-child(1) { left: -60.5px; top: 600px; width: 520px; height: 380px; }
+.lv-background-plasma > i:nth-child(2) { left: -120.9px; top: 690px; width: 630px; height: 280px; }
+.lv-background-plasma > i:nth-child(3) { left: 151.2px; top: 760px; width: 300px; height: 170px; }
+.lv-background-plasma > i:nth-child(4) { left: 231.8px; top: 790px; width: 170px; height: 110px; }
+.lv-background-plasma[data-phase="2"] > i:nth-child(1) { left: -20.2px; top: 590px; width: 520px; height: 400px; }
+.lv-background-plasma[data-phase="2"] > i:nth-child(2) { left: -40.3px; top: 700px; width: 600px; height: 260px; }
+.lv-background-plasma[data-phase="2"] > i:nth-child(3) { left: 40.3px; top: 750px; width: 320px; height: 180px; }
+.lv-background-plasma[data-phase="2"] > i:nth-child(4) { left: 50.4px; top: 780px; width: 190px; height: 110px; }
+.lv-background-plasma[data-phase="3"] > i:nth-child(1) { left: -100.8px; top: 610px; width: 560px; height: 380px; }
+.lv-background-plasma[data-phase="3"] > i:nth-child(2) { left: -181.4px; top: 680px; width: 700px; height: 300px; }
+.lv-background-plasma[data-phase="3"] > i:nth-child(3) { left: 211.6px; top: 765px; width: 280px; height: 160px; }
+.lv-background-plasma[data-phase="3"] > i:nth-child(4) { left: 262px; top: 785px; width: 160px; height: 110px; }
+
+/* Position=Top */
+.lv-background-plasma[data-position="top"] > i:nth-child(1) { top: -136px; }
+.lv-background-plasma[data-position="top"] > i:nth-child(2) { top: -126px; }
+.lv-background-plasma[data-position="top"] > i:nth-child(3) { top: -86px; }
+.lv-background-plasma[data-position="top"] > i:nth-child(4) { top: -56px; }
+.lv-background-plasma[data-position="top"][data-phase="2"] > i:nth-child(1) { top: -146px; }
+.lv-background-plasma[data-position="top"][data-phase="2"] > i:nth-child(2) { top: -116px; }
+.lv-background-plasma[data-position="top"][data-phase="2"] > i:nth-child(3) { top: -86px; }
+.lv-background-plasma[data-position="top"][data-phase="2"] > i:nth-child(4) { top: -46px; }
+.lv-background-plasma[data-position="top"][data-phase="3"] > i:nth-child(1) { top: -146px; }
+.lv-background-plasma[data-position="top"][data-phase="3"] > i:nth-child(2) { top: -136px; }
+.lv-background-plasma[data-position="top"][data-phase="3"] > i:nth-child(3) { top: -81px; }
+.lv-background-plasma[data-position="top"][data-phase="3"] > i:nth-child(4) { top: -51px; }
+
+/* Position=Header: 340 tall, no fill of its own, fade to bg/base at the bottom */
+.lv-background-plasma[data-position="header"] { height: 340px; background: transparent; }
+.lv-background-plasma[data-position="header"]::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 190px; height: 150px;
+  background: linear-gradient(to bottom, rgb(7 7 8 / 0), var(--lv-bg-base));
+}
+.lv-background-plasma[data-position="header"] > i:nth-child(1) { filter: blur(55px); left: -80.6px; top: -140px; width: 550px; height: 380px; }
+.lv-background-plasma[data-position="header"] > i:nth-child(2) { filter: blur(45px); left: -50.4px; top: -90px; width: 320px; height: 260px; }
+.lv-background-plasma[data-position="header"] > i:nth-child(3) { filter: blur(35px); left: 171.3px; top: -40px; width: 220px; height: 180px; }
+.lv-background-plasma[data-position="header"] > i:nth-child(4) { filter: blur(30px); left: 40.3px; top: 40px; width: 150px; height: 100px; }
+.lv-background-plasma[data-position="header"][data-phase="2"] > i:nth-child(1) { left: -40.3px; top: -150px; width: 550px; height: 380px; }
+.lv-background-plasma[data-position="header"][data-phase="2"] > i:nth-child(2) { left: 40.3px; top: -100px; width: 330px; height: 260px; }
+.lv-background-plasma[data-position="header"][data-phase="2"] > i:nth-child(3) { left: 40.3px; top: -20px; width: 230px; height: 180px; }
+.lv-background-plasma[data-position="header"][data-phase="2"] > i:nth-child(4) { left: 201.5px; top: 30px; width: 150px; height: 100px; }
+.lv-background-plasma[data-position="header"][data-phase="3"] > i:nth-child(1) { left: -120.9px; top: -130px; width: 560px; height: 390px; }
+.lv-background-plasma[data-position="header"][data-phase="3"] > i:nth-child(2) { left: -90.7px; top: -70px; width: 300px; height: 250px; }
+.lv-background-plasma[data-position="header"][data-phase="3"] > i:nth-child(3) { left: 211.6px; top: -60px; width: 210px; height: 190px; }
+.lv-background-plasma[data-position="header"][data-phase="3"] > i:nth-child(4) { left: 120.9px; top: 50px; width: 150px; height: 100px; }
+@media (prefers-reduced-motion: reduce) { .lv-background-plasma > i { transition: none; } }

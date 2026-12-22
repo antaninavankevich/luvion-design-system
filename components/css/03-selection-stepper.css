@@ -1,0 +1,25 @@
+/* Stepper – State Default / Min / Max. Slots: decrease, value, increase. Spec: ai/components.json → Stepper.
+   Glass pill 160×60, padding 12, gap 16; buttons 36 glass/06 circles with 20 icons (minus / plus); value Body/Medium in a 32 column.
+   At a limit the matching button's icon fades to text/tertiary: data-state="min" / "max", or disable the <button>. */
+.lv-stepper {
+  display: inline-flex; flex-direction: row; align-items: center; gap: var(--lv-space-16); flex: none;
+  padding: var(--lv-space-12); border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-06);
+  -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
+}
+.lv-stepper > button {
+  appearance: none; border: 0; margin: 0; padding: 0; cursor: pointer; font: inherit;
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 36px; height: 36px; border-radius: var(--lv-radius-pill);
+  background: var(--lv-glass-06); color: var(--lv-text-primary);
+  transition: background-color .35s var(--lv-spring), color .2s;
+}
+.lv-stepper > button .lv-icon { width: 20px; height: 20px; }
+.lv-stepper > button:not(:disabled):active { background: var(--lv-glass-10); }
+.lv-stepper > [data-slot="value"] {
+  width: 32px; text-align: center; font: var(--lv-font-body-medium); letter-spacing: var(--lv-tracking-body-medium);
+  color: var(--lv-text-primary); font-variant-numeric: tabular-nums;
+}
+.lv-stepper[data-state="min"] > [data-slot="decrease"], .lv-stepper[data-state="max"] > [data-slot="increase"],
+.lv-stepper > button:disabled { color: var(--lv-text-tertiary); cursor: default; }
+.lv-stepper > button:focus-visible { outline: 2px solid var(--lv-accent-light); outline-offset: 2px; }

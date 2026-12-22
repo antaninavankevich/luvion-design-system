@@ -45,7 +45,7 @@ const res = await fb.run(`
     if (Array.isArray(n.fills)) { const g = n.fills.find(p => p.type && p.type.startsWith('GRADIENT') && p.visible !== false); if (g) o.gradient = g.gradientStops.map(st => (st.boundVariables && st.boundVariables.color ? vars[st.boundVariables.color.id] : hex(st.color)) + ' ' + Math.round(st.color.a * 100) + '% @' + Math.round(st.position * 100)); }
     if (n.type === 'ELLIPSE' && n.arcData && (n.arcData.endingAngle - n.arcData.startingAngle) < 6.28) o.arc = { startDeg: Math.round(n.arcData.startingAngle * 180 / Math.PI), endDeg: Math.round(n.arcData.endingAngle * 180 / Math.PI), inner: Math.round(n.arcData.innerRadius * 100) / 100 };
     if (n.type === 'ELLIPSE' && n.strokes && n.strokes.length) { o.strokeWeight = n.strokeWeight; o.strokeCap = n.strokeCap; }
-    if (n.type === 'INSTANCE' && n.name.startsWith('Icon/')) { const vec = n.findOne(k => k.type === 'VECTOR'); if (vec) { const b = vec.boundVariables && vec.boundVariables.strokes && vec.boundVariables.strokes[0]; o.iconColor = b ? vars[b.id] : (vec.strokes[0] ? hex(vec.strokes[0].color) : null); o.iconStroke = vec.strokeWeight; } }
+    if (n.type === 'INSTANCE' && o.component && o.component.startsWith('Icon/')) { const vec = n.findOne(k => k.type === 'VECTOR'); if (vec) { const b = vec.boundVariables && vec.boundVariables.strokes && vec.boundVariables.strokes[0]; o.iconColor = b ? vars[b.id] : (vec.strokes[0] ? hex(vec.strokes[0].color) : null); o.iconStroke = vec.strokeWeight; } }
     if (n.opacity !== undefined && n.opacity < 1) o.opacity = r1(n.opacity);
     if (n.type === 'TEXT') { o.text = n.characters; o.style = texts[n.textStyleId] || null; }
     if (depth > 0 && 'children' in n && n.type !== 'INSTANCE') {
