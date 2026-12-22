@@ -1,8 +1,12 @@
 // Reads every Luvion component from Figma (page «Luvion — Mobile DS») through the Figma Bridge plugin
 // and writes tokens/figma-components.json: real component properties, variant sizes, layout, radius,
-// token bindings, effect styles and children. Run: node scripts/export_components.mjs
-import { connect } from "file:///C:/Users/Tonya/Desktop/mojo%20claude/Figma%20Bridge/client/bridge.mjs";
+// token bindings, effect styles and children, plus ai/reference-screens.json.
+// Run: FIGMA_BRIDGE_CLIENT=<path to bridge.mjs> node scripts/export_components.mjs
 import { writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+
+if (!process.env.FIGMA_BRIDGE_CLIENT) { console.error("Set FIGMA_BRIDGE_CLIENT to the Figma Bridge client (bridge.mjs)."); process.exit(1); }
+const { connect } = await import(pathToFileURL(process.env.FIGMA_BRIDGE_CLIENT).href);
 
 const fb = await connect({ file: "Luvion", name: "luvion components export" });
 const res = await fb.run(`
