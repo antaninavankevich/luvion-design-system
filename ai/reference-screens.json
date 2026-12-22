@@ -1,0 +1,6194 @@
+{
+ "note": "The 12 reference screens from Figma, three levels deep: position, size, layout, radius, token bindings, effect styles, text styles and the component of every instance. Use it to match spacing and patterns, not to copy screens.",
+ "screens": [
+  {
+   "app": "Smart home – Amber",
+   "name": "Home",
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "header",
+     "type": "FRAME",
+     "x": 24,
+     "y": 68,
+     "w": 193,
+     "h": 51,
+     "layout": {
+      "dir": "column",
+      "gap": 4,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Tuesday, 22 December",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 127,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "Tuesday, 22 December",
+       "style": "Caption"
+      },
+      {
+       "name": "Good evening",
+       "type": "TEXT",
+       "x": 0,
+       "y": 20,
+       "w": 193,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Good evening",
+       "style": "Heading/H1"
+      }
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 321,
+     "y": 72,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "hero",
+     "type": "FRAME",
+     "x": 16,
+     "y": 148,
+     "w": 361,
+     "h": 232,
+     "radius": 40,
+     "children": [
+      {
+       "name": "photo:house",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 232,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 232,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 5% @0",
+        "#070708 15% @45",
+        "#070708 85% @100"
+       ]
+      },
+      {
+       "name": "pill",
+       "type": "FRAME",
+       "x": 20,
+       "y": 20,
+       "w": 96,
+       "h": 32,
+       "layout": {
+        "dir": "row",
+        "gap": 6,
+        "padding": [
+         8,
+         14,
+         8,
+         12
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/shield-check",
+         "type": "INSTANCE",
+         "x": 12,
+         "y": 8,
+         "w": 16,
+         "h": 16,
+         "component": "Icon/shield-check"
+        },
+        {
+         "name": "Secured",
+         "type": "TEXT",
+         "x": 34,
+         "y": 9,
+         "w": 48,
+         "h": 14,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Secured",
+         "style": "Label/Sm"
+        }
+       ]
+      },
+      {
+       "name": "temp",
+       "type": "FRAME",
+       "x": 24,
+       "y": 104,
+       "w": 169,
+       "h": 106,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "22°",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 169,
+         "h": 88,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "22°",
+         "style": "Numeric/Hero"
+        },
+        {
+         "name": "Inside – humidity 45 %",
+         "type": "TEXT",
+         "x": 0,
+         "y": 90,
+         "w": 125,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "Inside – humidity 45 %",
+         "style": "Caption"
+        }
+       ]
+      },
+      {
+       "name": "pill",
+       "type": "FRAME",
+       "x": 227,
+       "y": 180,
+       "w": 114,
+       "h": 32,
+       "layout": {
+        "dir": "row",
+        "gap": 6,
+        "padding": [
+         8,
+         14,
+         8,
+         12
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/sun",
+         "type": "INSTANCE",
+         "x": 12,
+         "y": 8,
+         "w": 16,
+         "h": 16,
+         "component": "Icon/sun"
+        },
+        {
+         "name": "−3° outside",
+         "type": "TEXT",
+         "x": 34,
+         "y": 9,
+         "w": 66,
+         "h": 14,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "−3° outside",
+         "style": "Label/Sm"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Rooms",
+     "type": "TEXT",
+     "x": 24,
+     "y": 404,
+     "w": 67,
+     "h": 22,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Rooms",
+     "style": "Heading/H3"
+    },
+    {
+     "name": "See all",
+     "type": "TEXT",
+     "x": 325,
+     "y": 408,
+     "w": 44,
+     "h": 18,
+     "fills": [
+      "text/secondary"
+     ],
+     "text": "See all",
+     "style": "Label/Md"
+    },
+    {
+     "name": "chips",
+     "type": "FRAME",
+     "x": 16,
+     "y": 448,
+     "w": 396,
+     "h": 36,
+     "layout": {
+      "dir": "row",
+      "gap": 8,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 0,
+       "w": 59,
+       "h": 36,
+       "component": "Chip / State=Selected, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/10"
+       ],
+       "strokes": [
+        "amber/light"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 67,
+       "y": 0,
+       "w": 118,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 193,
+       "y": 0,
+       "w": 102,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 303,
+       "y": 0,
+       "w": 93,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "Living room",
+     "type": "FRAME",
+     "x": 16,
+     "y": 500,
+     "w": 174,
+     "h": 212,
+     "radius": 32,
+     "children": [
+      {
+       "name": "photo:living",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 10% @0",
+        "#070708 20% @50",
+        "#070708 90% @100"
+       ]
+      },
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 14,
+       "y": 14,
+       "w": 40,
+       "h": 40,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 20,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/sofa",
+         "type": "INSTANCE",
+         "x": 10,
+         "y": 10,
+         "w": 20,
+         "h": 20,
+         "component": "Icon/sofa"
+        }
+       ]
+      },
+      {
+       "name": "Toggle",
+       "type": "INSTANCE",
+       "x": 108,
+       "y": 18,
+       "w": 52,
+       "h": 32,
+       "component": "Toggle / On=Yes, Disabled=No",
+       "radius": 999,
+       "fills": [
+        "gradient-linear",
+        "gradient-linear",
+        "gradient-linear"
+       ],
+       "effect": "drop_shadow+glass"
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 16,
+       "y": 152,
+       "w": 88,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Living room",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 76,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Living room",
+         "style": "Label/Md"
+        },
+        {
+         "name": "4 devices – 3 on",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 88,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "4 devices – 3 on",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Bedroom",
+     "type": "FRAME",
+     "x": 203,
+     "y": 500,
+     "w": 174,
+     "h": 212,
+     "radius": 32,
+     "children": [
+      {
+       "name": "photo:bedroom",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 10% @0",
+        "#070708 20% @50",
+        "#070708 90% @100"
+       ]
+      },
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 14,
+       "y": 14,
+       "w": 40,
+       "h": 40,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 20,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/bed-double",
+         "type": "INSTANCE",
+         "x": 10,
+         "y": 10,
+         "w": 20,
+         "h": 20,
+         "component": "Icon/bed-double"
+        }
+       ]
+      },
+      {
+       "name": "Toggle",
+       "type": "INSTANCE",
+       "x": 108,
+       "y": 18,
+       "w": 52,
+       "h": 32,
+       "component": "Toggle / On=Yes, Disabled=No",
+       "radius": 999,
+       "fills": [
+        "gradient-linear",
+        "gradient-linear",
+        "gradient-linear"
+       ],
+       "effect": "drop_shadow+glass"
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 16,
+       "y": 152,
+       "w": 88,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Bedroom",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 60,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Bedroom",
+         "style": "Label/Md"
+        },
+        {
+         "name": "3 devices – 2 on",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 88,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "3 devices – 2 on",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Kitchen",
+     "type": "FRAME",
+     "x": 16,
+     "y": 724,
+     "w": 174,
+     "h": 212,
+     "radius": 32,
+     "children": [
+      {
+       "name": "photo:kitchen",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 10% @0",
+        "#070708 20% @50",
+        "#070708 90% @100"
+       ]
+      },
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 14,
+       "y": 14,
+       "w": 40,
+       "h": 40,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 20,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/cooking-pot",
+         "type": "INSTANCE",
+         "x": 10,
+         "y": 10,
+         "w": 20,
+         "h": 20,
+         "component": "Icon/cooking-pot"
+        }
+       ]
+      },
+      {
+       "name": "Toggle",
+       "type": "INSTANCE",
+       "x": 108,
+       "y": 18,
+       "w": 52,
+       "h": 32,
+       "component": "Toggle / On=No, Disabled=No",
+       "radius": 999,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 16,
+       "y": 152,
+       "w": 86,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Kitchen",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 51,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Kitchen",
+         "style": "Label/Md"
+        },
+        {
+         "name": "5 devices – 1 on",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 86,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "5 devices – 1 on",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Lounge",
+     "type": "FRAME",
+     "x": 203,
+     "y": 724,
+     "w": 174,
+     "h": 212,
+     "radius": 32,
+     "children": [
+      {
+       "name": "photo:lounge",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 174,
+       "h": 212,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 10% @0",
+        "#070708 20% @50",
+        "#070708 90% @100"
+       ]
+      },
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 14,
+       "y": 14,
+       "w": 40,
+       "h": 40,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 20,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/lamp-floor",
+         "type": "INSTANCE",
+         "x": 10,
+         "y": 10,
+         "w": 20,
+         "h": 20,
+         "component": "Icon/lamp-floor"
+        }
+       ]
+      },
+      {
+       "name": "Toggle",
+       "type": "INSTANCE",
+       "x": 108,
+       "y": 18,
+       "w": 52,
+       "h": 32,
+       "component": "Toggle / On=No, Disabled=No",
+       "radius": 999,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 16,
+       "y": 152,
+       "w": 53,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Lounge",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 50,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Lounge",
+         "style": "Label/Md"
+        },
+        {
+         "name": "2 devices",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 53,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "2 devices",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 662,
+     "w": 393,
+     "h": 190,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 1",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    }
+   ]
+  },
+  {
+   "app": "Smart home – Amber",
+   "name": "Room – Bedroom",
+   "type": "FRAME",
+   "x": 473,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "photo:bedroom",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 440,
+     "fills": [
+      "image"
+     ]
+    },
+    {
+     "name": "shade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 440,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 55% @0",
+      "#070708 5% @25",
+      "#070708 20% @60",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 329,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Bedroom",
+     "type": "TEXT",
+     "x": 152,
+     "y": 73,
+     "w": 89,
+     "h": 22,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Bedroom",
+     "style": "Heading/H3"
+    },
+    {
+     "name": "climate",
+     "type": "FRAME",
+     "x": 24,
+     "y": 242,
+     "w": 141,
+     "h": 106,
+     "layout": {
+      "dir": "column",
+      "gap": 2,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "21°",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 141,
+       "h": 88,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "21°",
+       "style": "Numeric/Hero"
+      },
+      {
+       "name": "Temperature – target 22°",
+       "type": "TEXT",
+       "x": 0,
+       "y": 90,
+       "w": 141,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "Temperature – target 22°",
+       "style": "Caption"
+      }
+     ]
+    },
+    {
+     "name": "pill",
+     "type": "FRAME",
+     "x": 293,
+     "y": 316,
+     "w": 76,
+     "h": 32,
+     "layout": {
+      "dir": "row",
+      "gap": 6,
+      "padding": [
+       8,
+       14,
+       8,
+       12
+      ],
+      "align": "MIN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/20"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "Icon/droplets",
+       "type": "INSTANCE",
+       "x": 12,
+       "y": 8,
+       "w": 16,
+       "h": 16,
+       "component": "Icon/droplets"
+      },
+      {
+       "name": "45 %",
+       "type": "TEXT",
+       "x": 34,
+       "y": 9,
+       "w": 28,
+       "h": 14,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "45 %",
+       "style": "Label/Sm"
+      }
+     ]
+    },
+    {
+     "name": "Humidifier",
+     "type": "FRAME",
+     "x": 16,
+     "y": 372,
+     "w": 174.5,
+     "h": 172,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       20,
+       20,
+       20,
+       20
+      ],
+      "align": "SPACE_BETWEEN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "top",
+       "type": "FRAME",
+       "x": 20,
+       "y": 20,
+       "w": "fill",
+       "h": 31,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "36%",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 68,
+         "h": 31,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "36%",
+         "style": "Heading/H1"
+        },
+        {
+         "name": "Icon/droplets",
+         "type": "INSTANCE",
+         "x": 110.5,
+         "y": 3.5,
+         "w": 24,
+         "h": 24,
+         "component": "Icon/droplets"
+        }
+       ]
+      },
+      {
+       "name": "name",
+       "type": "FRAME",
+       "x": 20,
+       "y": 67.5,
+       "w": 68,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Humidifier",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 68,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Humidifier",
+         "style": "Label/Md"
+        },
+        {
+         "name": "Mode 2",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 41,
+         "h": 16,
+         "fills": [
+          "text/tertiary"
+         ],
+         "text": "Mode 2",
+         "style": "Caption"
+        }
+       ]
+      },
+      {
+       "name": "bottom",
+       "type": "FRAME",
+       "x": 20,
+       "y": 120,
+       "w": "fill",
+       "h": 32,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "On",
+         "type": "TEXT",
+         "x": 0,
+         "y": 9,
+         "w": 17,
+         "h": 14,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "On",
+         "style": "Label/Sm"
+        },
+        {
+         "name": "Toggle",
+         "type": "INSTANCE",
+         "x": 82.5,
+         "y": 0,
+         "w": 52,
+         "h": 32,
+         "component": "Toggle / On=Yes, Disabled=No",
+         "radius": 999,
+         "fills": [
+          "gradient-linear",
+          "gradient-linear",
+          "gradient-linear"
+         ],
+         "effect": "drop_shadow+glass"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Purifier",
+     "type": "FRAME",
+     "x": 202.5,
+     "y": 372,
+     "w": 174.5,
+     "h": 172,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       20,
+       20,
+       20,
+       20
+      ],
+      "align": "SPACE_BETWEEN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "top",
+       "type": "FRAME",
+       "x": 20,
+       "y": 20,
+       "w": "fill",
+       "h": 31,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "73%",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 65,
+         "h": 31,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "73%",
+         "style": "Heading/H1"
+        },
+        {
+         "name": "Icon/wind",
+         "type": "INSTANCE",
+         "x": 110.5,
+         "y": 3.5,
+         "w": 24,
+         "h": 24,
+         "component": "Icon/wind"
+        }
+       ]
+      },
+      {
+       "name": "name",
+       "type": "FRAME",
+       "x": 20,
+       "y": 67.5,
+       "w": 97,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Purifier",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 49,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Purifier",
+         "style": "Label/Md"
+        },
+        {
+         "name": "Air quality – good",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 97,
+         "h": 16,
+         "fills": [
+          "text/tertiary"
+         ],
+         "text": "Air quality – good",
+         "style": "Caption"
+        }
+       ]
+      },
+      {
+       "name": "bottom",
+       "type": "FRAME",
+       "x": 20,
+       "y": 120,
+       "w": "fill",
+       "h": 32,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "On",
+         "type": "TEXT",
+         "x": 0,
+         "y": 9,
+         "w": 17,
+         "h": 14,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "On",
+         "style": "Label/Sm"
+        },
+        {
+         "name": "Toggle",
+         "type": "INSTANCE",
+         "x": 82.5,
+         "y": 0,
+         "w": 52,
+         "h": 32,
+         "component": "Toggle / On=Yes, Disabled=No",
+         "radius": 999,
+         "fills": [
+          "gradient-linear",
+          "gradient-linear",
+          "gradient-linear"
+         ],
+         "effect": "drop_shadow+glass"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Lights",
+     "type": "FRAME",
+     "x": 16,
+     "y": 548,
+     "w": 361,
+     "h": 168,
+     "layout": {
+      "dir": "column",
+      "gap": 24,
+      "padding": [
+       20,
+       20,
+       20,
+       20
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "Main light",
+       "type": "FRAME",
+       "x": 20,
+       "y": 20,
+       "w": "fill",
+       "h": 52,
+       "layout": {
+        "dir": "row",
+        "gap": 14,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/CENTER"
+       },
+       "children": [
+        {
+         "name": "col",
+         "type": "FRAME",
+         "x": 0,
+         "y": 0,
+         "w": "fill",
+         "h": 52,
+         "layout": {
+          "dir": "column",
+          "gap": 8,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/MIN"
+         }
+        }
+       ]
+      },
+      {
+       "name": "Floor lamp",
+       "type": "FRAME",
+       "x": 20,
+       "y": 96,
+       "w": "fill",
+       "h": 52,
+       "layout": {
+        "dir": "row",
+        "gap": 14,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/CENTER"
+       },
+       "children": [
+        {
+         "name": "col",
+         "type": "FRAME",
+         "x": 0,
+         "y": 0,
+         "w": "fill",
+         "h": 52,
+         "layout": {
+          "dir": "column",
+          "gap": 8,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/MIN"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 728,
+     "w": 393,
+     "h": 124,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 2",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    }
+   ]
+  },
+  {
+   "app": "Smart home – Amber",
+   "name": "Device – Climate",
+   "type": "FRAME",
+   "x": 946,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 329,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Climate",
+     "type": "TEXT",
+     "x": 159,
+     "y": 73,
+     "w": 75,
+     "h": 22,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Climate",
+     "style": "Heading/H3"
+    },
+    {
+     "name": "Living room",
+     "type": "TEXT",
+     "x": 164,
+     "y": 92,
+     "w": 65,
+     "h": 16,
+     "fills": [
+      "text/secondary"
+     ],
+     "text": "Living room",
+     "style": "Caption"
+    },
+    {
+     "name": "glow",
+     "type": "ELLIPSE",
+     "x": 76.5,
+     "y": 144,
+     "w": 240,
+     "h": 240,
+     "fills": [
+      "amber/base"
+     ],
+     "effect": "blur 70",
+     "opacity": 0.2
+    },
+    {
+     "name": "Gauge",
+     "type": "INSTANCE",
+     "x": 56.5,
+     "y": 124,
+     "w": 280,
+     "h": 280,
+     "component": "Gauge / Type=Ring, Size=L, Length=Short"
+    },
+    {
+     "name": "Segmented Control",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 538,
+     "w": 361,
+     "h": 56,
+     "component": "Segmented Control / Items=3, Active=1, Disabled=No",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "MIN/CENTER"
+     },
+     "radius": 28,
+     "fills": [
+      "glass/06"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass"
+    },
+    {
+     "name": "settings",
+     "type": "FRAME",
+     "x": 16,
+     "y": 606,
+     "w": 361,
+     "h": 136,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       4,
+       0,
+       4,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 4,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Toggle",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 68,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      }
+     ]
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 748,
+     "w": 393,
+     "h": 104,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 2",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    },
+    {
+     "name": "stats",
+     "type": "FRAME",
+     "x": 16,
+     "y": 416,
+     "w": 361,
+     "h": 110,
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 124.3,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 248.7,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "app": "Smart home – Amber",
+   "name": "Scenes",
+   "type": "FRAME",
+   "x": 1419,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "header",
+     "type": "FRAME",
+     "x": 24,
+     "y": 68,
+     "w": 105,
+     "h": 51,
+     "layout": {
+      "dir": "column",
+      "gap": 4,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "4 scenes – 1 active",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 104,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "4 scenes – 1 active",
+       "style": "Caption"
+      },
+      {
+       "name": "Scenes",
+       "type": "TEXT",
+       "x": 0,
+       "y": 20,
+       "w": 105,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Scenes",
+       "style": "Heading/H1"
+      }
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 321,
+     "y": 72,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Good morning",
+     "type": "FRAME",
+     "x": 16,
+     "y": 152,
+     "w": 174.5,
+     "h": 132,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       18,
+       18,
+       18,
+       18
+      ],
+      "align": "SPACE_BETWEEN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 18,
+       "y": 18,
+       "w": 44,
+       "h": 44,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 22,
+       "fills": [
+        "glass/10"
+       ],
+       "children": [
+        {
+         "name": "Icon/sunrise",
+         "type": "INSTANCE",
+         "x": 11,
+         "y": 11,
+         "w": 22,
+         "h": 22,
+         "component": "Icon/sunrise"
+        }
+       ]
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 18,
+       "y": 78,
+       "w": 93,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Good morning",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 93,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Good morning",
+         "style": "Label/Md"
+        },
+        {
+         "name": "6 devices",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 54,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "6 devices",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Movie night",
+     "type": "FRAME",
+     "x": 202.5,
+     "y": 152,
+     "w": 174.5,
+     "h": 132,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       18,
+       18,
+       18,
+       18
+      ],
+      "align": "SPACE_BETWEEN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "amber/light"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 19,
+       "y": 19,
+       "w": 44,
+       "h": 44,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 22,
+       "fills": [
+        "glass/10"
+       ],
+       "children": [
+        {
+         "name": "Icon/film",
+         "type": "INSTANCE",
+         "x": 11,
+         "y": 11,
+         "w": 22,
+         "h": 22,
+         "component": "Icon/film"
+        }
+       ]
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 19,
+       "y": 77,
+       "w": 79,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Movie night",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 77,
+         "h": 18,
+         "fills": [
+          "amber/light"
+         ],
+         "text": "Movie night",
+         "style": "Label/Md"
+        },
+        {
+         "name": "4 devices – on",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 79,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "4 devices – on",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Good night",
+     "type": "FRAME",
+     "x": 16,
+     "y": 296,
+     "w": 174.5,
+     "h": 132,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       18,
+       18,
+       18,
+       18
+      ],
+      "align": "SPACE_BETWEEN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 18,
+       "y": 18,
+       "w": 44,
+       "h": 44,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 22,
+       "fills": [
+        "glass/10"
+       ],
+       "children": [
+        {
+         "name": "Icon/moon",
+         "type": "INSTANCE",
+         "x": 11,
+         "y": 11,
+         "w": 22,
+         "h": 22,
+         "component": "Icon/moon"
+        }
+       ]
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 18,
+       "y": 78,
+       "w": 73,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Good night",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 73,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Good night",
+         "style": "Label/Md"
+        },
+        {
+         "name": "8 devices",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 53,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "8 devices",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Away",
+     "type": "FRAME",
+     "x": 202.5,
+     "y": 296,
+     "w": 174.5,
+     "h": 132,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       18,
+       18,
+       18,
+       18
+      ],
+      "align": "SPACE_BETWEEN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "icon",
+       "type": "FRAME",
+       "x": 18,
+       "y": 18,
+       "w": 44,
+       "h": 44,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 22,
+       "fills": [
+        "glass/10"
+       ],
+       "children": [
+        {
+         "name": "Icon/door-open",
+         "type": "INSTANCE",
+         "x": 11,
+         "y": 11,
+         "w": 22,
+         "h": 22,
+         "component": "Icon/door-open"
+        }
+       ]
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 18,
+       "y": 78,
+       "w": 60,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Away",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 34,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Away",
+         "style": "Label/Md"
+        },
+        {
+         "name": "All devices",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 60,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "All devices",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Living room scene",
+     "type": "FRAME",
+     "x": 16,
+     "y": 448,
+     "w": 361,
+     "h": 156,
+     "radius": 32,
+     "children": [
+      {
+       "name": "photo:fireplace",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 156,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 156,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 20% @0",
+        "#070708 25% @50",
+        "#070708 90% @100"
+       ]
+      },
+      {
+       "name": "pill",
+       "type": "FRAME",
+       "x": 18,
+       "y": 18,
+       "w": 137,
+       "h": 32,
+       "layout": {
+        "dir": "row",
+        "gap": 6,
+        "padding": [
+         8,
+         14,
+         8,
+         12
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/20"
+       ],
+       "effect": "Glass",
+       "children": [
+        {
+         "name": "Icon/clock",
+         "type": "INSTANCE",
+         "x": 12,
+         "y": 8,
+         "w": 16,
+         "h": 16,
+         "component": "Icon/clock"
+        },
+        {
+         "name": "Every day 19:00",
+         "type": "TEXT",
+         "x": 34,
+         "y": 9,
+         "w": 89,
+         "h": 14,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Every day 19:00",
+         "style": "Label/Sm"
+        }
+       ]
+      },
+      {
+       "name": "Toggle",
+       "type": "INSTANCE",
+       "x": 291,
+       "y": 22,
+       "w": 52,
+       "h": 32,
+       "component": "Toggle / On=Yes, Disabled=No",
+       "radius": 999,
+       "fills": [
+        "gradient-linear",
+        "gradient-linear",
+        "gradient-linear"
+       ],
+       "effect": "drop_shadow+glass"
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 20,
+       "y": 94,
+       "w": 163,
+       "h": 36,
+       "layout": {
+        "dir": "column",
+        "gap": 2,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Cozy evening",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 88,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Cozy evening",
+         "style": "Label/Md"
+        },
+        {
+         "name": "Living room – 3 lamps at 40 %",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 163,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "Living room – 3 lamps at 40 %",
+         "style": "Caption"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Energy",
+     "type": "FRAME",
+     "x": 16,
+     "y": 620,
+     "w": 361,
+     "h": 106,
+     "layout": {
+      "dir": "column",
+      "gap": 16,
+      "padding": [
+       18,
+       20,
+       20,
+       20
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "top",
+       "type": "FRAME",
+       "x": 20,
+       "y": 18,
+       "w": "fill",
+       "h": 44,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "left",
+         "type": "FRAME",
+         "x": 0,
+         "y": 0,
+         "w": 141,
+         "h": 44,
+         "layout": {
+          "dir": "row",
+          "gap": 12,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/CENTER"
+         }
+        },
+        {
+         "name": "Badge",
+         "type": "INSTANCE",
+         "x": 246,
+         "y": 6,
+         "w": 75,
+         "h": 32,
+         "component": "Badge / Type=Status, Tone=Success",
+         "layout": {
+          "dir": "row",
+          "gap": 12,
+          "padding": [
+           0,
+           20,
+           0,
+           20
+          ],
+          "align": "MIN/CENTER"
+         },
+         "radius": 999,
+         "fills": [
+          "status/success-soft-16",
+          "gradient-linear"
+         ],
+         "strokes": [
+          "status/success-soft-32",
+          "gradient-linear"
+         ],
+         "strokeWeight": 1,
+         "effect": "Glass"
+        }
+       ]
+      },
+      {
+       "name": "Progress Bar",
+       "type": "INSTANCE",
+       "x": 20,
+       "y": 78,
+       "w": "fill",
+       "h": 8,
+       "component": "Progress Bar / Value=60",
+       "radius": 4,
+       "fills": [
+        "glass/10"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 728,
+     "w": 393,
+     "h": 124,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 3",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    }
+   ]
+  },
+  {
+   "app": "E-commerce – Mono",
+   "name": "Shop",
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "header",
+     "type": "FRAME",
+     "x": 24,
+     "y": 68,
+     "w": 74,
+     "h": 51,
+     "layout": {
+      "dir": "column",
+      "gap": 4,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "New season",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 68,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "New season",
+       "style": "Caption"
+      },
+      {
+       "name": "Shop",
+       "type": "TEXT",
+       "x": 0,
+       "y": 20,
+       "w": 74,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Shop",
+       "style": "Heading/H1"
+      }
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 321,
+     "y": 72,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Badge",
+     "type": "INSTANCE",
+     "x": 355,
+     "y": 68,
+     "w": 18,
+     "h": 18,
+     "component": "Badge / Type=Counter, Tone=Accent",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       4,
+       0,
+       4
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "mono/light"
+     ],
+     "effect": "Shadow/Thumb"
+    },
+    {
+     "name": "Search Field",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 144,
+     "w": 361,
+     "h": 56,
+     "component": "Search Field / State=Default",
+     "layout": {
+      "dir": "column",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     }
+    },
+    {
+     "name": "hero",
+     "type": "FRAME",
+     "x": 16,
+     "y": 216,
+     "w": 361,
+     "h": 172,
+     "radius": 36,
+     "children": [
+      {
+       "name": "photo:hat",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 172,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 172,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 0% @0",
+        "#070708 10% @40",
+        "#070708 85% @100"
+       ]
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 24,
+       "y": 24,
+       "w": 160,
+       "h": 48,
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "AUTUMN – WINTER",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 116,
+         "h": 13,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "AUTUMN – WINTER",
+         "style": "Overline"
+        },
+        {
+         "name": "Quiet black",
+         "type": "TEXT",
+         "x": 0,
+         "y": 17,
+         "w": 160,
+         "h": 31,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Quiet black",
+         "style": "Heading/H1"
+        }
+       ]
+      },
+      {
+       "name": "Button",
+       "type": "INSTANCE",
+       "x": 24,
+       "y": 104,
+       "w": 114,
+       "h": 48,
+       "component": "Button / Variant=Primary, Size=M, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "text/primary"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "chips",
+     "type": "FRAME",
+     "x": 16,
+     "y": 408,
+     "w": 432,
+     "h": 36,
+     "layout": {
+      "dir": "row",
+      "gap": 8,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 0,
+       "w": 59,
+       "h": 36,
+       "component": "Chip / State=Selected, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/10"
+       ],
+       "strokes": [
+        "mono/light"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 67,
+       "y": 0,
+       "w": 82,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 157,
+       "y": 0,
+       "w": 75,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 240,
+       "y": 0,
+       "w": 84,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      },
+      {
+       "name": "Chip",
+       "type": "INSTANCE",
+       "x": 332,
+       "y": 0,
+       "w": 100,
+       "h": 36,
+       "component": "Chip / State=Default, Icon=Off",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "strokes": [
+        "stroke/hairline"
+       ],
+       "strokeWeight": 1,
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "Product Card",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 464,
+     "w": 172,
+     "h": 290,
+     "component": "Product Card / Favorite=No",
+     "layout": {
+      "dir": "column",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     }
+    },
+    {
+     "name": "Product Card",
+     "type": "INSTANCE",
+     "x": 205,
+     "y": 464,
+     "w": 172,
+     "h": 290,
+     "component": "Product Card / Favorite=Yes",
+     "layout": {
+      "dir": "column",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     }
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 662,
+     "w": 393,
+     "h": 190,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 1",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    }
+   ]
+  },
+  {
+   "app": "E-commerce – Mono",
+   "name": "Product",
+   "type": "FRAME",
+   "x": 473,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "photo:coat",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 520,
+     "fills": [
+      "image"
+     ]
+    },
+    {
+     "name": "shade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 520,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 45% @0",
+      "#070708 0% @20",
+      "#070708 10% @75",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 329,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Page Dots",
+     "type": "INSTANCE",
+     "x": 166.5,
+     "y": 488,
+     "w": 60,
+     "h": 6,
+     "component": "Page Dots / Active=1",
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     }
+    },
+    {
+     "name": "info",
+     "type": "FRAME",
+     "x": 16,
+     "y": 520,
+     "w": 361,
+     "h": 214,
+     "layout": {
+      "dir": "column",
+      "gap": 24,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "title",
+       "type": "FRAME",
+       "x": 0,
+       "y": 0,
+       "w": "fill",
+       "h": 42,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         8,
+         0,
+         8
+        ],
+        "align": "SPACE_BETWEEN/MIN"
+       },
+       "children": [
+        {
+         "name": "left",
+         "type": "FRAME",
+         "x": 8,
+         "y": 0,
+         "w": 194,
+         "h": 42,
+         "layout": {
+          "dir": "column",
+          "gap": 4,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/MIN"
+         }
+        },
+        {
+         "name": "$420",
+         "type": "TEXT",
+         "x": 301,
+         "y": 0,
+         "w": 52,
+         "h": 22,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "$420",
+         "style": "Heading/H3"
+        }
+       ]
+      },
+      {
+       "name": "color",
+       "type": "FRAME",
+       "x": 0,
+       "y": 66,
+       "w": 144,
+       "h": 64,
+       "layout": {
+        "dir": "column",
+        "gap": 10,
+        "padding": [
+         0,
+         0,
+         0,
+         8
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Color – Black",
+         "type": "TEXT",
+         "x": 8,
+         "y": 0,
+         "w": 74,
+         "h": 14,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "Color – Black",
+         "style": "Label/Sm"
+        },
+        {
+         "name": "swatches",
+         "type": "FRAME",
+         "x": 8,
+         "y": 24,
+         "w": 136,
+         "h": 40,
+         "layout": {
+          "dir": "row",
+          "gap": 8,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/MIN"
+         }
+        }
+       ]
+      },
+      {
+       "name": "size",
+       "type": "FRAME",
+       "x": 0,
+       "y": 154,
+       "w": 313,
+       "h": 60,
+       "layout": {
+        "dir": "column",
+        "gap": 10,
+        "padding": [
+         0,
+         0,
+         0,
+         8
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "Size",
+         "type": "TEXT",
+         "x": 8,
+         "y": 0,
+         "w": 24,
+         "h": 14,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "Size",
+         "style": "Label/Sm"
+        },
+        {
+         "name": "sizes",
+         "type": "FRAME",
+         "x": 8,
+         "y": 24,
+         "w": 305,
+         "h": 36,
+         "layout": {
+          "dir": "row",
+          "gap": 8,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/MIN"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "actions",
+     "type": "FRAME",
+     "x": 16,
+     "y": 762,
+     "w": 361,
+     "h": 56,
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     },
+     "children": [
+      {
+       "name": "Icon Button",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 0,
+       "w": 56,
+       "h": 56,
+       "component": "Icon Button / Style=Glass, Size=L, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Button",
+       "type": "INSTANCE",
+       "x": 68,
+       "y": 0,
+       "w": "fill",
+       "h": 56,
+       "component": "Button / Variant=Primary, Size=L, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         32,
+         0,
+         32
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "text/primary"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "app": "E-commerce – Mono",
+   "name": "Bag",
+   "type": "FRAME",
+   "x": 946,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 329,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Bag",
+     "type": "TEXT",
+     "x": 177,
+     "y": 73,
+     "w": 39,
+     "h": 22,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Bag",
+     "style": "Heading/H3"
+    },
+    {
+     "name": "items",
+     "type": "FRAME",
+     "x": 16,
+     "y": 128,
+     "w": 361,
+     "h": 340,
+     "layout": {
+      "dir": "column",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "3 items",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 41,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "3 items",
+       "style": "Caption"
+      },
+      {
+       "name": "Cart Item",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 28,
+       "w": "fill",
+       "h": 96,
+       "component": "Cart Item",
+       "layout": {
+        "dir": "row",
+        "gap": 14,
+        "padding": [
+         12,
+         12,
+         12,
+         12
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 28,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Cart Item",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 136,
+       "w": "fill",
+       "h": 96,
+       "component": "Cart Item",
+       "layout": {
+        "dir": "row",
+        "gap": 14,
+        "padding": [
+         12,
+         12,
+         12,
+         12
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 28,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Cart Item",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 244,
+       "w": "fill",
+       "h": 96,
+       "component": "Cart Item",
+       "layout": {
+        "dir": "row",
+        "gap": 14,
+        "padding": [
+         12,
+         12,
+         12,
+         12
+        ],
+        "align": "MIN/CENTER"
+       },
+       "radius": 28,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "summary",
+     "type": "FRAME",
+     "x": 16,
+     "y": 484,
+     "w": 361,
+     "h": 145,
+     "layout": {
+      "dir": "column",
+      "gap": 12,
+      "padding": [
+       20,
+       20,
+       20,
+       20
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "Subtotal",
+       "type": "FRAME",
+       "x": 20,
+       "y": 20,
+       "w": "fill",
+       "h": 23,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/MIN"
+       },
+       "children": [
+        {
+         "name": "Subtotal",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 64,
+         "h": 23,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "Subtotal",
+         "style": "Body/Default"
+        },
+        {
+         "name": "$740",
+         "type": "TEXT",
+         "x": 284,
+         "y": 0,
+         "w": 37,
+         "h": 23,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "$740",
+         "style": "Body/Default"
+        }
+       ]
+      },
+      {
+       "name": "Delivery",
+       "type": "FRAME",
+       "x": 20,
+       "y": 55,
+       "w": "fill",
+       "h": 23,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/MIN"
+       },
+       "children": [
+        {
+         "name": "Delivery",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 59,
+         "h": 23,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "Delivery",
+         "style": "Body/Default"
+        },
+        {
+         "name": "Free",
+         "type": "TEXT",
+         "x": 288,
+         "y": 0,
+         "w": 33,
+         "h": 23,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Free",
+         "style": "Body/Default"
+        }
+       ]
+      },
+      {
+       "name": "Divider",
+       "type": "INSTANCE",
+       "x": 20,
+       "y": 90,
+       "w": 321,
+       "h": 1,
+       "component": "Divider / Inset=No"
+      },
+      {
+       "name": "Total",
+       "type": "FRAME",
+       "x": 20,
+       "y": 103,
+       "w": "fill",
+       "h": 22,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "Total",
+         "type": "TEXT",
+         "x": 0,
+         "y": 2,
+         "w": 33,
+         "h": 18,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Total",
+         "style": "Label/Md"
+        },
+        {
+         "name": "$740",
+         "type": "TEXT",
+         "x": 271,
+         "y": 0,
+         "w": 50,
+         "h": 22,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "$740",
+         "style": "Heading/H3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 762,
+     "w": 361,
+     "h": 56,
+     "component": "Button / Variant=Primary, Size=L, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       32,
+       0,
+       32
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "text/primary"
+     ],
+     "effect": "Glass"
+    }
+   ]
+  },
+  {
+   "app": "E-commerce – Mono",
+   "name": "Order placed",
+   "type": "FRAME",
+   "x": 1419,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "glow",
+     "type": "ELLIPSE",
+     "x": 96.5,
+     "y": 110,
+     "w": 200,
+     "h": 200,
+     "fills": [
+      "text/primary"
+     ],
+     "effect": "blur 60",
+     "opacity": 0.1
+    },
+    {
+     "name": "icon",
+     "type": "FRAME",
+     "x": 148.5,
+     "y": 162,
+     "w": 96,
+     "h": 96,
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 48,
+     "fills": [
+      "glass/10"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "Icon/package-check",
+       "type": "INSTANCE",
+       "x": 28,
+       "y": 28,
+       "w": 40,
+       "h": 40,
+       "component": "Icon/package-check"
+      }
+     ]
+    },
+    {
+     "name": "message",
+     "type": "FRAME",
+     "x": 24,
+     "y": 290,
+     "w": 345,
+     "h": 85,
+     "layout": {
+      "dir": "column",
+      "gap": 8,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     },
+     "children": [
+      {
+       "name": "Order placed",
+       "type": "TEXT",
+       "x": 80.5,
+       "y": 0,
+       "w": 184,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Order placed",
+       "style": "Heading/H1"
+      },
+      {
+       "name": "We will send a message when it ships. You can follow the order in your profile.",
+       "type": "TEXT",
+       "x": 0,
+       "y": 39,
+       "w": "fill",
+       "h": 46,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "We will send a message when it ships. You can follow the order in your profile.",
+       "style": "Body/Default"
+      }
+     ]
+    },
+    {
+     "name": "order",
+     "type": "FRAME",
+     "x": 16,
+     "y": 420,
+     "w": 361,
+     "h": 200,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       4,
+       0,
+       4,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 4,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 68,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 132,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 694,
+     "w": 361,
+     "h": 56,
+     "component": "Button / Variant=Primary, Size=L, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       32,
+       0,
+       32
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "text/primary"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 762,
+     "w": 361,
+     "h": 56,
+     "component": "Button / Variant=Text, Size=L, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       32,
+       0,
+       32
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999
+    }
+   ]
+  },
+  {
+   "app": "Fitness – Lime",
+   "name": "Today",
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "header",
+     "type": "FRAME",
+     "x": 24,
+     "y": 68,
+     "w": 124,
+     "h": 51,
+     "layout": {
+      "dir": "column",
+      "gap": 4,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Monday, 22 December",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 124,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "Monday, 22 December",
+       "style": "Caption"
+      },
+      {
+       "name": "Today",
+       "type": "TEXT",
+       "x": 0,
+       "y": 20,
+       "w": 87,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Today",
+       "style": "Heading/H1"
+      }
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 321,
+     "y": 72,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "glow",
+     "type": "ELLIPSE",
+     "x": 86.5,
+     "y": 164,
+     "w": 220,
+     "h": 220,
+     "fills": [
+      "lime/base"
+     ],
+     "effect": "blur 70",
+     "opacity": 0.2
+    },
+    {
+     "name": "Gauge",
+     "type": "INSTANCE",
+     "x": 56.5,
+     "y": 136,
+     "w": 280,
+     "h": 280,
+     "component": "Gauge / Type=Ring, Size=L, Length=Long"
+    },
+    {
+     "name": "stats",
+     "type": "FRAME",
+     "x": 16,
+     "y": 440,
+     "w": 361,
+     "h": 110,
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 124.3,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 248.7,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "Up next",
+     "type": "TEXT",
+     "x": 24,
+     "y": 578,
+     "w": 73,
+     "h": 22,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Up next",
+     "style": "Heading/H3"
+    },
+    {
+     "name": "workout",
+     "type": "FRAME",
+     "x": 16,
+     "y": 614,
+     "w": 361,
+     "h": 124,
+     "radius": 32,
+     "children": [
+      {
+       "name": "photo:yoga",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 124,
+       "fills": [
+        "image"
+       ]
+      },
+      {
+       "name": "shade",
+       "type": "RECTANGLE",
+       "x": 0,
+       "y": 0,
+       "w": 361,
+       "h": 124,
+       "fills": [
+        "gradient-linear"
+       ],
+       "gradient": [
+        "#070708 85% @0",
+        "#070708 20% @60",
+        "#070708 0% @100"
+       ]
+      },
+      {
+       "name": "text",
+       "type": "FRAME",
+       "x": 20,
+       "y": 41,
+       "w": 156,
+       "h": 42,
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "7:30 PM – 30 min",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 93,
+         "h": 16,
+         "fills": [
+          "text/secondary"
+         ],
+         "text": "7:30 PM – 30 min",
+         "style": "Caption"
+        },
+        {
+         "name": "Evening mobility",
+         "type": "TEXT",
+         "x": 0,
+         "y": 20,
+         "w": 156,
+         "h": 22,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "Evening mobility",
+         "style": "Heading/H3"
+        }
+       ]
+      },
+      {
+       "name": "Icon Button",
+       "type": "INSTANCE",
+       "x": 285,
+       "y": 34,
+       "w": 56,
+       "h": 56,
+       "component": "Icon Button / Style=Solid, Size=L, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "text/primary"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 702,
+     "w": 393,
+     "h": 150,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 1",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    }
+   ]
+  },
+  {
+   "app": "Fitness – Lime",
+   "name": "Workout",
+   "type": "FRAME",
+   "x": 473,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "photo:lift",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 440,
+     "fills": [
+      "image"
+     ]
+    },
+    {
+     "name": "shade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 440,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 50% @0",
+      "#070708 0% @25",
+      "#070708 20% @70",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 329,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "title",
+     "type": "FRAME",
+     "x": 24,
+     "y": 330,
+     "w": 345,
+     "h": 100,
+     "layout": {
+      "dir": "column",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "STRENGTH – INTERMEDIATE",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 171,
+       "h": 13,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "STRENGTH – INTERMEDIATE",
+       "style": "Overline"
+      },
+      {
+       "name": "Upper body power",
+       "type": "TEXT",
+       "x": 0,
+       "y": 25,
+       "w": 261,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Upper body power",
+       "style": "Heading/H1"
+      },
+      {
+       "name": "pills",
+       "type": "FRAME",
+       "x": 0,
+       "y": 68,
+       "w": 311,
+       "h": 32,
+       "layout": {
+        "dir": "row",
+        "gap": 8,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MIN"
+       },
+       "children": [
+        {
+         "name": "pill",
+         "type": "FRAME",
+         "x": 0,
+         "y": 0,
+         "w": 86,
+         "h": 32,
+         "layout": {
+          "dir": "row",
+          "gap": 6,
+          "padding": [
+           8,
+           14,
+           8,
+           12
+          ],
+          "align": "MIN/CENTER"
+         },
+         "radius": 20,
+         "fills": [
+          "glass/10"
+         ],
+         "effect": "Glass"
+        },
+        {
+         "name": "pill",
+         "type": "FRAME",
+         "x": 94,
+         "y": 0,
+         "w": 96,
+         "h": 32,
+         "layout": {
+          "dir": "row",
+          "gap": 6,
+          "padding": [
+           8,
+           14,
+           8,
+           12
+          ],
+          "align": "MIN/CENTER"
+         },
+         "radius": 20,
+         "fills": [
+          "glass/10"
+         ],
+         "effect": "Glass"
+        },
+        {
+         "name": "pill",
+         "type": "FRAME",
+         "x": 198,
+         "y": 0,
+         "w": 113,
+         "h": 32,
+         "layout": {
+          "dir": "row",
+          "gap": 6,
+          "padding": [
+           8,
+           14,
+           8,
+           12
+          ],
+          "align": "MIN/CENTER"
+         },
+         "radius": 20,
+         "fills": [
+          "glass/10"
+         ],
+         "effect": "Glass"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "exercises",
+     "type": "FRAME",
+     "x": 16,
+     "y": 480,
+     "w": 361,
+     "h": 264,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       4,
+       0,
+       4,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 4,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 68,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 132,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 196,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 762,
+     "w": 361,
+     "h": 56,
+     "component": "Button / Variant=Primary, Size=L, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       32,
+       0,
+       32
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "text/primary"
+     ],
+     "effect": "Glass"
+    }
+   ]
+  },
+  {
+   "app": "Fitness – Lime",
+   "name": "Active",
+   "type": "FRAME",
+   "x": 946,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "photo:smoke",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 852,
+     "fills": [
+      "image"
+     ]
+    },
+    {
+     "name": "dim",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 852,
+     "fills": [
+      "#070708 72%"
+     ]
+    },
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 60,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "top",
+     "type": "FRAME",
+     "x": 96.5,
+     "y": 62,
+     "w": 200,
+     "h": 36,
+     "layout": {
+      "dir": "column",
+      "gap": 2,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     },
+     "children": [
+      {
+       "name": "Upper body power",
+       "type": "TEXT",
+       "x": 40,
+       "y": 0,
+       "w": 120,
+       "h": 18,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Upper body power",
+       "style": "Label/Md"
+      },
+      {
+       "name": "Exercise 1 of 6",
+       "type": "TEXT",
+       "x": 60.5,
+       "y": 20,
+       "w": 79,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "Exercise 1 of 6",
+       "style": "Caption"
+      }
+     ]
+    },
+    {
+     "name": "timer",
+     "type": "FRAME",
+     "x": 0,
+     "y": 170,
+     "w": 393,
+     "h": 105,
+     "layout": {
+      "dir": "column",
+      "gap": 4,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     },
+     "children": [
+      {
+       "name": "ELAPSED",
+       "type": "TEXT",
+       "x": 169,
+       "y": 0,
+       "w": 55,
+       "h": 13,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "ELAPSED",
+       "style": "Overline"
+      },
+      {
+       "name": "12:48",
+       "type": "TEXT",
+       "x": 62,
+       "y": 17,
+       "w": 269,
+       "h": 88,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "12:48",
+       "style": "Numeric/Hero"
+      }
+     ]
+    },
+    {
+     "name": "current",
+     "type": "FRAME",
+     "x": 16,
+     "y": 330,
+     "w": 361,
+     "h": 104,
+     "layout": {
+      "dir": "column",
+      "gap": 16,
+      "padding": [
+       20,
+       20,
+       20,
+       20
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "head",
+       "type": "FRAME",
+       "x": 20,
+       "y": 20,
+       "w": "fill",
+       "h": 40,
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "SPACE_BETWEEN/CENTER"
+       },
+       "children": [
+        {
+         "name": "l",
+         "type": "FRAME",
+         "x": 0,
+         "y": 0,
+         "w": 119,
+         "h": 40,
+         "layout": {
+          "dir": "column",
+          "gap": 2,
+          "padding": [
+           0,
+           0,
+           0,
+           0
+          ],
+          "align": "MIN/MIN"
+         }
+        },
+        {
+         "name": "Badge",
+         "type": "INSTANCE",
+         "x": 247,
+         "y": 4,
+         "w": 74,
+         "h": 32,
+         "component": "Badge / Type=Status, Tone=Accent",
+         "layout": {
+          "dir": "row",
+          "gap": 12,
+          "padding": [
+           0,
+           20,
+           0,
+           20
+          ],
+          "align": "MIN/CENTER"
+         },
+         "radius": 999,
+         "fills": [
+          "glass/10"
+         ],
+         "strokes": [
+          "lime/light"
+         ],
+         "strokeWeight": 1,
+         "effect": "Glass"
+        }
+       ]
+      },
+      {
+       "name": "Progress Bar",
+       "type": "INSTANCE",
+       "x": 20,
+       "y": 76,
+       "w": "fill",
+       "h": 8,
+       "component": "Progress Bar / Value=60",
+       "radius": 4,
+       "fills": [
+        "glass/10"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "stats",
+     "type": "FRAME",
+     "x": 16,
+     "y": 446,
+     "w": 361,
+     "h": 110,
+     "layout": {
+      "dir": "row",
+      "gap": 12,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 124.3,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Stat Tile",
+       "type": "INSTANCE",
+       "x": 248.7,
+       "y": 0,
+       "w": "fill",
+       "h": 110,
+       "component": "Stat Tile / Icon=On",
+       "layout": {
+        "dir": "column",
+        "gap": 4,
+        "padding": [
+         16,
+         16,
+         16,
+         16
+        ],
+        "align": "MIN/MIN"
+       },
+       "radius": 24,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    },
+    {
+     "name": "controls",
+     "type": "FRAME",
+     "x": 80.5,
+     "y": 728,
+     "w": 232,
+     "h": 64,
+     "layout": {
+      "dir": "row",
+      "gap": 28,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/CENTER"
+     },
+     "children": [
+      {
+       "name": "Icon Button",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 4,
+       "w": 56,
+       "h": 56,
+       "component": "Icon Button / Style=Glass, Size=L, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Icon Button",
+       "type": "INSTANCE",
+       "x": 84,
+       "y": 0,
+       "w": 64,
+       "h": 64,
+       "component": "Icon Button / Style=Solid, Size=XL, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "text/primary"
+       ],
+       "effect": "Glass"
+      },
+      {
+       "name": "Icon Button",
+       "type": "INSTANCE",
+       "x": 176,
+       "y": 4,
+       "w": 56,
+       "h": 56,
+       "component": "Icon Button / Style=Glass, Size=L, State=Default",
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "CENTER/CENTER"
+       },
+       "radius": 999,
+       "fills": [
+        "glass/06"
+       ],
+       "effect": "Glass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "app": "Fitness – Lime",
+   "name": "Progress",
+   "type": "FRAME",
+   "x": 1419,
+   "y": 0,
+   "w": 393,
+   "h": 852,
+   "radius": 56,
+   "fills": [
+    "bg/base"
+   ],
+   "children": [
+    {
+     "name": "Status Bar",
+     "type": "INSTANCE",
+     "x": 0,
+     "y": 0,
+     "w": 393,
+     "h": 54,
+     "component": "Status Bar"
+    },
+    {
+     "name": "home indicator",
+     "type": "RECTANGLE",
+     "x": 129.5,
+     "y": 839,
+     "w": 134,
+     "h": 5,
+     "radius": 3,
+     "fills": [
+      "text/primary"
+     ]
+    },
+    {
+     "name": "header",
+     "type": "FRAME",
+     "x": 24,
+     "y": 68,
+     "w": 128,
+     "h": 51,
+     "layout": {
+      "dir": "column",
+      "gap": 4,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Your activity",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 70,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "Your activity",
+       "style": "Caption"
+      },
+      {
+       "name": "Progress",
+       "type": "TEXT",
+       "x": 0,
+       "y": 20,
+       "w": 128,
+       "h": 31,
+       "fills": [
+        "text/primary"
+       ],
+       "text": "Progress",
+       "style": "Heading/H1"
+      }
+     ]
+    },
+    {
+     "name": "Icon Button",
+     "type": "INSTANCE",
+     "x": 321,
+     "y": 72,
+     "w": 48,
+     "h": 48,
+     "component": "Icon Button / Style=Glass, Size=M, State=Default",
+     "layout": {
+      "dir": "row",
+      "gap": 0,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "CENTER/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass"
+    },
+    {
+     "name": "Segmented Control",
+     "type": "INSTANCE",
+     "x": 16,
+     "y": 144,
+     "w": 361,
+     "h": 56,
+     "component": "Segmented Control / Items=3, Active=1, Disabled=No",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "MIN/CENTER"
+     },
+     "radius": 28,
+     "fills": [
+      "glass/06"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass"
+    },
+    {
+     "name": "total",
+     "type": "FRAME",
+     "x": 24,
+     "y": 224,
+     "w": 333,
+     "h": 90,
+     "layout": {
+      "dir": "column",
+      "gap": 2,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "children": [
+      {
+       "name": "Burned this week",
+       "type": "TEXT",
+       "x": 0,
+       "y": 0,
+       "w": 97,
+       "h": 16,
+       "fills": [
+        "text/secondary"
+       ],
+       "text": "Burned this week",
+       "style": "Caption"
+      },
+      {
+       "name": "r",
+       "type": "FRAME",
+       "x": 0,
+       "y": 18,
+       "w": 333,
+       "h": 72,
+       "layout": {
+        "dir": "row",
+        "gap": 12,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/CENTER"
+       },
+       "children": [
+        {
+         "name": "3 240",
+         "type": "TEXT",
+         "x": 0,
+         "y": 0,
+         "w": 246,
+         "h": 72,
+         "fills": [
+          "text/primary"
+         ],
+         "text": "3 240",
+         "style": "Numeric/Large"
+        },
+        {
+         "name": "Badge",
+         "type": "INSTANCE",
+         "x": 258,
+         "y": 20,
+         "w": 75,
+         "h": 32,
+         "component": "Badge / Type=Status, Tone=Success",
+         "layout": {
+          "dir": "row",
+          "gap": 12,
+          "padding": [
+           0,
+           20,
+           0,
+           20
+          ],
+          "align": "MIN/CENTER"
+         },
+         "radius": 999,
+         "fills": [
+          "status/success-soft-16",
+          "gradient-linear"
+         ],
+         "strokes": [
+          "status/success-soft-32",
+          "gradient-linear"
+         ],
+         "strokeWeight": 1,
+         "effect": "Glass"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "chart",
+     "type": "FRAME",
+     "x": 16,
+     "y": 334,
+     "w": 361,
+     "h": 188,
+     "layout": {
+      "dir": "column",
+      "gap": 16,
+      "padding": [
+       20,
+       16,
+       20,
+       16
+      ],
+      "align": "MIN/CENTER"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "Bar Chart",
+       "type": "INSTANCE",
+       "x": 16,
+       "y": 20,
+       "w": 329,
+       "h": 148,
+       "component": "Bar Chart",
+       "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "align": "MIN/MAX"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Recent",
+     "type": "TEXT",
+     "x": 24,
+     "y": 550,
+     "w": 68,
+     "h": 22,
+     "fills": [
+      "text/primary"
+     ],
+     "text": "Recent",
+     "style": "Heading/H3"
+    },
+    {
+     "name": "recent",
+     "type": "FRAME",
+     "x": 16,
+     "y": 586,
+     "w": 361,
+     "h": 136,
+     "layout": {
+      "dir": "column",
+      "gap": 0,
+      "padding": [
+       4,
+       0,
+       4,
+       0
+      ],
+      "align": "MIN/MIN"
+     },
+     "radius": 32,
+     "fills": [
+      "glass/06"
+     ],
+     "effect": "Glass",
+     "children": [
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 4,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      },
+      {
+       "name": "List Row",
+       "type": "INSTANCE",
+       "x": 0,
+       "y": 68,
+       "w": "fill",
+       "h": 64,
+       "component": "List Row / Type=Value",
+       "layout": {
+        "dir": "row",
+        "gap": 20,
+        "padding": [
+         0,
+         20,
+         0,
+         20
+        ],
+        "align": "MIN/CENTER"
+       }
+      }
+     ]
+    },
+    {
+     "name": "bottom fade",
+     "type": "RECTANGLE",
+     "x": 0,
+     "y": 702,
+     "w": 393,
+     "h": 150,
+     "fills": [
+      "gradient-linear"
+     ],
+     "gradient": [
+      "#070708 0% @0",
+      "#070708 92% @55",
+      "#070708 100% @100"
+     ]
+    },
+    {
+     "name": "Tab Bar",
+     "type": "INSTANCE",
+     "x": 17.5,
+     "y": 754,
+     "w": 358,
+     "h": 64,
+     "component": "Tab Bar / Active=Item 3",
+     "layout": {
+      "dir": "row",
+      "gap": 4,
+      "padding": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "align": "SPACE_BETWEEN/CENTER"
+     },
+     "radius": 999,
+     "fills": [
+      "glass/10"
+     ],
+     "strokes": [
+      "stroke/hairline"
+     ],
+     "strokeWeight": 1,
+     "effect": "Glass Frost"
+    }
+   ]
+  }
+ ]
+}

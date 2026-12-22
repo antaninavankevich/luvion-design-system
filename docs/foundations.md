@@ -3,7 +3,7 @@
 ## Principles
 
 1. **Universal.** Every name and every text in the system is neutral: Button, Title, Label, Value, Price. Content comes from the product, not from the system.
-2. **Dark and calm.** Background `bg/base` #070708. Light comes from the content (photos, plasma in all 7 hues, the accent), not from borders or drop shadows.
+2. **Dark and calm.** Background `bg/base` #070708. Light comes from the content (photos, plasma in all 7 hues, the accent), not from borders or drop shadows. Glass surfaces carry a 1 px `stroke/hairline` edge, which is part of the glass, not a border.
 3. **Glass, not boxes.** Surfaces are white 4–10 % with the native Figma GLASS effect (16, Frost 42). No strokes on cards.
 4. **One accent.** All emphasis uses `accent/*`; it must work in every hue. Never hard-code a hue inside a component.
 5. **Generous air.** Screen margins 16, card padding 20, groups 24–28 apart. When in doubt, more air.
@@ -16,7 +16,7 @@
 | Background | `bg/base` #070708, `bg/elevated` #111113, `bg/sheet` #151517 | screen, raised areas, sheets |
 | Text | `text/primary` white, `text/secondary` 60 %, `text/tertiary` 40 %, `text/inverse` #070708 | content, meta, captions, text on white |
 | Glass | `glass/04 06 10 20 40 80` | 06 cards and buttons, 10 pressed and selected, 20 tracks and dots |
-| Stroke | `stroke/hairline`, `stroke/strong` | dividers only |
+| Stroke | `stroke/hairline`, `stroke/strong` | `stroke/hairline` (white 10 %) is the 1 px edge of glass surfaces and the divider line; `stroke/strong` for dividers that must read. Never a coloured card outline: the only coloured strokes are the selected state and badges. |
 | Scrim | `scrim/16 40 60` | photo shades, dimming behind sheets |
 | Status | `status/success warning error` + `-soft-16`, `-soft-32` | badges, banners, validation |
 
@@ -114,3 +114,24 @@ Photos from [Unsplash](https://unsplash.com). Dark, low-key, one clear subject. 
 | Tooltip | spring from scale 0.96 |
 | Spinner | 0.9 s per turn, linear |
 | Skeleton | shimmer 1.4 s loop |
+
+## Copy and data
+
+- Time: 24-hour in the UI («19:00», «07:30»), durations as «45 min», «1:32» for a lap or a track time, «12:48» for a timer.
+- Numbers: a thin gap for thousands («3 240», «10 000»), a decimal point («6.4»), a space before units («6.4 km», «45 %», «22°» without a space for degrees).
+- Dates: «Monday, 22 December»; short «22 Dec». Week ranges «21–27 December».
+- Separators in one line: «–» or a comma («19:30 – 30 min»), never «·».
+- Never shorten a value to fit; pick another size, variant or wording (T4). The only «…» allowed is a live status that is still in progress («Listening…»).
+- Glyph count for the big number (T2, T5): every character counts, digits, «:», «.», «°», «%» and the thousands gap. «3 240» is 5 glyphs, «12:48» is 5, «22°» is 3.
+- A unit next to the big number sits on its baseline in Body/Default `text/secondary`; it does not count as a glyph.
+
+## Fonts
+
+Unbounded (400) for display, headings and numbers; Manrope (400, 500, 600) for body, labels and buttons. Both are free on Google Fonts:
+
+```html
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+```
+
+Overline is set in capitals: apply `text-transform: uppercase` (`--lv-case-overline` in the CSS).
+

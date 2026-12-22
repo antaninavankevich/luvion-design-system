@@ -31,19 +31,20 @@ Frame 393×852, `bg/base`, corner 56 in presentations, clip content.
 | Zone | Position |
 |---|---|
 | Status bar | top, full width |
-| Header | x 24, y 68: Caption (date or context, text/secondary) over Heading/H1 title; a Glass M icon button on the right |
+| Header | top-level: x 24, y 68, Caption (date or context, text/secondary) over Heading/H1 title, a Glass M icon button on the right. Detail and in-progress: back and action icon buttons at y 60, title in the content (docs/patterns.md) |
 | Main reading | right under the header: one big number (Numeric/Hero or Large) or a Gauge L with a soft accent glow behind it |
 | Supporting row | Stat Tiles in a row, gap 12, equal widths |
 | Content | Section title Heading/H3, then cards or list rows in glass cards radius 32 |
 | Bottom | Tab Bar floating 34 above the bottom with a fade behind it, or one Primary Button L full width (361) on detail screens |
-| Home indicator | 13 from the bottom |
+| Home indicator | the component, y 839 (bottom edge 8 above the screen bottom) |
 
 Margins 16 for cards, 24 for text. Gaps: 12 inside groups, 24–28 between groups. Nothing may sit under the tab bar.
 
 ## 5. Use only the system
 
 - Instances only. Swap icons (Lucide) and text through properties.
-- Missing piece? Add it to the system first with a neutral name, check its group by export, then use it.
+- Missing piece? Add it to the system first with a neutral name (a row in docs/components.md, then `python scripts/build_ai.py`), check its group by export, then use it.
+- Recurring layouts (header, main reading, photo hero, photo card, bottom fade) are in docs/patterns.md with measurements.
 - Selected state is always glass/10 + accent/light stroke and text.
 - One accent moment per area: the active chip, the current bar, the gauge arc, the main button.
 

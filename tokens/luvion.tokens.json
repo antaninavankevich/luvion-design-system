@@ -902,7 +902,7 @@
           "type": "DROP_SHADOW",
           "visible": true,
           "radius": 32,
-          "color": "#2F8BFF52",
+          "color": "{color.accent.soft-32}",
           "offset": {
             "x": 0,
             "y": 8
@@ -930,7 +930,7 @@
           "type": "DROP_SHADOW",
           "visible": true,
           "radius": 44,
-          "color": "#1F6FFFB2",
+          "color": "{color.accent.halo}",
           "offset": {
             "x": 0,
             "y": 16
@@ -943,7 +943,7 @@
           "type": "DROP_SHADOW",
           "visible": true,
           "radius": 10,
-          "color": "#1F6FFF66",
+          "color": "{color.accent.ember}",
           "offset": {
             "x": 0,
             "y": 3
@@ -956,7 +956,7 @@
           "type": "INNER_SHADOW",
           "visible": true,
           "radius": 16,
-          "color": "#1F6FFFB2",
+          "color": "{color.accent.halo}",
           "offset": {
             "x": 0,
             "y": -8
@@ -986,7 +986,8 @@
           "lightIntensity": 0.5,
           "dispersion": 0.30000001192092896
         }
-      ]
+      ],
+      "$description": "Dark glass with an accent rim light: outer halo, lower inner glow, top highlight, Figma Glass. Pair with fill Rim Glass and stroke Rim Stroke."
     },
     "shadow": {
       "float": {
@@ -1047,7 +1048,7 @@
             "type": "DROP_SHADOW",
             "visible": true,
             "radius": 32,
-            "color": "#2F8BFF52",
+            "color": "{color.accent.soft-32}",
             "offset": {
               "x": 0,
               "y": 8
@@ -1065,7 +1066,7 @@
             "type": "DROP_SHADOW",
             "visible": true,
             "radius": 60,
-            "color": "#2F8BFF52",
+            "color": "{color.accent.soft-32}",
             "offset": {
               "x": 0,
               "y": 0
