@@ -1,0 +1,65 @@
+# Screen recipe: how to design a new app with Luvion
+
+This is the workflow behind the three example apps (Smart home – Amber, E-commerce – Mono, Fitness – Lime). Follow it step by step and a new app comes out at the same level.
+
+## 1. Choose the hue by the niche
+
+| Niche | Hue |
+|---|---|
+| Home, food, comfort | amber |
+| Fashion, premium, editorial | mono |
+| Sport, energy, activity | lime |
+| Health, finance | mint |
+| Social, dating, lifestyle | coral |
+| Creative, education | violet |
+| Anything else | blue |
+
+## 2. Plan four screens that tell one story
+
+A case is four screens in one row: the entry (overview), a detail, the action in progress, the result. Examples: Home → Room → Device → Scenes; Shop → Product → Bag → Order placed; Today → Workout → Active → Progress.
+
+## 3. Find the photos
+
+- [Unsplash](https://unsplash.com), dark and low-key, one clear subject, matching the hue's mood.
+- 1 hero photo per screen at most. Always under a `bg/base` gradient shade where text sits on it.
+- On mono and lime: desaturate photos (saturation −100) so the accent is the only colour.
+
+## 4. Lay out the screen
+
+Frame 393×852, `bg/base`, corner 56 in presentations, clip content.
+
+| Zone | Position |
+|---|---|
+| Status bar | top, full width |
+| Header | x 24, y 68: Caption (date or context, text/secondary) over Heading/H1 title; a Glass M icon button on the right |
+| Main reading | right under the header: one big number (Numeric/Hero or Large) or a Gauge L with a soft accent glow behind it |
+| Supporting row | Stat Tiles in a row, gap 12, equal widths |
+| Content | Section title Heading/H3, then cards or list rows in glass cards radius 32 |
+| Bottom | Tab Bar floating 34 above the bottom with a fade behind it, or one Primary Button L full width (361) on detail screens |
+| Home indicator | 13 from the bottom |
+
+Margins 16 for cards, 24 for text. Gaps: 12 inside groups, 24–28 between groups. Nothing may sit under the tab bar.
+
+## 5. Use only the system
+
+- Instances only. Swap icons (Lucide) and text through properties.
+- Missing piece? Add it to the system first with a neutral name, check its group by export, then use it.
+- Selected state is always glass/10 + accent/light stroke and text.
+- One accent moment per area: the active chip, the current bar, the gauge arc, the main button.
+
+## 6. Numbers
+
+- One big number per screen, the main reading only. Cards and tiles use Heading/H1–H3.
+- Size follows glyph count (see foundations). Values always in full, no ellipsis.
+
+## 7. Apply the hue
+
+Rebind `accent/*` → `<hue>/*` on the four screens (fills, strokes, gradient stops, effects). Nothing else changes.
+
+## 8. Check
+
+Export the section and look for: overlaps with the tab bar or fade, text touching edges or rings, broken auto layout, wrong icons, photos without a shade, more than one big number. Fix in the system, not on the screen.
+
+## 9. Credit
+
+Section head: «Example screens built from Luvion components in the <hue> accent. Photos: Unsplash.» Icons: Lucide.

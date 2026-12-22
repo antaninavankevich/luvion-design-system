@@ -1,0 +1,20 @@
+# Luvion by Tonya Vankevich
+
+> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, 56 components, springs. Built in Figma, exported to tokens. Icons: Lucide. Photos: Unsplash.
+
+## Start here
+- [AGENTS.md](AGENTS.md): binding rules and output checklist for AI agents
+- [ai/rules.md](ai/rules.md): rules with IDs for validation
+- [ai/components.json](ai/components.json): component manifest (variants, properties, rules)
+
+## Tokens
+- [tokens/luvion.tokens.json](tokens/luvion.tokens.json): DTCG tokens (colour, palette, typography, space, radius, effects)
+- [tokens/luvion.css](tokens/luvion.css): CSS custom properties, theme via data-hue
+
+## Docs
+- [docs/foundations.md](docs/foundations.md): colour, type, numbers, glass, motion
+- [docs/components.md](docs/components.md): components with reasons
+- [docs/screen-recipe.md](docs/screen-recipe.md): workflow for a new app
+
+## Reference
+- [assets/screens](assets/screens): Smart home (amber), E-commerce (mono), Fitness (lime)

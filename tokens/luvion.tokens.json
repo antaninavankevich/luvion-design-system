@@ -1,0 +1,1081 @@
+{
+  "$description": "Luvion by Tonya Vankevich – universal dark mobile design system. Generated from Figma.",
+  "color": {
+    "bg": {
+      "base": {
+        "$type": "color",
+        "$value": "#070708"
+      },
+      "elevated": {
+        "$type": "color",
+        "$value": "#111113"
+      },
+      "sheet": {
+        "$type": "color",
+        "$value": "#151517"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#FFFFFF99"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#FFFFFF66"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "#070708"
+      }
+    },
+    "glass": {
+      "04": {
+        "$type": "color",
+        "$value": "#FFFFFF0A"
+      },
+      "06": {
+        "$type": "color",
+        "$value": "#FFFFFF0F"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#FFFFFF1A"
+      },
+      "20": {
+        "$type": "color",
+        "$value": "#FFFFFF33"
+      },
+      "40": {
+        "$type": "color",
+        "$value": "#FFFFFF66"
+      },
+      "80": {
+        "$type": "color",
+        "$value": "#FFFFFFCC"
+      }
+    },
+    "stroke": {
+      "hairline": {
+        "$type": "color",
+        "$value": "#FFFFFF1A"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#FFFFFF33"
+      }
+    },
+    "scrim": {
+      "40": {
+        "$type": "color",
+        "$value": "#0A0A0A66"
+      },
+      "60": {
+        "$type": "color",
+        "$value": "#0A0A0A99"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#00000029"
+      }
+    },
+    "status": {
+      "error": {
+        "$type": "color",
+        "$value": "#FF9D9D"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#8FE3A8"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#FFC96B"
+      },
+      "success-soft-16": {
+        "$type": "color",
+        "$value": "#8FE3A829"
+      },
+      "success-soft-32": {
+        "$type": "color",
+        "$value": "#8FE3A852"
+      },
+      "warning-soft-16": {
+        "$type": "color",
+        "$value": "#FFC96B29"
+      },
+      "warning-soft-32": {
+        "$type": "color",
+        "$value": "#FFC96B52"
+      },
+      "error-soft-16": {
+        "$type": "color",
+        "$value": "#FF9D9D29"
+      },
+      "error-soft-32": {
+        "$type": "color",
+        "$value": "#FF9D9D52"
+      }
+    },
+    "accent": {
+      "base": {
+        "$type": "color",
+        "$value": "{palette.blue.base}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{palette.blue.light}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "{palette.blue.deep}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "{palette.blue.glow}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{palette.blue.on}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "{palette.blue.pair}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "{palette.blue.soft-16}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "{palette.blue.soft-32}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "{palette.blue.rim}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "{palette.blue.halo}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "{palette.blue.ember}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "{palette.blue.msg-from}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "{palette.blue.msg-to}",
+        "$description": "Swap the hue by pointing accent/* at another palette."
+      }
+    }
+  },
+  "radius": {
+    "xs": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "44px"
+    },
+    "pill": {
+      "$type": "dimension",
+      "$value": "999px"
+    }
+  },
+  "space": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "64px"
+    }
+  },
+  "palette": {
+    "blue": {
+      "base": {
+        "$type": "color",
+        "$value": "#2F8BFF"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#9CCBFF"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#061E46"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#1F6FFF"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#2F8BFF29"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#2F8BFF52"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#9CCBFF"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#1F6FFFB2"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#1F6FFF66"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#5585D2"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#778CE0"
+      }
+    },
+    "violet": {
+      "base": {
+        "$type": "color",
+        "$value": "#8A38F5"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#D4BAFF"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#2A0E5C"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#7520FC"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#8A38F529"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#8A38F552"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#D4BAFF"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#7520FCB2"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#7520FC66"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#8C65CC"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#A791CC"
+      }
+    },
+    "lime": {
+      "base": {
+        "$type": "color",
+        "$value": "#C6F53F"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#E5F974"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#2F3D06"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#9CC21F"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#0A0A0A"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#BC82F9"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#C6F53F29"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#C6F53F52"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#E5F974"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#9CC21FB2"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#9CC21F66"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#28984E"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#7BCC72"
+      }
+    },
+    "mint": {
+      "base": {
+        "$type": "color",
+        "$value": "#22D3A6"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#A6F5DE"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#063A2E"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#12B08A"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#04140F"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#22D3A629"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#22D3A652"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#A6F5DE"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#12B08AB2"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#12B08A66"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#27948B"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#34B3AB"
+      }
+    },
+    "coral": {
+      "base": {
+        "$type": "color",
+        "$value": "#FF5C7A"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#FFB3C0"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#560C1B"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#E03A5A"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#FF5C7A29"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#FF5C7A52"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#FFB3C0"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#E03A5AB2"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#E03A5A66"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#C8404A"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#E8787C"
+      }
+    },
+    "amber": {
+      "base": {
+        "$type": "color",
+        "$value": "#F5A65B"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#FBC892"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#3A2210"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#E8883A"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#1A0F05"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#F5A65B29"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#F5A65B52"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#FBC892"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#E8883AB2"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#E8883A66"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#B86B2E"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#E89A55"
+      }
+    },
+    "mono": {
+      "base": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#1C1C20"
+      },
+      "glow": {
+        "$type": "color",
+        "$value": "#C9C9D1"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "#0A0A0A"
+      },
+      "pair": {
+        "$type": "color",
+        "$value": "#8E8E96"
+      },
+      "soft-16": {
+        "$type": "color",
+        "$value": "#FFFFFF29"
+      },
+      "soft-32": {
+        "$type": "color",
+        "$value": "#FFFFFF52"
+      },
+      "rim": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "#E6E6EC8C"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#FFFFFF40"
+      },
+      "msg-from": {
+        "$type": "color",
+        "$value": "#3A3A40"
+      },
+      "msg-to": {
+        "$type": "color",
+        "$value": "#5C5C64"
+      }
+    }
+  },
+  "typography": {
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Manrope",
+        "fontWeight": 500,
+        "fontSize": "12px",
+        "lineHeight": "130%",
+        "letterSpacing": "0px"
+      }
+    },
+    "footnote": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Manrope",
+        "fontWeight": 500,
+        "fontSize": "10px",
+        "lineHeight": "120%",
+        "letterSpacing": "0.2px"
+      }
+    },
+    "overline": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Manrope",
+        "fontWeight": 600,
+        "fontSize": "11px",
+        "lineHeight": "120%",
+        "letterSpacing": "1.2px"
+      }
+    },
+    "display": {
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "34px",
+          "lineHeight": "120%",
+          "letterSpacing": "-0.5px"
+        }
+      },
+      "default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "28px",
+          "lineHeight": "125%",
+          "letterSpacing": "-0.3px"
+        }
+      }
+    },
+    "heading": {
+      "h1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "24px",
+          "lineHeight": "130%",
+          "letterSpacing": "-0.2px"
+        }
+      },
+      "h2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "20px",
+          "lineHeight": "130%",
+          "letterSpacing": "0px"
+        }
+      },
+      "h3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "16px",
+          "lineHeight": "135%",
+          "letterSpacing": "0px"
+        }
+      }
+    },
+    "label": {
+      "accent": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "14px",
+          "lineHeight": "125%",
+          "letterSpacing": "0px"
+        }
+      },
+      "md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 500,
+          "fontSize": "14px",
+          "lineHeight": "125%",
+          "letterSpacing": "0px"
+        }
+      },
+      "sm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 500,
+          "fontSize": "12px",
+          "lineHeight": "115%",
+          "letterSpacing": "0.1px"
+        }
+      }
+    },
+    "body": {
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 400,
+          "fontSize": "20px",
+          "lineHeight": "145%",
+          "letterSpacing": "0px"
+        }
+      },
+      "default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 400,
+          "fontSize": "16px",
+          "lineHeight": "145%",
+          "letterSpacing": "0px"
+        }
+      },
+      "medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 500,
+          "fontSize": "16px",
+          "lineHeight": "145%",
+          "letterSpacing": "0px"
+        }
+      },
+      "small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 400,
+          "fontSize": "14px",
+          "lineHeight": "140%",
+          "letterSpacing": "0px"
+        }
+      }
+    },
+    "title": {
+      "row": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 600,
+          "fontSize": "17px",
+          "lineHeight": "130%",
+          "letterSpacing": "0px"
+        }
+      }
+    },
+    "button": {
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 600,
+          "fontSize": "17px",
+          "lineHeight": "120%",
+          "letterSpacing": "0px"
+        }
+      },
+      "default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 500,
+          "fontSize": "16px",
+          "lineHeight": "120%",
+          "letterSpacing": "0px"
+        }
+      },
+      "small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Manrope",
+          "fontWeight": 500,
+          "fontSize": "14px",
+          "lineHeight": "120%",
+          "letterSpacing": "0px"
+        }
+      }
+    },
+    "numeric": {
+      "hero": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "88px",
+          "lineHeight": "100%",
+          "letterSpacing": "-3.5px"
+        },
+        "$description": "Unbounded 88 – the main reading of a screen, up to 5 glyphs (12:48, 22°) on a 393 screen. One per screen."
+      },
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "72px",
+          "lineHeight": "100%",
+          "letterSpacing": "-2.5px"
+        },
+        "$description": "Unbounded 72 – the main reading, up to 6 glyphs full width (3 240), up to 3 glyphs inside a Gauge L (72%)."
+      },
+      "medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Unbounded",
+          "fontWeight": 400,
+          "fontSize": "48px",
+          "lineHeight": "100%",
+          "letterSpacing": "-1.5px"
+        },
+        "$description": "Unbounded 48 – values of 4–6 glyphs inside a Gauge L (7 420). Not for cards."
+      }
+    }
+  },
+  "effect": {
+    "glass": {
+      "$type": "figma-effect",
+      "$value": [
+        {
+          "type": "GLASS",
+          "visible": true,
+          "radius": 16,
+          "refraction": 0.800000011920929,
+          "depth": 12,
+          "lightAngle": -45,
+          "lightIntensity": 0.5,
+          "dispersion": 0.30000001192092896
+        }
+      ]
+    },
+    "glass-frost": {
+      "$type": "figma-effect",
+      "$value": [
+        {
+          "type": "GLASS",
+          "visible": true,
+          "radius": 42,
+          "refraction": 0.800000011920929,
+          "depth": 20,
+          "lightAngle": -45,
+          "lightIntensity": 0.5,
+          "dispersion": 0.30000001192092896
+        }
+      ]
+    },
+    "glass-glow": {
+      "$type": "figma-effect",
+      "$value": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 32,
+          "color": "#2F8BFF52",
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": true
+        },
+        {
+          "type": "GLASS",
+          "visible": true,
+          "radius": 16,
+          "refraction": 0.800000011920929,
+          "depth": 12,
+          "lightAngle": -45,
+          "lightIntensity": 0.5,
+          "dispersion": 0.30000001192092896
+        }
+      ]
+    },
+    "rim-light": {
+      "$type": "figma-effect",
+      "$value": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 44,
+          "color": "#1F6FFFB2",
+          "offset": {
+            "x": 0,
+            "y": 16
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": true
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 10,
+          "color": "#1F6FFF66",
+          "offset": {
+            "x": 0,
+            "y": 3
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": true
+        },
+        {
+          "type": "INNER_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "color": "#1F6FFFB2",
+          "offset": {
+            "x": 0,
+            "y": -8
+          },
+          "spread": 0,
+          "blendMode": "NORMAL"
+        },
+        {
+          "type": "INNER_SHADOW",
+          "visible": true,
+          "radius": 3,
+          "color": "#FFFFFF1F",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": 0,
+          "blendMode": "NORMAL"
+        },
+        {
+          "type": "GLASS",
+          "visible": true,
+          "radius": 16,
+          "refraction": 0.800000011920929,
+          "depth": 12,
+          "lightAngle": -45,
+          "lightIntensity": 0.5,
+          "dispersion": 0.30000001192092896
+        }
+      ]
+    },
+    "shadow": {
+      "float": {
+        "$type": "figma-effect",
+        "$value": [
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 40,
+            "color": "#00000073",
+            "offset": {
+              "x": 0,
+              "y": 16
+            },
+            "spread": -8,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": true
+          }
+        ]
+      },
+      "thumb": {
+        "$type": "figma-effect",
+        "$value": [
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 6,
+            "color": "#00000047",
+            "offset": {
+              "x": 0,
+              "y": 2
+            },
+            "spread": 0,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": true
+          },
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 16,
+            "color": "#0000001F",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "spread": 0,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": true
+          }
+        ]
+      }
+    },
+    "glow": {
+      "accent": {
+        "$type": "figma-effect",
+        "$value": [
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 32,
+            "color": "#2F8BFF52",
+            "offset": {
+              "x": 0,
+              "y": 8
+            },
+            "spread": 0,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": true
+          }
+        ]
+      },
+      "soft": {
+        "$type": "figma-effect",
+        "$value": [
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 60,
+            "color": "#2F8BFF52",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "spread": 0,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": true
+          }
+        ]
+      }
+    }
+  }
+}

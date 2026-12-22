@@ -1,0 +1,665 @@
+{
+  "system": "Luvion by Tonya Vankevich",
+  "platform": "mobile, 393×852, dark",
+  "tokens": "tokens/luvion.tokens.json",
+  "rules": "ai/rules.md",
+  "theming": "components use accent/* only; set the hue by pointing accent/* at palette.<hue>",
+  "hues": [
+    "blue",
+    "violet",
+    "lime",
+    "mint",
+    "coral",
+    "amber",
+    "mono"
+  ],
+  "icons": "Lucide, stroke 1.75",
+  "photos": "Unsplash",
+  "components": [
+    {
+      "name": "Button",
+      "category": "Actions",
+      "variants": {
+        "Variant": [
+          "Primary",
+          "Secondary",
+          "Text",
+          "Gradient"
+        ],
+        "Size": [
+          "L 56",
+          "M 48",
+          "S 40"
+        ],
+        "State": [
+          "Default",
+          "Pressed",
+          "Disabled"
+        ]
+      },
+      "properties": [
+        "Label",
+        "Leading icon"
+      ],
+      "rules": "White Primary pill on Glass for the main action, Gradient for hero moments, Secondary glass 6 %, Text. Press = accent/light. No borders, no drop glow."
+    },
+    {
+      "name": "Icon Button",
+      "category": "Actions",
+      "variants": {
+        "Style": [
+          "Glass",
+          "Solid",
+          "Ghost"
+        ],
+        "Size": [
+          "XL 64",
+          "L 56",
+          "M 48",
+          "S 40"
+        ],
+        "State": [
+          "Default",
+          "Pressed"
+        ]
+      },
+      "properties": [],
+      "rules": "Round. Glass = white 6 % + Glass. Solid = white with a dark glyph, the main control (send, record, play, pause). Icons 24 / 24 / 20 / 16."
+    },
+    {
+      "name": "FAB",
+      "category": "Actions",
+      "variants": {
+        "Type": [
+          "Round",
+          "Extended"
+        ]
+      },
+      "properties": [],
+      "rules": "The one main action of a screen, above the tab bar."
+    },
+    {
+      "name": "Toolbar",
+      "category": "Actions",
+      "variants": {},
+      "properties": [],
+      "rules": "Floating frost pill with icon buttons 48, main action on the right in white."
+    },
+    {
+      "name": "Context Menu",
+      "category": "Actions",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost card radius 24, rows 48, destructive in status/error, opens from the touch point on a spring."
+    },
+    {
+      "name": "Swipe Actions",
+      "category": "Actions",
+      "variants": {},
+      "properties": [],
+      "rules": "Row slides on a spring and reveals round actions."
+    },
+    {
+      "name": "Text Field",
+      "category": "Inputs",
+      "variants": {
+        "State": [
+          "Default",
+          "Focused",
+          "Filled",
+          "Error",
+          "Disabled"
+        ]
+      },
+      "properties": [],
+      "rules": "Pill 56, glass, icon 20 left, no label. Focus = white 10 % + 1 px accent stroke."
+    },
+    {
+      "name": "Search",
+      "category": "Inputs",
+      "variants": {},
+      "properties": [],
+      "rules": "Pill field with a search icon; stretches to the container."
+    },
+    {
+      "name": "Code Input",
+      "category": "Inputs",
+      "variants": {
+        "State": [
+          "Default",
+          "Error"
+        ]
+      },
+      "properties": [],
+      "rules": "Cells 48×56 radius 16."
+    },
+    {
+      "name": "Token Field",
+      "category": "Inputs",
+      "variants": {},
+      "properties": [],
+      "rules": "Glass field radius 24 with removable chips."
+    },
+    {
+      "name": "Chat Input",
+      "category": "Inputs",
+      "variants": {
+        "State": [
+          "Typing",
+          "Default",
+          "Recording"
+        ]
+      },
+      "properties": [],
+      "rules": "Glass pill 56, action button inside on the right."
+    },
+    {
+      "name": "Message",
+      "category": "Inputs",
+      "variants": {
+        "Type": [
+          "In",
+          "Out",
+          "Typing"
+        ]
+      },
+      "properties": [],
+      "rules": "Radius 32 with a 4 px tail; outgoing in the accent message gradient."
+    },
+    {
+      "name": "Chip",
+      "category": "Selection",
+      "variants": {
+        "State": [
+          "Default",
+          "Selected",
+          "Pressed",
+          "Disabled"
+        ]
+      },
+      "properties": [
+        "Icon"
+      ],
+      "rules": "Filters, sizes, categories. Selected = glass/10 + 1 px accent/light stroke + accent/light text."
+    },
+    {
+      "name": "Segmented Control",
+      "category": "Selection",
+      "variants": {
+        "Items": [
+          "2",
+          "3"
+        ]
+      },
+      "properties": [
+        "Active",
+        "Disabled"
+      ],
+      "rules": "Track 56, thumb 44, segments share the width, stretches to any width."
+    },
+    {
+      "name": "Toggle",
+      "category": "Selection",
+      "variants": {
+        "On": [
+          "No",
+          "Yes"
+        ],
+        "Disabled": [
+          "No",
+          "Yes"
+        ]
+      },
+      "properties": [],
+      "rules": "On = accent gradient."
+    },
+    {
+      "name": "Checkbox",
+      "category": "Selection",
+      "variants": {
+        "Checked": [
+          "No",
+          "Yes"
+        ],
+        "Disabled": [
+          "No",
+          "Yes"
+        ]
+      },
+      "properties": [],
+      "rules": "Square 24 radius 8, checked = accent/base with an accent/on check."
+    },
+    {
+      "name": "Radio",
+      "category": "Selection",
+      "variants": {
+        "Selected": [
+          "No",
+          "Yes"
+        ],
+        "Disabled": [
+          "No",
+          "Yes"
+        ]
+      },
+      "properties": [],
+      "rules": "Round 24, selected = accent ring with a dot."
+    },
+    {
+      "name": "Slider",
+      "category": "Selection",
+      "variants": {
+        "Value": [
+          "30",
+          "70"
+        ]
+      },
+      "properties": [],
+      "rules": "Glass track, gradient fill, knob with a soft halo."
+    },
+    {
+      "name": "Stepper",
+      "category": "Selection",
+      "variants": {
+        "State": [
+          "Default",
+          "Min",
+          "Max"
+        ]
+      },
+      "properties": [],
+      "rules": "Glass pill 48. At a limit the button fades to text/tertiary."
+    },
+    {
+      "name": "Swatch",
+      "category": "Selection",
+      "variants": {
+        "Selected": [
+          "No",
+          "Yes"
+        ]
+      },
+      "properties": [],
+      "rules": "Dot 28 in a 40 ring; selected ring 1.5 px accent/light. Override Color per product."
+    },
+    {
+      "name": "Dropdown",
+      "category": "Selection",
+      "variants": {
+        "State": [
+          "Closed",
+          "Open"
+        ]
+      },
+      "properties": [],
+      "rules": "Glass trigger 56, frost menu."
+    },
+    {
+      "name": "Picker",
+      "category": "Selection",
+      "variants": {
+        "Type": [
+          "Date",
+          "Time",
+          "List"
+        ]
+      },
+      "properties": [],
+      "rules": "Wheel. Selected row on a glass/10 band with a 1 px accent/light stroke and accent/light text; snaps on a spring."
+    },
+    {
+      "name": "Rating",
+      "category": "Selection",
+      "variants": {
+        "Value": [
+          "0",
+          "3",
+          "5"
+        ]
+      },
+      "properties": [],
+      "rules": "Stars 24, filled in accent/light."
+    },
+    {
+      "name": "Status Bar + home indicator",
+      "category": "Navigation",
+      "variants": {},
+      "properties": [],
+      "rules": "On every screen, never themed."
+    },
+    {
+      "name": "Nav Bar",
+      "category": "Navigation",
+      "variants": {
+        "Type": [
+          "Large",
+          "Compact"
+        ]
+      },
+      "properties": [],
+      "rules": "Large title on top-level screens, compact inside."
+    },
+    {
+      "name": "Tab Bar",
+      "category": "Navigation",
+      "variants": {
+        "Active": [
+          "Item 1",
+          "Item 2",
+          "Item 3",
+          "Item 4"
+        ]
+      },
+      "properties": [],
+      "rules": "Floating glass pill 34 above the bottom. Active item = white pill with label, icon in text/inverse. Swap icons and labels per product."
+    },
+    {
+      "name": "Tabs",
+      "category": "Navigation",
+      "variants": {
+        "Active": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "properties": [],
+      "rules": "Top tabs with a short accent bar."
+    },
+    {
+      "name": "Section Header",
+      "category": "Navigation",
+      "variants": {
+        "Style": [
+          "Overline",
+          "Title"
+        ]
+      },
+      "properties": [],
+      "rules": "Optional text action on the right."
+    },
+    {
+      "name": "Divider",
+      "category": "Navigation",
+      "variants": {
+        "Inset": [
+          "No",
+          "Yes"
+        ]
+      },
+      "properties": [],
+      "rules": "1 px hairline, stretches to its container, inset 20 in lists."
+    },
+    {
+      "name": "Carousel",
+      "category": "Navigation",
+      "variants": {},
+      "properties": [],
+      "rules": "Cards with page dots, next card peeks 16 px."
+    },
+    {
+      "name": "Gauge",
+      "category": "Feedback",
+      "variants": {
+        "Type": [
+          "Ring",
+          "Half"
+        ],
+        "Size": [
+          "M 140",
+          "L 280"
+        ],
+        "Length": [
+          "Short",
+          "Long"
+        ]
+      },
+      "properties": [],
+      "rules": "Round-cap arcs 7 (M) / 12 (L) on a glass/10 track. Short ≤3 glyphs: L Numeric/Large 72, M H1. Long 4–6 glyphs: L Numeric/Medium 48, M H2. Value always in full, safe inset 44 / 28 / 18."
+    },
+    {
+      "name": "Badge",
+      "category": "Feedback",
+      "variants": {
+        "Type": [
+          "Status",
+          "Counter"
+        ],
+        "Tone": [
+          "Accent",
+          "Neutral",
+          "Success",
+          "Warning",
+          "Error"
+        ]
+      },
+      "properties": [],
+      "rules": "Tinted glass pill 32; counters are solid."
+    },
+    {
+      "name": "Progress Bar",
+      "category": "Feedback",
+      "variants": {
+        "Value": [
+          "25",
+          "60",
+          "100"
+        ]
+      },
+      "properties": [],
+      "rules": "Glass track, accent fill."
+    },
+    {
+      "name": "Spinner",
+      "category": "Feedback",
+      "variants": {
+        "Size": [
+          "S",
+          "M",
+          "L"
+        ]
+      },
+      "properties": [],
+      "rules": "Accent arc on a glass ring, 0.9 s linear."
+    },
+    {
+      "name": "Skeleton",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Loading and position."
+    },
+    {
+      "name": "Pull to Refresh",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Loading and position."
+    },
+    {
+      "name": "Page Dots",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Loading and position."
+    },
+    {
+      "name": "Tooltip",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost glass messages; enter on springs."
+    },
+    {
+      "name": "Toast",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost glass messages; enter on springs."
+    },
+    {
+      "name": "Snackbar",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost glass messages; enter on springs."
+    },
+    {
+      "name": "Banner",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost glass messages; enter on springs."
+    },
+    {
+      "name": "Notification",
+      "category": "Feedback",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost glass messages; enter on springs."
+    },
+    {
+      "name": "Bottom Sheet",
+      "category": "Overlays",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost glass, radius 44 on top, scrim/60 + blur 20 behind."
+    },
+    {
+      "name": "Action Sheet",
+      "category": "Overlays",
+      "variants": {},
+      "properties": [],
+      "rules": "Frost card radius 32, rows 56, Cancel on its own pill."
+    },
+    {
+      "name": "Share Sheet",
+      "category": "Overlays",
+      "variants": {},
+      "properties": [],
+      "rules": "Contacts row, app tiles, actions as list rows."
+    },
+    {
+      "name": "Dialog",
+      "category": "Overlays",
+      "variants": {},
+      "properties": [],
+      "rules": "Centered frost card, halo behind the icon, main action on the right."
+    },
+    {
+      "name": "List Row",
+      "category": "Content",
+      "variants": {
+        "Type": [
+          "Navigation",
+          "Toggle",
+          "Value"
+        ]
+      },
+      "properties": [],
+      "rules": "64 tall, icon in a glass tile. Group rows in a glass card radius 32."
+    },
+    {
+      "name": "Card",
+      "category": "Content",
+      "variants": {
+        "Type": [
+          "Plasma",
+          "Glass",
+          "Stat"
+        ]
+      },
+      "properties": [],
+      "rules": "Plasma = hero of a screen, Glass = secondary. Radius 32."
+    },
+    {
+      "name": "Stat Tile",
+      "category": "Content",
+      "variants": {
+        "Icon": [
+          "Off",
+          "On"
+        ]
+      },
+      "properties": [
+        "Value",
+        "Label"
+      ],
+      "rules": "Value Heading/H3, label Caption. Radius 24, padding 16. In a row with gap 12, equal widths."
+    },
+    {
+      "name": "Product Card",
+      "category": "Content",
+      "variants": {
+        "Favorite": [
+          "No",
+          "Yes"
+        ]
+      },
+      "properties": [
+        "Title",
+        "Caption",
+        "Price"
+      ],
+      "rules": "Image 172×216 radius 28 with a glass heart. Two per row, gap 12."
+    },
+    {
+      "name": "Cart Item",
+      "category": "Content",
+      "variants": {},
+      "properties": [
+        "Title",
+        "Caption",
+        "Price"
+      ],
+      "rules": "Glass row radius 28, image 72, quantity pill."
+    },
+    {
+      "name": "Bar Chart",
+      "category": "Content",
+      "variants": {},
+      "properties": [],
+      "rules": "7 columns, bar 24 radius 12, current in accent/base; set each Bar height 8–120."
+    },
+    {
+      "name": "Avatar",
+      "category": "Content",
+      "variants": {
+        "Size": [
+          "xs 32",
+          "sm 40",
+          "md 48",
+          "lg 64"
+        ]
+      },
+      "properties": [],
+      "rules": "Soft white gradient with a user placeholder, photo fills the circle."
+    },
+    {
+      "name": "Accordion",
+      "category": "Content",
+      "variants": {
+        "State": [
+          "Collapsed",
+          "Expanded"
+        ]
+      },
+      "properties": [],
+      "rules": "Glass card radius 24, title row 64, chevron turns on a spring."
+    },
+    {
+      "name": "Search Results",
+      "category": "Content",
+      "variants": {},
+      "properties": [],
+      "rules": "Search field, recent queries as chips, results as rows; the match highlighted in accent/light."
+    },
+    {
+      "name": "Calendar Week",
+      "category": "Content",
+      "variants": {},
+      "properties": [],
+      "rules": "Week strip of day pills, today with a 1 px accent stroke; month grid with an accent/light active date."
+    }
+  ]
+}
