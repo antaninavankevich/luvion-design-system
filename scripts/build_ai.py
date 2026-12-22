@@ -5,6 +5,11 @@ Sources:
   categories, component properties, variants and their measured spec.
 - docs/components.md             : the human rules for each component. This is the file to edit by hand;
   ai/components.json is generated and is overwritten on every build.
+- specs/<Component>.json         : optional hand-written spec for a component that exists only in code
+  (rule K3). Same shape as a Figma component: {"properties": {...}, "variants": [...]}.
+
+A row in docs/components.md with no Figma spec is NOT dropped: it is added with "source": "code", using
+specs/<Component>.json when present, and the build prints it so the author can add it to Figma later.
 
 Run: python scripts/build_ai.py
 """
@@ -17,14 +22,19 @@ md = (ROOT / "docs" / "components.md").read_text(encoding="utf-8")
 figma = json.loads((ROOT / "tokens" / "figma-components.json").read_text(encoding="utf-8"))["components"]
 
 # rules per component name from the markdown tables (last column)
-rules, order = {}, []
+rules, order, category_of = {}, [], {}
+section = ""
 for line in md.splitlines():
+    if line.startswith("## "):
+        section = line[3:].strip()
+        continue
     if not line.startswith("|") or line.startswith("|---") or line.startswith("| Component"):
         continue
     cells = [c.strip() for c in line.strip("|").split("|")]
     for n in [x.strip() for x in cells[0].split(",")]:
         rules[n] = cells[-1]
         order.append(n)
+        category_of[n] = re.sub(r"^\d\d\s*", "", section)
 
 
 def clean(node):
@@ -58,8 +68,29 @@ for c in figma:
         "figma_id": c["id"],
         "properties": props,
         "rules": rules.get(name, ""),
+        "source": "figma",
         "variants": variants,
     })
+
+# K3: components described in docs/components.md that are not in Figma yet
+code_only = []
+known = {c["name"] for c in components}
+for name in order:
+    if name in known:
+        continue
+    known.add(name)
+    spec_file = ROOT / "specs" / f"{name}.json"
+    spec = json.loads(spec_file.read_text(encoding="utf-8")) if spec_file.exists() else {}
+    components.append({
+        "name": name,
+        "category": category_of.get(name) or "Code",
+        "figma_id": None,
+        "properties": spec.get("properties", {}),
+        "rules": rules[name],
+        "source": "code",
+        "variants": spec.get("variants", []),
+    })
+    code_only.append(name + ("" if spec_file.exists() else " (no specs/ file: build it from its rules)"))
 
 components.sort(key=lambda c: (c["category"] != "Backgrounds", order.index(c["name"]) if c["name"] in order else 999))
 
@@ -84,6 +115,10 @@ manifest = {
         "style": "text style from tokens → typography.*",
         "component": "the nested component instance, as 'Set / Variant'",
         "x, y": "position of a child inside its parent",
+        "arc": "for a partial ellipse: start and end angle in degrees (0 = 3 o'clock, clockwise) and inner radius",
+        "iconColor, iconStroke": "colour token and stroke width of a Lucide icon instance",
+        "gradient": "gradient stops as 'token alpha% @position%'",
+        "source": "figma = drawn in Figma and measured; code = added in code by rule K3, spec from specs/<name>.json",
     },
     "components": components,
 }
@@ -91,7 +126,7 @@ manifest = {
 
 llms = f"""# Luvion by Tonya Vankevich
 
-> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, {len(components)} components with measured specs, springs. Built in Figma, exported to tokens and specs. Icons: Lucide. Photos: Unsplash.
+> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, {len(components)} components with measured specs, springs. Everything an agent needs is in this repository. Icons: Lucide. Photos: Unsplash.
 
 ## Start here
 - [AGENTS.md](AGENTS.md): binding rules, sources of truth in order of authority, output checklist
@@ -114,5 +149,7 @@ llms = f"""# Luvion by Tonya Vankevich
 """
 (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
 print(f"components.json: {len(components)} components; llms.txt written")
+if code_only:
+    print("code-only components (in docs/components.md, not in Figma yet):", "; ".join(code_only))
 if missing_rules:
     print("no rules in docs/components.md for:", ", ".join(missing_rules))

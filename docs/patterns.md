@@ -1,6 +1,6 @@
 # Patterns
 
-Recurring layouts made of Luvion components and tokens, measured on the 12 reference screens (`ai/reference-screens.json`, `assets/screens/`). They are not components: build them from the parts listed, with these measurements. If a pattern repeats inside one app, an agent may turn it into a component (rule K3).
+Recurring layouts made of Luvion components and tokens, measured on the 12 reference screens (`ai/reference-screens.json`, `assets/screens/`). They are not components: build them from the parts listed, with these measurements. In code, tag the root of each with `data-pattern="<name>"`. If a pattern repeats inside one app, turn it into a component (rule K3).
 
 Coordinates are on a 393×852 screen.
 
@@ -10,9 +10,9 @@ Coordinates are on a 393×852 screen.
 |---|---|
 | Screen | 393×852, `bg/base`, corner radius 56 when shown as a device |
 | Status Bar | component, x 0 y 0, 393×54 |
-| Home Indicator | component, 134×5, centred, y 839 |
+| Home Indicator | component, 393×34 at y 818 (pill at y 839) |
 | Margins | cards and tiles x 16 (width 361), text x 24 |
-| Bottom controls | Tab Bar, Toolbar or Primary Button L: bottom edge at y 818 (34 above the screen bottom) |
+| Bottom controls | one per screen, bottom edge at y 818 (34 above the screen bottom): Tab Bar on top-level screens, Primary Button L on detail screens, Player Controls on in-progress screens, Toolbar in editors |
 
 ## Top-level header (overview and result screens)
 
@@ -43,7 +43,7 @@ An ellipse 220×220 centred behind the Gauge, fill `accent/base`, layer blur 70,
 | Photo | full width, 393×440 (product: 520), from y 0, Unsplash, desaturated on mono and lime |
 | Shade | the same size over the photo, linear top → bottom in `bg/base`: 50 % at 0, 0 % at 25 %, 20 % at 70 %, 100 % at 100 % |
 | Header | Detail header on top of the photo |
-| Title block | x 24, bottom at about y 430: Overline (category) or a Badge, gap 12, Heading/H1 or Display/Default title, gap 12, a row of glass/10 info pills (height 32, radius 20, icon 16 + Caption) |
+| Title block | x 24, bottom at about y 430: Overline (category) or a Badge, gap 12, Heading/H1 or Display/Default title, gap 12, a row of glass/10 info pills with the Glass effect (height 32, radius 999, padding 0 12, gap 8, icon 16 `text/secondary` + Caption `text/primary`), 8 apart |
 
 In CSS: `.lv-shade-hero`.
 
@@ -65,6 +65,10 @@ In CSS: `.lv-shade-card`.
 
 Under a floating Tab Bar or Toolbar so content can scroll beneath without touching it: a rectangle full width from about 150 above the screen bottom (y 702) to the bottom, linear top → bottom in `bg/base`: 0 % at 0, 92 % at 55 %, 100 % at 100 %. Content may pass under the fade but must end before the Tab Bar (rule L4). In CSS: `.lv-fade-bottom`.
 
+## In-progress screen
+
+Close button (Icon Button Glass M) at x 16 y 60; optionally a Caption context line centred at y 62 (workout name, step). Main reading centred: in a Gauge L with `.lv-glow` behind it, or as a centred Numeric/Hero with an Overline eyebrow. Below it the current step in a Glass card (title, a Badge with the target on the right, a Progress Bar), then a Stat row. Player Controls at the bottom. No plasma: the screen must stay readable while moving.
+
 ## Stat row
 
 Two or three Stat Tiles in a row at x 16, gap 12, equal widths, 24 below the block above.
@@ -72,3 +76,7 @@ Two or three Stat Tiles in a row at x 16, gap 12, equal widths, 24 below the blo
 ## Vertical rhythm
 
 Groups 24–28 apart, items inside a group 12, card padding 20, tile padding 16. When four zones do not fit in 852, drop a zone or move it below the fold; do not squeeze groups under 24.
+
+## Presentation
+
+When screens are shown together (a case, a README, a review), place them in one row on `bg/elevated` with a 40 gap, each as a device with corner radius 56, titled above in Heading/H2 with a Caption line of credits (Photos: Unsplash. Icons: Lucide).

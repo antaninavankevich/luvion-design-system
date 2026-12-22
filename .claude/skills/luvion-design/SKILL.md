@@ -7,7 +7,7 @@ description: Design mobile app screens with the Luvion design system (dark, glas
 
 1. Read `AGENTS.md`, `ai/rules.md`, `ai/components.json` (with the variant specs) and `docs/patterns.md`. Load tokens from `tokens/luvion.tokens.json` (in code `tokens/luvion.css`).
 2. Pick the hue from the niche table in `docs/screen-recipe.md`. Say which and why in one line.
-3. Plan four screens as one story: overview → detail → in progress → result. Write each screen as a list of components from the manifest, top to bottom, with the one big number named.
+3. Plan four screens as one story: overview → detail → in progress → result. Write each screen as a list of components from the manifest, top to bottom, with its big number named (a detail screen with a Photo hero has none).
 4. Check the plan against `ai/rules.md`. If a needed piece is missing, design it as a new component first (neutral name, variants, note): add a row to `docs/components.md` and run `python scripts/build_ai.py`.
 5. Find photos on Unsplash: dark, low-key, one subject; desaturate on mono and lime.
 6. Build the screens from instances only (Figma), or in code rebuild each component from its variant spec with `tokens/luvion.css` and tag it `data-component`. Headers, main reading, photo hero, photo card and fades as in `docs/patterns.md`. Margins 16 / 24, tab bar floating 34 above the bottom.

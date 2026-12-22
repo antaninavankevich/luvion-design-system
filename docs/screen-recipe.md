@@ -50,7 +50,7 @@ Margins 16 for cards, 24 for text. Gaps: 12 inside groups, 24–28 between group
 
 ## 6. Numbers
 
-- One big number per screen, the main reading only. Cards and tiles use Heading/H1–H3.
+- At most one big number per screen, the main reading only (none on a detail screen with a Photo hero). Cards and tiles use Heading/H1–H3.
 - Size follows glyph count (see foundations). Values always in full, no ellipsis.
 
 ## 7. Apply the hue

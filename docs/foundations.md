@@ -4,7 +4,7 @@
 
 1. **Universal.** Every name and every text in the system is neutral: Button, Title, Label, Value, Price. Content comes from the product, not from the system.
 2. **Dark and calm.** Background `bg/base` #070708. Light comes from the content (photos, plasma in all 7 hues, the accent), not from borders or drop shadows. Glass surfaces carry a 1 px `stroke/hairline` edge, which is part of the glass, not a border.
-3. **Glass, not boxes.** Surfaces are white 4–10 % with the native Figma GLASS effect (16, Frost 42). No strokes on cards.
+3. **Glass, not boxes.** Surfaces are white 4–10 % with the Glass effect (blur 16, Frost 42), which includes a 1 px hairline edge. No coloured strokes on cards.
 4. **One accent.** All emphasis uses `accent/*`; it must work in every hue. Never hard-code a hue inside a component.
 5. **Generous air.** Screen margins 16, card padding 20, groups 24–28 apart. When in doubt, more air.
 6. **Motion is springs.** Thumbs, sheets, toasts and halos move on springs; loaders are linear.

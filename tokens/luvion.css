@@ -205,13 +205,18 @@
 }
 
 /* Patterns (docs/patterns.md). All of them follow the active hue. */
-/* Plasma background: Background/Plasma, Position=Bottom. Put it first in a position:relative screen. */
+/* Glass surfaces (rule C3): fill + backdrop blur + the 1 px hairline edge, as the Figma Glass effect draws it. */
+.lv-glass { background: var(--lv-glass-06); -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline); }
+.lv-glass[data-fill="04"] { background: var(--lv-glass-04); } .lv-glass[data-fill="10"] { background: var(--lv-glass-10); }
+.lv-glass-frost { background: var(--lv-glass-10); -webkit-backdrop-filter: var(--lv-glass-frost); backdrop-filter: var(--lv-glass-frost); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline); }
+/* Plasma background: Background/Plasma, Phase=1. Markup: <div class="lv-plasma" data-position="bottom|top"><i></i><i></i><i></i><i></i></div>,
+   first child of a position:relative 393×852 screen. Four ellipses as in the spec; CSS blur = Figma layer blur / 2. */
 .lv-plasma { position: absolute; inset: 0; overflow: hidden; background: var(--lv-bg-base); pointer-events: none; }
-.lv-plasma::before, .lv-plasma::after { content: ""; position: absolute; border-radius: 50%; filter: blur(70px); }
-.lv-plasma::before { width: 520px; height: 380px; left: -65px; bottom: -150px; background: var(--lv-accent-deep); opacity: .8;
-  box-shadow: 40px -40px 0 30px color-mix(in srgb, var(--lv-accent-glow) 60%, transparent); }
-.lv-plasma::after { width: 300px; height: 170px; left: 45px; bottom: -40px; background: var(--lv-accent-light); opacity: .2;
-  box-shadow: 90px 20px 0 -40px var(--lv-accent-pair); }
+.lv-plasma > i { position: absolute; border-radius: 50%; }
+.lv-plasma > i:nth-child(1) { left: -60.5px; top: 600px; width: 520px; height: 380px; background: var(--lv-accent-deep); opacity: .8; filter: blur(60px); }
+.lv-plasma > i:nth-child(2) { left: -120.9px; top: 690px; width: 630px; height: 280px; background: var(--lv-accent-glow); opacity: .5; filter: blur(55px); }
+.lv-plasma > i:nth-child(3) { left: 151.2px; top: 760px; width: 300px; height: 170px; background: var(--lv-accent-light); opacity: .2; filter: blur(45px); }
+.lv-plasma > i:nth-child(4) { left: 231.8px; top: 790px; width: 170px; height: 110px; background: var(--lv-accent-pair); opacity: .1; filter: blur(40px); }
 .lv-plasma[data-position="top"] { transform: scaleY(-1); }
 /* Soft accent glow behind a Gauge: 220 circle, layer blur 70, 20 %. */
 .lv-glow { position: absolute; width: 220px; height: 220px; border-radius: 50%; background: var(--lv-accent-base); opacity: .2; filter: blur(70px); pointer-events: none; }

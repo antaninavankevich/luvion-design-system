@@ -42,7 +42,10 @@ const res = await fb.run(`
     const s = paints(n, 'strokes'); if (s.length) { o.strokes = s; o.strokeWeight = n.strokeWeight; }
     if (n.effectStyleId && effects[n.effectStyleId]) o.effect = effects[n.effectStyleId];
     else if (n.effects && n.effects.filter(e => e.visible !== false).length) o.effect = n.effects.filter(e => e.visible !== false).map(e => e.type === 'LAYER_BLUR' ? 'blur ' + e.radius : e.type.toLowerCase()).join('+');
-    if (n.type === 'RECTANGLE' && Array.isArray(n.fills)) { const g = n.fills.find(p => p.type && p.type.startsWith('GRADIENT') && p.visible !== false); if (g) o.gradient = g.gradientStops.map(st => (st.boundVariables && st.boundVariables.color ? vars[st.boundVariables.color.id] : hex(st.color)) + ' ' + Math.round(st.color.a * 100) + '% @' + Math.round(st.position * 100)); }
+    if (Array.isArray(n.fills)) { const g = n.fills.find(p => p.type && p.type.startsWith('GRADIENT') && p.visible !== false); if (g) o.gradient = g.gradientStops.map(st => (st.boundVariables && st.boundVariables.color ? vars[st.boundVariables.color.id] : hex(st.color)) + ' ' + Math.round(st.color.a * 100) + '% @' + Math.round(st.position * 100)); }
+    if (n.type === 'ELLIPSE' && n.arcData && (n.arcData.endingAngle - n.arcData.startingAngle) < 6.28) o.arc = { startDeg: Math.round(n.arcData.startingAngle * 180 / Math.PI), endDeg: Math.round(n.arcData.endingAngle * 180 / Math.PI), inner: Math.round(n.arcData.innerRadius * 100) / 100 };
+    if (n.type === 'ELLIPSE' && n.strokes && n.strokes.length) { o.strokeWeight = n.strokeWeight; o.strokeCap = n.strokeCap; }
+    if (n.type === 'INSTANCE' && n.name.startsWith('Icon/')) { const vec = n.findOne(k => k.type === 'VECTOR'); if (vec) { const b = vec.boundVariables && vec.boundVariables.strokes && vec.boundVariables.strokes[0]; o.iconColor = b ? vars[b.id] : (vec.strokes[0] ? hex(vec.strokes[0].color) : null); o.iconStroke = vec.strokeWeight; } }
     if (n.opacity !== undefined && n.opacity < 1) o.opacity = r1(n.opacity);
     if (n.type === 'TEXT') { o.text = n.characters; o.style = texts[n.textStyleId] || null; }
     if (depth > 0 && 'children' in n && n.type !== 'INSTANCE') {
@@ -67,18 +70,22 @@ const res = await fb.run(`
   const screens = [];
   for (const [app, ids] of Object.entries(params.screens)) for (const id of ids) {
     const sc = await figma.getNodeByIdAsync(id);
-    if (sc) screens.push({ app, ...(await spec(sc, 3)) });
+    if (sc) screens.push({ app, hue: params.hues[app], ...(await spec(sc, 3)) });
   }
   return { count: out.length, components: out, screens };
 `, { screens: {
   "Smart home – Amber": ["2:25262", "2:25407", "2:25532", "2:25645"],
   "E-commerce – Mono": ["2:26661", "2:26776", "2:26844", "2:26958"],
   "Fitness – Lime": ["2:28233", "2:28338", "2:28474", "2:28551"],
-} }, { timeoutSec: 300 });
+}, hues: { "Smart home – Amber": "amber", "E-commerce – Mono": "mono", "Fitness – Lime": "lime" } }, { timeoutSec: 300 });
 const data = res.result || res;
 writeFileSync(new URL("../tokens/figma-components.json", import.meta.url), JSON.stringify({ components: data.components }, null, 1));
-writeFileSync(new URL("../ai/reference-screens.json", import.meta.url), JSON.stringify({
-  note: "The 12 reference screens from Figma, three levels deep: position, size, layout, radius, token bindings, effect styles, text styles and the component of every instance. Use it to match spacing and patterns, not to copy screens.",
-  screens: data.screens }, null, 1));
+// A reference screen applies its hue by rebinding accent/* to <hue>/*. Show the role, not the hue, so the data reads like any new screen.
+const HUE = /\b(blue|violet|lime|mint|coral|amber|mono)\/(base|light|deep|glow|on|pair|soft-16|soft-32|rim|halo|ember|msg-from|msg-to)\b/g;
+const screensJson = JSON.stringify(data.screens, null, 1).replace(HUE, "accent/$2");
+writeFileSync(new URL("../ai/reference-screens.json", import.meta.url), `{
+ "note": "The 12 reference screens from Figma, three levels deep: position, size, layout, radius, token bindings, effect styles, text styles and the component of every instance. Each screen applies its hue (field 'hue') by pointing accent/* at that hue; colours are shown as accent/* roles. Use it to match spacing and patterns, not to copy screens.",
+ "screens": ${screensJson}
+}`);
 console.log("components:", data.count);
 process.exit(0);

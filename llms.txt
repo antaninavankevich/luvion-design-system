@@ -1,6 +1,6 @@
 # Luvion by Tonya Vankevich
 
-> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, 64 components with measured specs, springs. Built in Figma, exported to tokens and specs. Icons: Lucide. Photos: Unsplash.
+> Universal dark design system for mobile apps in any niche: 7 accent hues × 13 roles, glass surfaces, Unbounded + Manrope, 65 components with measured specs, springs. Everything an agent needs is in this repository. Icons: Lucide. Photos: Unsplash.
 
 ## Start here
 - [AGENTS.md](AGENTS.md): binding rules, sources of truth in order of authority, output checklist

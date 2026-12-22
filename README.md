@@ -2,7 +2,6 @@
 
 A universal dark design system for mobile apps in any niche. One set of components, seven accent hues, glass surfaces and big confident numbers. The same screens become a smart home, a shop or a fitness tracker by swapping the content and the hue, never the components.
 
-- Figma: file «Luvion by Tonya Vankevich», page «Luvion — Mobile DS»
 - Tokens: [tokens/luvion.tokens.json](tokens/luvion.tokens.json) (DTCG format), [tokens/luvion.css](tokens/luvion.css) (CSS custom properties)
 - Rules: [docs/foundations.md](docs/foundations.md), [docs/components.md](docs/components.md), [docs/patterns.md](docs/patterns.md)
 - How to design a new screen with Luvion: [docs/screen-recipe.md](docs/screen-recipe.md)
@@ -16,7 +15,7 @@ The system is written for people and for AI agents. An agent given this reposito
 |---|---|
 | [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md) | entry point: binding rules, sources of truth, output checklist |
 | [ai/rules.md](ai/rules.md) | rules with IDs (C1, T4, L4…) to validate a design |
-| [ai/components.json](ai/components.json) | component manifest: properties, rules and a measured spec for every variant, read from Figma |
+| [ai/components.json](ai/components.json) | component manifest: properties, rules and a measured spec for every variant |
 | [docs/patterns.md](docs/patterns.md) | measured screen patterns built from components |
 | [ai/reference-screens.json](ai/reference-screens.json) | the 12 reference screens as measured layer trees |
 | [.claude/skills/luvion-design](.claude/skills/luvion-design/SKILL.md) | Claude skill: the step-by-step workflow for a new app |
@@ -47,11 +46,10 @@ Components only ever use `accent/*`. A theme points `accent/*` at one hue of the
 <html data-hue="lime">
 ```
 
-In Figma the Theme collection does the same; with a single mode, a screen in another hue is made by rebinding `accent/*` → `<hue>/*` inside that screen only.
+## Add a component
 
-## Rebuild the tokens and the manifest
+Add a row to `docs/components.md`, write its spec in `specs/<Component>.json` and run `python scripts/build_ai.py`. The manifest keeps it as a code component.
 
-1. Export variables and styles from Figma to `tokens/figma-export.json` (via the Figma Plugin API).
-2. Run `python scripts/build_tokens.py`.
-3. Export the component specs: `node scripts/export_components.mjs` (Figma Bridge plugin running in the Luvion file).
-4. Run `python scripts/build_ai.py`. Component rules are edited in `docs/components.md`; `ai/components.json` is generated.
+## For the author
+
+The system is drawn in a private Figma file. After changes there: `node scripts/export_components.mjs` (needs the Figma Bridge plugin, path in `FIGMA_BRIDGE_CLIENT`), `python scripts/build_tokens.py`, `python scripts/build_ai.py`.
