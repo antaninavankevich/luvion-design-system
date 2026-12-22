@@ -131,7 +131,7 @@
 
     // I2 text on photos needs a shade
     const photos = all.filter(e => e.tagName === 'IMG' || /url\(/.test(getComputedStyle(e).backgroundImage));
-    const unshaded = photos.filter(p => { const box = p.closest('[class^="lv-"],[data-pattern]') || p.parentElement; return texts.some(t => box.contains(t) || inter(t.getBoundingClientRect(), p.getBoundingClientRect(), 2)) && !box.querySelector('.lv-shade-hero,.lv-shade-card') && !(box.parentElement && box.parentElement.querySelector(':scope > .lv-shade-hero, :scope > .lv-shade-card')); });
+    const unshaded = photos.filter(p => { const box = p.closest('[class^="lv-"],[data-pattern]') || p.parentElement; return texts.some(t => box.contains(t) || inter(t.getBoundingClientRect(), p.getBoundingClientRect(), 2)) && !box.querySelector('.lv-shade-hero,.lv-shade-card,.lv-scrim-photo') && !(box.parentElement && box.parentElement.querySelector(':scope > .lv-shade-hero, :scope > .lv-shade-card, :scope > .lv-scrim-photo')); });
     add('I2', unshaded.length ? 'fail' : 'pass', unshaded.length ? `${unshaded.length} photo(s) with text and no .lv-shade-*` : `${photos.length} photo(s)`);
 
     // K4 icons rendered

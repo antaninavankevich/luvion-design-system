@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-hue="lime">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luvion – Fitness (lime)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@400&display=swap">
+<link rel="stylesheet" href="../../tokens/luvion.css">
+<link rel="stylesheet" href="../../components/luvion-components.css">
+<script src="../../components/luvion.js" defer></script>
+<style>
+  /* Page-level layout glue only: placement of components and pattern parts, styled text. No component is restyled. */
+  html, body { margin: 0; background: #070708; }
+  .screens { display: flex; gap: 48px; padding: 48px; width: max-content; }
+  .lv-screen > .at, .lv-screen > [data-pattern] { position: absolute; }
+
+  /* Styled text (text styles from tokens) */
+  .c-pri { color: var(--lv-text-primary); }
+  .c-sec { color: var(--lv-text-secondary); }
+  .lv-screen [class*="lv-text-"] { margin: 0; white-space: nowrap; }
+
+  /* Top-level header: Caption over Heading/H1, gap 4 */
+  [data-pattern="top-level-header"] { left: 24px; top: 68px; display: flex; flex-direction: column; gap: 4px; }
+
+  /* Photos from Unsplash, desaturated on lime (rule I3) */
+  img[data-photo] { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
+  [data-photo="dim"] { background: var(--lv-scrim-photo); }
+
+  /* Photo card */
+  [data-pattern="photo-card"] { left: 16px; top: 614px; width: 361px; height: 124px; border-radius: var(--lv-radius-32); overflow: hidden; }
+  [data-pattern="photo-card"] > [data-part="text"] { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 4px; }
+  [data-pattern="photo-card"] > .lv-icon-button { position: absolute; right: 20px; top: 34px; }
+
+  /* Photo hero */
+  [data-pattern="photo-hero"] { left: 0; top: 0; width: 393px; height: 440px; }
+  [data-pattern="hero-title"] { left: 24px; top: 330px; display: flex; flex-direction: column; gap: 12px; }
+
+  /* In-progress */
+  [data-pattern="progress-context"] { left: 96.5px; top: 62px; width: 200px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  [data-pattern="main-reading-centred"] { left: 0; top: 170px; width: 393px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  [data-pattern="current-step"] { left: 16px; top: 330px; width: 361px; padding: 20px; border-radius: var(--lv-radius-32); display: flex; flex-direction: column; gap: 16px; }
+  [data-pattern="current-step"] > [data-part="head"] { display: flex; align-items: center; justify-content: space-between; }
+  [data-pattern="current-step"] > [data-part="head"] > div { display: flex; flex-direction: column; gap: 2px; }
+
+  /* Main reading, left-aligned */
+  [data-pattern="main-reading"] { left: 24px; top: 224px; display: flex; flex-direction: column; gap: 2px; }
+  [data-pattern="main-reading"] > [data-part="row"] { display: flex; align-items: center; gap: 12px; }
+
+  /* Chart in a glass card */
+  [data-pattern="chart-card"] { left: 16px; top: 334px; width: 361px; padding: 20px 16px; border-radius: var(--lv-radius-32); display: flex; flex-direction: column; align-items: center; }
+</style>
+</head>
+<body>
+<div class="screens">
+
+<!-- 1. Today (overview) -->
+<div class="lv-screen" data-name="Today">
+  <div class="at" style="left:0;top:0"><div class="lv-status-bar" aria-hidden="true"><span data-slot="time">9:41</span><span data-slot="signal"><i></i><i></i><i></i><i></i></span><span data-slot="battery"><i></i></span></div></div>
+
+  <div data-pattern="top-level-header">
+    <p class="lv-text-caption c-sec">Monday, 22 December</p>
+    <h1 class="lv-text-heading-h1 c-pri">Today</h1>
+  </div>
+  <div class="at" style="left:321px;top:72px"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Notifications"><i class="lv-icon" data-icon="bell" data-slot="icon"></i></button></div>
+
+  <div class="lv-glow" data-pattern="accent-glow" style="left:86.5px;top:164px"></div>
+  <div class="at" data-pattern="main-reading-gauge" style="left:56.5px;top:136px">
+    <div class="lv-gauge" data-type="ring" data-size="l" data-length="long" style="--value: 74" role="meter" aria-valuenow="74" aria-valuemin="0" aria-valuemax="100"><svg aria-hidden="true"><circle data-part="track" pathLength="100"/><circle data-part="arc" pathLength="100"/></svg><div data-slot="content"><span data-slot="value">7 420</span><span data-slot="label">of 10 000 steps</span></div></div>
+  </div>
+
+  <div class="at" data-pattern="stat-row" style="left:16px;top:440px;width:361px">
+    <div class="lv-stat-row">
+      <div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="flame" data-slot="icon"></i><span data-slot="value">540</span><span data-slot="label">kcal</span></div>
+      <div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="timer" data-slot="icon"></i><span data-slot="value">48 min</span><span data-slot="label">Active</span></div>
+      <div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="heart-pulse" data-slot="icon"></i><span data-slot="value">72</span><span data-slot="label">bpm rest</span></div>
+    </div>
+  </div>
+
+  <h3 class="lv-text-heading-h3 c-pri at" data-pattern="section-title" style="left:24px;top:578px">Up next</h3>
+  <div data-pattern="photo-card">
+    <img data-photo src="photos/today-1.jpg" alt="Mobility session">
+    <div class="lv-shade-card"></div>
+    <div data-part="text">
+      <p class="lv-text-caption c-sec">19:30 – 30 min</p>
+      <p class="lv-text-heading-h3 c-pri">Evening mobility</p>
+    </div>
+    <button class="lv-icon-button" data-style="solid" data-size="l" aria-label="Start"><i class="lv-icon" data-icon="play" data-slot="icon"></i></button>
+  </div>
+
+  <div class="lv-fade-bottom" data-pattern="bottom-fade"></div>
+  <div class="at" style="left:16px;top:754px">
+    <nav class="lv-tab-bar" data-active="1" aria-label="Tabs"><button type="button" data-slot="item"><i class="lv-icon" data-icon="house" data-slot="icon"></i><span data-slot="label">Today</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="dumbbell" data-slot="icon"></i><span data-slot="label">Workouts</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="chart-column" data-slot="icon"></i><span data-slot="label">Progress</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="user" data-slot="icon"></i><span data-slot="label">Profile</span></button></nav>
+  </div>
+  <div class="at" style="left:0;top:818px"><div class="lv-home-indicator" aria-hidden="true"></div></div>
+</div>
+
+<!-- 2. Workout (detail) -->
+<div class="lv-screen" data-name="Workout">
+  <div data-pattern="photo-hero">
+    <img data-photo src="photos/workout-1.jpg" alt="Barbell lift">
+    <div class="lv-shade-hero"></div>
+  </div>
+  <div class="at" style="left:0;top:0"><div class="lv-status-bar" aria-hidden="true"><span data-slot="time">9:41</span><span data-slot="signal"><i></i><i></i><i></i><i></i></span><span data-slot="battery"><i></i></span></div></div>
+  <div class="at" style="left:16px;top:60px"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Back"><i class="lv-icon" data-icon="chevron-left" data-slot="icon"></i></button></div>
+  <div class="at" style="left:329px;top:60px"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Favourite"><i class="lv-icon" data-icon="heart" data-slot="icon"></i></button></div>
+
+  <div data-pattern="hero-title">
+    <p class="lv-text-overline lv-overline c-sec">Strength – intermediate</p>
+    <h1 class="lv-text-heading-h1 c-pri">Upper body power</h1>
+    <div class="lv-info-pills"><span class="lv-info-pill" data-icon="on"><i class="lv-icon" data-icon="timer" data-slot="icon"></i><span data-slot="label">45 min</span></span><span class="lv-info-pill" data-icon="on"><i class="lv-icon" data-icon="flame" data-slot="icon"></i><span data-slot="label">420 kcal</span></span><span class="lv-info-pill" data-icon="on"><i class="lv-icon" data-icon="dumbbell" data-slot="icon"></i><span data-slot="label">6 exercises</span></span></div>
+  </div>
+
+  <div class="at" data-pattern="list-in-card" style="left:16px;top:480px">
+    <div class="lv-list-group">
+      <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="dumbbell"></i></span><span data-slot="text"><span data-slot="title">Bench press</span><span data-slot="subtitle">Chest – triceps</span></span><span data-slot="value">4 × 8</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+      <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="dumbbell"></i></span><span data-slot="text"><span data-slot="title">Pull-ups</span><span data-slot="subtitle">Back – biceps</span></span><span data-slot="value">4 × 6</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+      <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="dumbbell"></i></span><span data-slot="text"><span data-slot="title">Overhead press</span><span data-slot="subtitle">Shoulders</span></span><span data-slot="value">3 × 10</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+      <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="dumbbell"></i></span><span data-slot="text"><span data-slot="title">Dumbbell row</span><span data-slot="subtitle">Back</span></span><span data-slot="value">3 × 12</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+    </div>
+  </div>
+
+  <div class="at" style="left:16px;top:762px;width:361px"><button class="lv-button" data-variant="primary" data-size="l" data-width="fill" data-bottom><span data-slot="label">Start workout</span></button></div>
+  <div class="at" style="left:0;top:818px"><div class="lv-home-indicator" aria-hidden="true"></div></div>
+</div>
+
+<!-- 3. Active (in progress) -->
+<div class="lv-screen" data-name="Active">
+  <div class="at" data-background data-pattern="photo-background" style="inset:0">
+    <img data-photo src="photos/active-1.jpg" alt="Athlete in smoke">
+    <div class="lv-scrim-photo"></div>
+  </div>
+  <div class="at" style="left:0;top:0"><div class="lv-status-bar" aria-hidden="true"><span data-slot="time">9:41</span><span data-slot="signal"><i></i><i></i><i></i><i></i></span><span data-slot="battery"><i></i></span></div></div>
+  <div class="at" style="left:16px;top:60px"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Close"><i class="lv-icon" data-icon="x" data-slot="icon"></i></button></div>
+  <div data-pattern="progress-context">
+    <p class="lv-text-label-md c-pri">Upper body power</p>
+    <p class="lv-text-caption c-sec">Exercise 1 of 6</p>
+  </div>
+
+  <div data-pattern="main-reading-centred">
+    <p class="lv-text-overline lv-overline c-sec">Elapsed</p>
+    <p class="lv-text-numeric-hero c-pri">12:48</p>
+  </div>
+
+  <div class="lv-glass" data-pattern="current-step">
+    <div data-part="head">
+      <div>
+        <p class="lv-text-heading-h3 c-pri">Bench press</p>
+        <p class="lv-text-caption c-sec">Set 3 of 4 – 8 reps</p>
+      </div>
+      <span class="lv-badge" data-type="status" data-tone="neutral"><span data-slot="label">60 kg</span></span>
+    </div>
+    <div class="lv-progress-bar" data-width="fill" style="--value: 60" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><span data-part="fill"></span></div>
+  </div>
+
+  <div class="at" data-pattern="stat-row" style="left:16px;top:458px;width:361px">
+    <div class="lv-stat-row">
+      <div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="heart-pulse" data-slot="icon"></i><span data-slot="value">128</span><span data-slot="label">bpm</span></div>
+      <div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="flame" data-slot="icon"></i><span data-slot="value">186</span><span data-slot="label">kcal</span></div>
+      <div class="lv-stat-tile" data-icon="on"><i class="lv-icon" data-icon="activity" data-slot="icon"></i><span data-slot="value">Zone 3</span><span data-slot="label">Cardio</span></div>
+    </div>
+  </div>
+
+  <div class="lv-player-controls" data-state="playing">
+    <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="previous" aria-label="Previous"><i class="lv-icon" data-icon="skip-back" data-slot="icon"></i></button>
+    <button class="lv-icon-button" data-style="solid" data-size="xl" data-slot="main" aria-label="Pause"><i class="lv-icon" data-icon="pause" data-slot="icon"></i></button>
+    <button class="lv-icon-button" data-style="glass" data-size="l" data-slot="next" aria-label="Next"><i class="lv-icon" data-icon="skip-forward" data-slot="icon"></i></button>
+  </div>
+  <div class="at" style="left:0;top:818px"><div class="lv-home-indicator" aria-hidden="true"></div></div>
+</div>
+
+<!-- 4. Progress (result) -->
+<div class="lv-screen" data-name="Progress">
+  <div class="at" style="left:0;top:0"><div class="lv-status-bar" aria-hidden="true"><span data-slot="time">9:41</span><span data-slot="signal"><i></i><i></i><i></i><i></i></span><span data-slot="battery"><i></i></span></div></div>
+  <div data-pattern="top-level-header">
+    <p class="lv-text-caption c-sec">Your activity</p>
+    <h1 class="lv-text-heading-h1 c-pri">Progress</h1>
+  </div>
+  <div class="at" style="left:321px;top:72px"><button class="lv-icon-button" data-style="glass" data-size="m" aria-label="Calendar"><i class="lv-icon" data-icon="calendar" data-slot="icon"></i></button></div>
+
+  <div class="at" style="left:16px;top:144px">
+    <div class="lv-segmented-control" data-items="3" data-active="1" role="tablist"><button data-slot="segment" role="tab" aria-selected="true">Week</button><button data-slot="segment" role="tab" aria-selected="false">Month</button><button data-slot="segment" role="tab" aria-selected="false">Year</button></div>
+  </div>
+
+  <div data-pattern="main-reading">
+    <p class="lv-text-caption c-sec">Burned this week</p>
+    <div data-part="row">
+      <p class="lv-text-numeric-large c-pri">3 240</p>
+      <span class="lv-badge" data-type="status" data-tone="success"><span data-slot="label">+12 %</span></span>
+    </div>
+  </div>
+
+  <div class="lv-glass" data-pattern="chart-card">
+    <div class="lv-bar-chart" role="img" aria-label="This week">
+      <div data-slot="column"><i data-slot="bar" style="--h: 56"></i><span data-slot="label">M</span></div>
+      <div data-slot="column"><i data-slot="bar" style="--h: 84"></i><span data-slot="label">T</span></div>
+      <div data-slot="column"><i data-slot="bar" style="--h: 40"></i><span data-slot="label">W</span></div>
+      <div data-slot="column"><i data-slot="bar" style="--h: 104"></i><span data-slot="label">T</span></div>
+      <div data-slot="column"><i data-slot="bar" style="--h: 72"></i><span data-slot="label">F</span></div>
+      <div data-slot="column"><i data-slot="bar" style="--h: 28"></i><span data-slot="label">S</span></div>
+      <div data-slot="column" data-current><i data-slot="bar" style="--h: 96"></i><span data-slot="label">S</span></div>
+    </div>
+  </div>
+
+  <h3 class="lv-text-heading-h3 c-pri at" data-pattern="section-title" style="left:24px;top:550px">Recent</h3>
+  <div class="at" data-pattern="list-in-card" style="left:16px;top:586px">
+    <div class="lv-list-group">
+      <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="footprints"></i></span><span data-slot="text"><span data-slot="title">Morning run</span><span data-slot="subtitle">Yesterday – 5.2 km</span></span><span data-slot="value">32 min</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+      <a class="lv-list-row" data-type="value" href="#"><span data-slot="icon-tile"><i class="lv-icon" data-icon="bike"></i></span><span data-slot="text"><span data-slot="title">Cycling</span><span data-slot="subtitle">Sat – 18 km</span></span><span data-slot="value">54 min</span><i class="lv-icon" data-icon="chevron-right" data-slot="chevron"></i></a>
+    </div>
+  </div>
+
+  <div class="lv-fade-bottom" data-pattern="bottom-fade"></div>
+  <div class="at" style="left:16px;top:754px">
+    <nav class="lv-tab-bar" data-active="3" aria-label="Tabs"><button type="button" data-slot="item"><i class="lv-icon" data-icon="house" data-slot="icon"></i><span data-slot="label">Today</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="dumbbell" data-slot="icon"></i><span data-slot="label">Workouts</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="chart-column" data-slot="icon"></i><span data-slot="label">Progress</span></button><button type="button" data-slot="item"><i class="lv-icon" data-icon="user" data-slot="icon"></i><span data-slot="label">Profile</span></button></nav>
+  </div>
+  <div class="at" style="left:0;top:818px"><div class="lv-home-indicator" aria-hidden="true"></div></div>
+</div>
+
+</div>
+</body>
+</html>

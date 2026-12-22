@@ -28,6 +28,13 @@
 button:where([class^="lv-"]) { appearance: none; border: 0; margin: 0; cursor: pointer; color: inherit; font: inherit; }
 input:where([class^="lv-"]), textarea:where([class^="lv-"]) { appearance: none; border: 0; margin: 0; color: inherit; font: inherit; outline: none; }
 
+/* Fixed parts of a screen place themselves inside .lv-screen */
+.lv-screen > .lv-status-bar { position: absolute; top: 0; left: 0; z-index: 3; }
+.lv-screen > .lv-home-indicator { position: absolute; bottom: 0; left: 0; z-index: 3; }
+.lv-screen > .lv-tab-bar { position: absolute; left: 16px; bottom: 34px; z-index: 2; }
+/* Full-screen photo behind an in-progress screen: dim it whole (scrim/photo, 72 %) */
+.lv-scrim-photo { position: absolute; inset: 0; background: var(--lv-scrim-photo); pointer-events: none; }
+
 /* Text styles: class per token, e.g. .lv-text-heading-h1 */
 .lv-text-body-default { font: var(--lv-font-body-default); letter-spacing: var(--lv-tracking-body-default); }
 .lv-text-body-large { font: var(--lv-font-body-large); letter-spacing: var(--lv-tracking-body-large); }
@@ -1656,7 +1663,7 @@ button.lv-chip { border: 1px solid var(--lv-stroke-hairline); }
 .lv-list-row > [data-slot="value"] { flex: none; font: var(--lv-font-body-small); letter-spacing: var(--lv-tracking-body-small); color: var(--lv-text-secondary); white-space: nowrap; }
 .lv-list-row > [data-slot="chevron"] { width: 20px; height: 20px; color: var(--lv-text-tertiary); }
 /* A group of rows in a Glass card radius 32 */
-.lv-list-group {
+.lv-list-group { padding: var(--lv-space-4) 0;
   display: flex; flex-direction: column; width: 361px; border-radius: var(--lv-radius-32); background: var(--lv-glass-06);
   -webkit-backdrop-filter: var(--lv-glass); backdrop-filter: var(--lv-glass); box-shadow: inset 0 0 0 1px var(--lv-stroke-hairline);
 }

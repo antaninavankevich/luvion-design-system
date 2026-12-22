@@ -25,3 +25,10 @@
 /* Reset for interactive roots */
 button:where([class^="lv-"]) { appearance: none; border: 0; margin: 0; cursor: pointer; color: inherit; font: inherit; }
 input:where([class^="lv-"]), textarea:where([class^="lv-"]) { appearance: none; border: 0; margin: 0; color: inherit; font: inherit; outline: none; }
+
+/* Fixed parts of a screen place themselves inside .lv-screen */
+.lv-screen > .lv-status-bar { position: absolute; top: 0; left: 0; z-index: 3; }
+.lv-screen > .lv-home-indicator { position: absolute; bottom: 0; left: 0; z-index: 3; }
+.lv-screen > .lv-tab-bar { position: absolute; left: 16px; bottom: 34px; z-index: 2; }
+/* Full-screen photo behind an in-progress screen: dim it whole (scrim/photo, 72 %) */
+.lv-scrim-photo { position: absolute; inset: 0; background: var(--lv-scrim-photo); pointer-events: none; }

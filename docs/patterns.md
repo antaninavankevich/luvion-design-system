@@ -67,7 +67,7 @@ Under a floating Tab Bar or Toolbar so content can scroll beneath without touchi
 
 ## In-progress screen
 
-Close button (Icon Button Glass M) at x 16 y 60; optionally a Caption context line centred at y 62 (workout name, step). Main reading centred: in a Gauge L with `.lv-glow` behind it, or as a centred Numeric/Hero with an Overline eyebrow. Below it the current step in a Glass card (title, a Badge with the target on the right, a Progress Bar), then a Stat row. Player Controls at the bottom. No plasma: the screen must stay readable while moving. A full-screen photo behind it is dimmed with `scrim/photo`.
+Close button (Icon Button Glass M) at x 16 y 60; optionally a Caption context line centred at y 62 (workout name, step). Main reading centred: in a Gauge L with `.lv-glow` behind it, or as a centred Numeric/Hero with an Overline eyebrow. Below it the current step in a Glass card (title, a Badge with the target on the right, a Progress Bar), then a Stat row. Player Controls at the bottom. No plasma: the screen must stay readable while moving. A full-screen photo behind it is dimmed whole with `.lv-scrim-photo` (scrim/photo, 72 %).
 
 ## Result screen
 

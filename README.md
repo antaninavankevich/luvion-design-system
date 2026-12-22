@@ -25,6 +25,7 @@ The system is written for people and for AI agents. An agent given this reposito
 | [llms.txt](llms.txt) | index for language models |
 | [tokens/](tokens) | DTCG tokens and CSS |
 | [components/](components) | every component in HTML + CSS, ready to use; [catalog](components/catalog.html) next to the Figma images |
+| [examples/fitness/](examples/fitness) | the Fitness reference screens rebuilt from the code library |
 | [scripts/check.py](scripts/check.py) | checks a built page against the rules in headless Chrome |
 
 The three example apps (Smart home – Amber, E-commerce – Mono, Fitness – Lime) set the quality bar for anything an agent builds.

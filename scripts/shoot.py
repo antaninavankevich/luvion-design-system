@@ -3,7 +3,7 @@
   python scripts/shoot.py button                 → out/button.png (catalog, that component only, Figma left, code right)
   python scripts/shoot.py button --hue lime
   python scripts/shoot.py path/to/index.html     → out/index.png
-Options: --out FILE, --width 1600, --height 1200, --scale 2.
+Options: --out FILE, --width 1900, --height 1200, --scale 2.
 Needs Google Chrome (or set CHROME to its path).
 """
 import argparse
@@ -18,7 +18,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("target")
 ap.add_argument("--hue")
 ap.add_argument("--out")
-ap.add_argument("--width", type=int, default=1600)
+ap.add_argument("--width", type=int, default=1900)
 ap.add_argument("--height", type=int, default=1200)
 ap.add_argument("--scale", type=float, default=2)
 a = ap.parse_args()
