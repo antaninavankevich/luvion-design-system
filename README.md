@@ -5,6 +5,7 @@ https://github.com/user-attachments/assets/ce3e8d3a-088f-40a0-acad-69a7ca83bcef
 A universal dark design system for mobile apps in any niche. One set of components, seven accent hues, glass surfaces and big confident numbers. The same screens become a smart home, a shop or a fitness tracker by swapping the content and the hue, never the components.
 
 - Tokens: [tokens/luvion.tokens.json](tokens/luvion.tokens.json) (DTCG format), [tokens/luvion.css](tokens/luvion.css) (CSS custom properties)
+- Components in code: [components/](components) – all 66 in HTML + CSS, see the [catalog](components/catalog.html); check a page with `python scripts/check.py`
 - Rules: [docs/foundations.md](docs/foundations.md), [docs/components.md](docs/components.md), [docs/patterns.md](docs/patterns.md)
 - How to design a new screen with Luvion: [docs/screen-recipe.md](docs/screen-recipe.md)
 - Credits: icons by [Lucide](https://lucide.dev) (ISC licence); photos on the example screens from [Unsplash](https://unsplash.com) (Unsplash licence)
